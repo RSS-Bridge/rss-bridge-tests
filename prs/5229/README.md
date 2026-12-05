@@ -1,0 +1,11 @@
+## Pull request artifacts
+| Bridge | Context | Status |
+| - | - | - |
+| Reddit | [1 single (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_1_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [1 single (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_1_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [2 multi (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_2_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [2 multi (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_2_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [3 user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_3_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [3 user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5229/Reddit_3_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+
+*last change: Saturday 2026-12-05 16:12:34*
