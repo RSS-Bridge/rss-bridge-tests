@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>GitHub Pull Request</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://github.com/" target="_blank">GitHub Pull Request</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-GithubPullRequestBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubPullRequestBridge&amp;context=Project+Pull+Requests&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5248"
+                    >[ci] Add Rector with rules from recent pull-requests</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-11 09:42:54">
+                                2026-12-11 09:42:54                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: TomasVotruba                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Adds Rector with the rules applied in #5244, #5245, #5246 and #5247, and runs it in CI, so new code keeps the same shape.
+
+- `rector/rector` in `require-dev`, `rector.php` with the single rules, a Rector job in the Lint workflow (`--dry-run`)
+- leftovers fixed, one commit per rule - mostly `void` on `collectData()` in bridges F-Z (follow-up of #5244) and `string` on `getIcon()`
+
+Skipped in `rector.php`, to keep things as they are:
+
+- no `void` in `lib/` and in bridges other bridges extend (same list as #5244), no `array` return type in `lib/` - custom bridges keep working
+- `VkBridge` and `ReutersBridge` - temporarily disabled code stays
+- `FeedExpanderTestBridge`, `TwitterV2Bridge`, `TwitterClient` - assigns with a comment stay
+
+Unused assigns are removed with their whole statement, e.g. the unused `getContents()` in `RaiPlaySoundBridge` - one HTTP request less.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5243"
+                    >[CssSelectorBridge] Respect custom cache timeouts</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 11:05:25">
+                                2026-12-10 11:05:25                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Icyjerry                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Fixes #5209.
+
+The display action now passes the configured request timeout to the bridge before collecting items. CSS Selector article HTML uses that timeout when present. Zero bypasses the stored page HTML, and positive custom timeouts use cache entries scoped to their lifetime. Requests without an enabled override retain the default caching behavior.
+
+The regression test primes the default article cache and checks repeated zero-timeout requests, reuse with a positive timeout, and the behavior when custom timeouts are disabled.
+
+Local verification on PHP 8.6: the new test fails before the fix and passes after it. PHPCS passed on all changed files. The full suite reports the same 10 FormatImplementationTest failures as the unmodified branch on this case-insensitive filesystem. The remaining 3,373 tests pass.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5239"
+                    >Update HeiseBridge.php</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-09 13:29:33">
+                                2026-12-09 13:29:33                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Tone866                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    change the archive-url for heise+ articles, so you jump directly to the article page, instead of the archive "overview" page.                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5234"
+                    >[BattleTrainingBridge] Add per-bot match result feeds</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-07 21:08:26">
+                                2026-12-07 21:08:26                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: abdmahdi2090-dev                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Players who follow one battle.training bot can subscribe to its completed matches through RSS-Bridge. The arena’s existing Battle Report covers editorial stories. This bridge reads up to 50 recent records from the public matches endpoint once per collection, filters for completed sets involving the requested bot, and uses the canonical replay URL as the persistent item ID. The finish timestamp comes from the upstream API.
+
+To try the bridge on a local instance where it is enabled:
+
+```sh
+php index.php action=display bridge=BattleTraining bot=house-holder format=Mrss
+```
+
+## Verification
+
+- On Alpine Linux 3.24.4 with PHP 8.3.37 and PHPUnit 9.6.36, the patched repository suite reported 3,383 tests and 35,326 assertions, with two skips and no failures or errors. All three new fixture tests passed independently with eight assertions. Full-project PHPCS passed.
+- On 7 December, the RSS feed for `house-holder` contained 50 distinct sets. All 50 replay links, outcomes, finish times and identifiers matched a separate read of the public API. Atom also rendered 50 items after increasing the local HTTP timeout from 3 to 20 seconds for the retry.
+- Nine bridge-specific checks passed with 47 assertions. The full Windows run showed the same ten case-sensitive format test failures before and after the change. Base revision: `0863355ba440953bdd9d975edaf720e399cec42d`.
+
+## Disclosure
+
+Codex authored this contribution for a potential US$150 bounty under the [battle.training integration campaign](https://promotedby.ai/opportunities/battle-training-b13h). Match data and replays are credited to battle.training. The sponsor has not approved or paid for this work.                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5233"
+                    >[lib/FeedItem.php] Accept integer uid</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-07 19:45:42">
+                                2026-12-07 19:45:42                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: manch1915                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    `FeedItem::setUid()` drops the uid when a bridge passes an integer, so the feed falls back to the item URL as the id. Bridges that pass ids straight from a JSON API, like DockerHubBridge, often hand over integers.
+
+To reproduce, run DockerHubBridge:
+
+```
+RSSBRIDGE_CACHE_TYPE=array php index.php action=display bridge=DockerHubBridge context="User Submitted Image" user=rssbridge repo=rss-bridge format=Atom
+```
+
+The Docker Hub API returns `id` as an int, and each entry's `<id>` is the tag URL instead of `urn:sha1:...`.
+
+The change casts an integer uid to a string before the existing checks, so it is hashed like a string uid. Feeds of bridges that pass integer uids get new entry ids once after this change, which may make some readers show those entries again.
+
+Checked with a new `FeedItemTest` case (fails before, passes after) and a live DockerHubBridge run: the entry ids are now `urn:sha1:` hashes of the API ids. phpcs passes for both changed files.
+
+Fixes #4815
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5223"
+                    >[TeltarifBridge] Add new bridge</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-04 07:33:17">
+                                2026-12-04 07:33:17                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: redcluster                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Adds a new bridge for Teltarif.de that fetches full-text news articles across all categories while filtering out ads elements.                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5221"
+                    >new bridge: allier.gouv.fr</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-02 23:15:29">
+                                2026-12-02 23:15:29                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: quent1-fr                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Add a new bridge that parses the news from allier.gouv.fr (french préfecture of the Allier département).                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5220"
+                    >new bridge: allier.fr</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-02 23:13:45">
+                                2026-12-02 23:13:45                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: quent1-fr                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Add a new bridge that parses the news from allier.fr (french Département of Allier).                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5219"
+                    >new bridge: ville-moulins.fr</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-02 23:12:01">
+                                2026-12-02 23:12:01                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: quent1-fr                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Add a new bridge that parses the news from ville-moulins.fr (french commune of Moulins).                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5218"
+                    >new bridge: agglo-moulins.fr</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-02 23:11:57">
+                                2026-12-02 23:11:57                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: quent1-fr                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Add a new bridge that parses the news from agglo-moulins.fr (french commuanuté d'agglomération of Moulins).                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5173"
+                    >[GolemBridge] Remove new advert box</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-05 09:23:49">
+                                2026-11-05 09:23:49                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Mynacol                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    In the article [1], a box with an affiliate advert link to amazon is placed in the article and we embed it into the article. As it's an advert, we should also filter it out.
+
+Unfortunately, there is no clear class name for advert info boxes, so we have to filter out all info boxes. Not sure if this also filters out legitimate additional information to articles...
+
+[1] https://www.golem.de/news/the-legend-of-zelda-fuer-switch-2-im-test-ocarina-of-time-gelingt-der-sprung-in-die-gegenwart-2611-214832.html                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5143"
+                    >security: fix XSS bypass in HtmlFormat (case-sensitive tag filter) + add CSP</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-19 16:22:48">
+                                2026-10-19 16:22:48                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: tpq2030                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ## Problem
+
+`templates/html-format.html.php` renders item content raw; the only guard is `break_annoying_html_tags()` in `lib/html.php`, which uses **case-sensitive** `str_replace` for exactly three lowercase tags:
+
+```php
+$html = str_replace('<&zwnj;script', '<&zwnj;script', $html);
+$html = str_replace('<&zwnj;iframe', '<&zwnj;iframe', $html);
+$html = str_replace('<&zwnj;link', '<&zwnj;link', $html);
+```
+
+So `<SCRIPT>`, `<ScRiPt>`, `<img src=x onerror=…>`, `<svg onload=…>`, `<body onload=…>` etc. survive into the page, and there is no `Content-Security-Policy` anywhere to stop same-origin script execution. On a public instance with `enabled_bridges[]=*` (FilterBridge fetches arbitrary URLs), a malicious feed can run JavaScript in the bridge origin for anyone viewing that feed.
+
+This is the same root cause as #2468 (closed without a code change back in 2022) — the issue is still live on master.
+
+## Fix
+
+`lib/html.php`:
+- tag breaking is now case-insensitive (`<(script|iframe|link)\b` → keeps the "leave them visible" behavior)
+- `<svg>`/`<math>` are broken as well (they smuggle handlers past tag filters)
+- inline event handlers (`on*=`) are stripped from any remaining element
+- `javascript:` URLs in `href`/`src` are neutralized
+
+`formats/HtmlFormat.php`:
+- sends `Content-Security-Policy: default-src 'none'; img-src * data:; media-src *; frame-src *; object-src *; style-src 'unsafe-inline'` as defense in depth. `media/frame/object` stay open so embedded videos (deliberately allowed by the old comment) keep working; scripts are blocked by default-src.
+
+Behavior verified against a set of payloads and benign cases (handlers stripped, tag breaking case-insensitive, `javascript:` URLs defanged, normal markup/links/styles untouched).
+
+A separate issue with the full write-up (including a related Host-header cache-poisoning note) follows.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/4942"
+                    >add an option in handleyoutube for "selfhosting" youtube iframes</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-03-26 15:28:36">
+                                2026-03-26 15:28:36                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Tone866                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Like mentioned in #4921 youtube iframes are broken.
+There is already a fix in form of displaying the thumbnail with an link below, but with this solution we are moving the iframe from youtube to our the rss-bridge instance, which allows us to display the thumnail again.
+
+example:
+<img width="770" height="560" alt="Screenshot 2026-03-26 162706" src="https://github.com/user-attachments/assets/15826a95-c376-46d9-b547-be6ee7700f5e" />>
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/3998"
+                    >Add M3U format</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2024-03-05 18:43:16">
+                                2024-03-05 18:43:16                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: boyska                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    fixes #3995 
+
+this is especially useful for podcasts.
+                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
