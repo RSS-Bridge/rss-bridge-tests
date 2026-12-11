@@ -86,19 +86,155 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://www.atmo-occitanie.org/cahors"
-                    >Bulletin de l'air du 11/12/2026 pour la ville : cahors. Retrouvez plus d'informations en allant sur atmo-occitanie.org #QualiteAir. Aujourd’hui, l'ind...</a>
+                        href="http://localhost:3000/?action=display&amp;bridge=AtmoOccitanieBridge&amp;city=cahors&amp;format=Html"
+                    >Bridge returned error 0! (20798)</a>
                 </h2>
 
                 <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-11 22:31:52">
+                                2026-12-11 22:31:52                            </time>
+                        </p>
                     
-                                            <p class="author">
-                            by: floviolleau                        </p>
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    Aujourd’hui, l'indice qualité de l’air est moyen. L'indice est de 4/6. Aujourd’hui l’indice qualité de l’air est moyen. Profitez de vos activités de plein air habituelles.. Activités physiques : profitez de vos activités habituelles. Loisirs, balades : profitez de vos activités habituelles. Personnes sensibles : profitez de vos activités habituelles. Demain, l'indice de qualité de l'air sera de 2/6 (Moyen). Le risque d’exposition aux pollens est faible sur le territoire en raison de la présence de cyprès et de frênes. Demain, le niveau de pollens sera : Faible.                </div>
+                    
+<div class="error">
+
+            
+        
+        
+        
+        
+        
+                    <p>
+                See
+                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
+                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
+                </a>
+                for description of the curl error code.
+            </p>
+        
+    
+    <h2>Details</h2>
+
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> HttpException        </div>
+
+        <div>
+            <strong>Code:</strong> 0        </div>
+
+        <div class="error-message">
+            <strong>Message:</strong> cURL error Connection timed out after 1001 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.atmo-occitanie.org/cahors        </div>
+
+        <div>
+            <strong>File:</strong> lib/http.php        </div>
+
+        <div>
+            <strong>Line:</strong> 192        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(73): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(37): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(35): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(35): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(35): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(17): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(35): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(35): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(35): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(33): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(54): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(89): AtmoOccitanieBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/AtmoOccitanieBridge.php(24): getSimpleHTMLDOM()        </code>
+        <br>
+            <code>
+            #18 lib/contents.php(206): getContents()        </code>
+        <br>
+            <code>
+            #19 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
+        <br>
+            <code>
+            #20 lib/http.php(192)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
+
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=AtmoOccitanieBridge&amp;city=cahors&amp;format=Html    </div>
+
+    <div>
+        <strong>Version:</strong> 2025-08-05 (git.master.28f2774)    </div>
+
+    <div>
+        <strong>OS:</strong> Linux    </div>
+
+    <div>
+        <strong>PHP:</strong> 8.2.36    </div>
+
+    <br>
+
+    <a href="/">Go back</a>
+</div>
+
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Atmo+Occitanie" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Atmo+Occitanie+failed+with%3A+cURL+error+Connection+timed+out+after+1001+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.atmo-occitanie.org%2Fcahors&body=%60%60%60%0AHttpException%3A+cURL+error+Connection+timed+out+after+1001+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.atmo-occitanie.org%2Fcahors+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2873%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+AtmoOccitanieBridge-%3EcollectData%28%29%0Abridges%2FAtmoOccitanieBridge.php%2824%29%3A+getSimpleHTMLDOM%28%29%0Alib%2Fcontents.php%28206%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DAtmoOccitanieBridge%26city%3Dcahors%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.28f2774%29%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40floviolleau&labels=Bridge-Broken&assignee=f" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
+
+<p class="maintainer">
+    floviolleau</p>                </div>
 
                 
                             </section>
