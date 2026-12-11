@@ -92,8 +92,8 @@
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-11 10:00:46">
-                                2026-12-11 10:00:46                            </time>
+                            <time datetime="2026-12-11 10:05:12">
+                                2026-12-11 10:05:12                            </time>
                         </p>
                     
                                     </div>
@@ -104,37 +104,24 @@
 <div class="error">
 
             
-        
-        
-        
-        
-        
-                    <p>
-                See
-                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
-                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
-                </a>
-                for description of the curl error code.
-            </p>
-        
-    
+            
     <h2>Details</h2>
 
     <div style="margin-bottom: 15px">
         <div class="error-type">
-            <strong>Type:</strong> HttpException        </div>
+            <strong>Type:</strong> ErrorException        </div>
 
         <div>
             <strong>Code:</strong> 0        </div>
 
         <div class="error-message">
-            <strong>Message:</strong> cURL error Operation timed out after 3001 milliseconds with 12056 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.viedemerde.fr/        </div>
+            <strong>Message:</strong> Attempt to read property &quot;plaintext&quot; on null        </div>
 
         <div>
-            <strong>File:</strong> lib/http.php        </div>
+            <strong>File:</strong> bridges/VieDeMerdeBridge.php        </div>
 
         <div>
-            <strong>Line:</strong> 192        </div>
+            <strong>Line:</strong> 45        </div>
     </div>
 
     <h2>Trace</h2>
@@ -191,16 +178,10 @@
             #16 actions/DisplayAction.php(89): VieDeMerdeBridge-&gt;collectData()        </code>
         <br>
             <code>
-            #17 bridges/VieDeMerdeBridge.php(27): getSimpleHTMLDOM()        </code>
+            #17 bridges/VieDeMerdeBridge.php(45): {closure}()        </code>
         <br>
             <code>
-            #18 lib/contents.php(206): getContents()        </code>
-        <br>
-            <code>
-            #19 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
-        <br>
-            <code>
-            #20 lib/http.php(192)        </code>
+            #18 bridges/VieDeMerdeBridge.php(45)        </code>
         <br>
     
     <br>
@@ -229,7 +210,7 @@
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=VieDeMerde+failed+with%3A+cURL+error+Operation+timed+out+after+3001+milliseconds+with+12056+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.viedemerde.fr%2F&body=%60%60%60%0AHttpException%3A+cURL+error+Operation+timed+out+after+3001+milliseconds+with+12056+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.viedemerde.fr%2F+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2873%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+VieDeMerdeBridge-%3EcollectData%28%29%0Abridges%2FVieDeMerdeBridge.php%2827%29%3A+getSimpleHTMLDOM%28%29%0Alib%2Fcontents.php%28206%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DVieDeMerdeBridge%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40floviolleau&labels=Bridge-Broken&assignee=f" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=VieDeMerde+failed+with%3A+Attempt+to+read+property+%22plaintext%22+on+null&body=%60%60%60%0AErrorException%3A+Attempt+to+read+property+%22plaintext%22+on+null+in+bridges%2FVieDeMerdeBridge.php+line+45%0A%0Aindex.php%2873%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+VieDeMerdeBridge-%3EcollectData%28%29%0Abridges%2FVieDeMerdeBridge.php%2845%29%3A+%7Bclosure%7D%28%29%0Abridges%2FVieDeMerdeBridge.php%2845%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DVieDeMerdeBridge%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40floviolleau&labels=Bridge-Broken&assignee=f" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 

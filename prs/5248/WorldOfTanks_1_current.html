@@ -86,661 +86,163 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/specials/holiday-ops-2027-mystery-shop/"
-                    >Magot d'hiver : débloquez un monde d'offres spéciales !</a>
+                        href="http://localhost:3000/?action=display&amp;bridge=WorldOfTanksBridge&amp;lang=fr&amp;format=Html"
+                    >Bridge returned error 302! (20798)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-10 08:00:00">
-                                2026-12-10 08:00:00                            </time>
+                            <time datetime="2026-12-11 09:57:52">
+                                2026-12-11 09:57:52                            </time>
                         </p>
                     
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/holiday-ops-2027-mystery-shop_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    holiday-ops-2027-mystery-shop_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Offres spéciales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/live-streams/holiday-ops-2027-tankmas-historical-stream/"
-                    >Stream historique des Fêtes blindées : histoire, Butins Twitch et joie festive !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-09 13:00:00">
-                                2026-12-09 13:00:00                            </time>
-                        </p>
                     
-                                    </div>
+<div class="error">
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
+            
+        
+        
+        
+        
+        
+                    <p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/302">
+                    https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/302                </a>
+            </p>
+        
+    
+    <h2>Details</h2>
 
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/tankmas_historical__1022x360_v2.jpg" rel="noopener noreferrer nofollow">
-                                    tankmas_historical__1022x360_v2.jpg                                </a>
-                            </li>
-                                            </div>
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> HttpException        </div>
+
+        <div>
+            <strong>Code:</strong> 302        </div>
+
+        <div class="error-message">
+            <strong>Message:</strong> https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-celebrity-reveal/ resulted in 302 Found        </div>
+
+        <div>
+            <strong>File:</strong> lib/http.php        </div>
+
+        <div>
+            <strong>Line:</strong> 34        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(73): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(37): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(35): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(35): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(35): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(17): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(35): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(35): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(35): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(33): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(54): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(89): WorldOfTanksBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/WorldOfTanksBridge.php(30): FeedExpander-&gt;collectExpandableDatas()        </code>
+        <br>
+            <code>
+            #18 lib/FeedExpander.php(38): WorldOfTanksBridge-&gt;parseItem()        </code>
+        <br>
+            <code>
+            #19 bridges/WorldOfTanksBridge.php(35): WorldOfTanksBridge-&gt;loadFullArticle()        </code>
+        <br>
+            <code>
+            #20 bridges/WorldOfTanksBridge.php(46): getSimpleHTMLDOMCached()        </code>
+        <br>
+            <code>
+            #21 lib/contents.php(269): getContents()        </code>
+        <br>
+            <code>
+            #22 lib/contents.php(155): HttpException::fromResponse()        </code>
+        <br>
+            <code>
+            #23 lib/http.php(34)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
+
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=WorldOfTanksBridge&amp;lang=fr&amp;format=Html    </div>
+
+    <div>
+        <strong>Version:</strong> 2025-08-05 (git.master.31adef9)    </div>
+
+    <div>
+        <strong>OS:</strong> Linux    </div>
+
+    <div>
+        <strong>PHP:</strong> 8.2.36    </div>
+
+    <br>
+
+    <a href="/">Go back</a>
+</div>
+
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Actualit%C3%A9s+World+of+Tanks+%7C+World%C2%A0of%C2%A0Tanks" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Actualit%C3%A9s+World+of+Tanks+%7C+World%C2%A0of%C2%A0Tanks+failed+with%3A+https%3A%2F%2Fworldoftanks.eu%2Ffr%2Fnews%2Fgeneral-news%2Fholiday-ops-2027-celebrity-reveal%2F+resulted+in+302+Found&body=%60%60%60%0AHttpException%3A+https%3A%2F%2Fworldoftanks.eu%2Ffr%2Fnews%2Fgeneral-news%2Fholiday-ops-2027-celebrity-reveal%2F+resulted+in+302+Found+in+lib%2Fhttp.php+line+34%0A%0Aindex.php%2873%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+WorldOfTanksBridge-%3EcollectData%28%29%0Abridges%2FWorldOfTanksBridge.php%2830%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2838%29%3A+WorldOfTanksBridge-%3EparseItem%28%29%0Abridges%2FWorldOfTanksBridge.php%2835%29%3A+WorldOfTanksBridge-%3EloadFullArticle%28%29%0Abridges%2FWorldOfTanksBridge.php%2846%29%3A+getSimpleHTMLDOMCached%28%29%0Alib%2Fcontents.php%28269%29%3A+getContents%28%29%0Alib%2Fcontents.php%28155%29%3A+HttpException%3A%3AfromResponse%28%29%0Alib%2Fhttp.php%2834%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DWorldOfTanksBridge%26lang%3Dfr%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.31adef9%29%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40Riduidel&labels=Bridge-Broken&assignee=R" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
+
+<p class="maintainer">
+    Riduidel</p>                </div>
+
                 
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Diffusions en direct</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-winter-raid/"
-                    >Raid hivernal : du chaos et des cadeaux !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-08 13:00:00">
-                                2026-12-08 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/ho2027-winter-raid_1022x360_1.jpg" rel="noopener noreferrer nofollow">
-                                    ho2027-winter-raid_1022x360_1.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/specials/december-offers-2026-week-2/"
-                    >Une avalanche d'offres : quatre premium festifs pour la Semaine 2 !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-07 09:00:00">
-                                2026-12-07 09:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/december-offers-2026-week-2_thumb_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    december-offers-2026-week-2_thumb_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Offres spéciales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-large-boxes/"
-                    >Grandes boîtes : tout ce que vous aimez et bien plus encore</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-01 11:00:00">
-                                2026-12-01 11:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_-_thumbnail_large_boxes_2026.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_-_thumbnail_large_boxes_2026.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/specials/december-offers-2026-week-1/"
-                    >Une avalanche d'offres : quatre favoris festifs pour la Semaine 1 !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-01 09:00:01">
-                                2026-12-01 09:00:01                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/december-offers-2026-week-1_thumbnail_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    december-offers-2026-week-1_thumbnail_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Offres spéciales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/specials/boosteroid-december-2026/"
-                    >Imprégnez-vous de l'esprit des fêtes avec Boosteroid et WoT !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-01 09:00:00">
-                                2026-12-01 09:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_thumbnail_boosteroid_december_2026.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_thumbnail_boosteroid_december_2026.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Offres spéciales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/updates/micro-patch-2-4-2_3/"
-                    >Sortie du micropatch le 2 décembre (Mis à jour)</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-01 09:00:00">
-                                2026-12-01 09:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/micro_patch_wot_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    micro_patch_wot_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Mises à jour</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027/"
-                    >Célébrez les Opés des fêtes 2027 !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-30 13:00:01">
-                                2026-11-30 13:00:01                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_-_thumbnail_1kxqffj.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_-_thumbnail_1kxqffj.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-event-guide/"
-                    >Opés des fêtes 2027 : guide de l'évènement</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-30 13:00:00">
-                                2026-11-30 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_D0NAYN7.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_D0NAYN7.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/well-deserved-reward-2026/"
-                    >Récompense bien méritée 2026 : une branche gratuite et un nouveau char vous attendent !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-29 10:47:26">
-                                2026-11-29 10:47:26                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_wdr.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_wdr.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/wot-monthly-december-2026/"
-                    >Mensuel de WoT : décembre</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-28 13:00:01">
-                                2026-11-28 13:00:01                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/wot-monthly-dec-2026-1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    wot-monthly-dec-2026-1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/live-streams/festive-token-store-winter-2026/"
-                    >Boutique de Jetons festifs : déballez des récompenses avec les Butins Twitch</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-28 13:00:00">
-                                2026-11-28 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/festive_token_store_thumbnail__1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    festive_token_store_thumbnail__1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Diffusions en direct</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-celebrity-reveal/"
-                    >Steve Buscemi mène l'enquête dans les Opés des fêtes 2027 !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-27 10:00:00">
-                                2026-11-27 10:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/asia_eu_esrb_pb_hops27_trailer_thumbnail_1022x360_play_no_text_lower.jpg" rel="noopener noreferrer nofollow">
-                                    asia_eu_esrb_pb_hops27_trailer_thumbnail_1022x360_play_no_text_lower.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/advent-calendar-2026/"
-                    >Calendrier de l'Avent 2026 : un décembre plein de surprises !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-26 13:00:00">
-                                2026-11-26 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/advent-calendar-2026_v2_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    advent-calendar-2026_v2_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/updates/micro-patch-2-4-2_2/"
-                    >Sortie du micropatch le 27 novembre</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-26 11:00:00">
-                                2026-11-26 11:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/micro_patch_wot_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    micro_patch_wot_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Mises à jour</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/live-streams/wci-finals-2026/"
-                    >Les finales du WCI 2026 sont là !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-26 09:00:00">
-                                2026-11-26 09:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/wci-2026-final-1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    wci-2026-final-1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Diffusions en direct</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/general-news/2-4-3-tanks-overview/"
-                    >Nouveaux véhicules de rang XI : un premier aperçu !</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-25 13:00:00">
-                                2026-11-25 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_with_round_play_button_fin_tier-xi-nov26.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_with_round_play_button_fin_tier-xi-nov26.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Actualités générales</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/updates/wot-2-4-2/"
-                    >Mise à jour 2.4.2 : un avant-goût de la saison des fêtes</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-23 13:00:00">
-                                2026-11-23 13:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/1022x360_fin.jpg" rel="noopener noreferrer nofollow">
-                                    1022x360_fin.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Mises à jour</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://worldoftanks.eu/fr/news/specials/black-friday-sales-missions-drops-november-2026/"
-                    >Grandes offres du Black Friday et offres spéciales de la Thanksgiving</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-23 09:00:00">
-                                2026-11-23 09:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                                    </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://eu-wotp.wgcdn.co/dcont/fb/image/black_friday_nov26_1022x360.jpg" rel="noopener noreferrer nofollow">
-                                    black_friday_nov26_1022x360.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Offres spéciales</li>
-                                            </div>
                             </section>
         
     </div>

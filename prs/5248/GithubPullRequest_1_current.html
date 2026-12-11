@@ -104,12 +104,16 @@
                     <!-- Intentionally not escaping for html context -->
                     Adds Rector with the rules applied in #5244, #5245, #5246 and #5247, and runs it in CI, so new code keeps the same shape.
 
-- `rector/rector` in `require-dev`, `rector.php` with the single rules, one Rector job in the Lint workflow (`--dry-run`)
-- leftovers fixed, one commit per rule - mostly `void` on `collectData()` in bridges F-Z, as follow-up of #5244
+- `rector/rector` in `require-dev`, `rector.php` with the single rules, a Rector job in the Lint workflow (`--dry-run`)
+- leftovers fixed, one commit per rule - mostly `void` on `collectData()` in bridges F-Z (follow-up of #5244) and `string` on `getIcon()`
 
-Kept for custom bridges: no `void` in `lib/` and in bridges other bridges extend (same list as #5244), no `array` return type in `lib/`.
+Skipped in `rector.php`, to keep things as they are:
 
-No behavior change.
+- no `void` in `lib/` and in bridges other bridges extend (same list as #5244), no `array` return type in `lib/` - custom bridges keep working
+- `VkBridge` and `ReutersBridge` - temporarily disabled code stays
+- `FeedExpanderTestBridge`, `TwitterV2Bridge`, `TwitterClient` - assigns with a comment stay
+
+Unused assigns are removed with their whole statement, e.g. the unused `getContents()` in `RaiPlaySoundBridge` - one HTTP request less.
                 </div>
 
                 
