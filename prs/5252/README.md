@@ -3,7 +3,7 @@
 | - | - | - |
 | AllocineFR | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/AllocineFR_1_current.html) | ❌ `Bridge returned error 0! (20798)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | AllocineFR | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/AllocineFR_1_pr.html) | ❌ `Bridge returned error 0! (20798)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
-| AnnasArchive | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/AnnasArchive_1_current.html) | ❌ `Bridge returned error 302! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://annas-archive.gl/search?sort=newest&q=Against+Intellectual+Monopoly resulted in 302 Found` |
+| AnnasArchive | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/AnnasArchive_1_current.html) | ❌ `Bridge returned error 0! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://annas-archive.gl/search?sort=newest&q=Against+Intellectual+Monopoly` |
 | AnnasArchive | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/AnnasArchive_1_pr.html) | ❌ `Bridge returned error 302! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://annas-archive.gl/search?sort=newest&q=Against+Intellectual+Monopoly resulted in 302 Found` |
 | Auctionet | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Auctionet_1_current.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
 | Auctionet | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Auctionet_1_pr.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
@@ -27,6 +27,12 @@
 | CssSelectorComplex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/CssSelectorComplex_1_pr.html) | ❌ `Bridge returned error 404! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | EDDHPresseschau | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/EDDHPresseschau_1_current.html) | ✔️ |
 | EDDHPresseschau | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/EDDHPresseschau_1_pr.html) | ✔️ |
+| ElektroARGOS | [1 News and articles (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_1_current.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [1 News and articles (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_1_pr.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [2 Events (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_2_current.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/udalosti/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [2 Events (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_2_pr.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/udalosti/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [3 Topics and Promos (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_3_current.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/temata/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [3 Topics and Promos (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/ElektroARGOS_3_pr.html) | ❌ `Bridge returned error 301! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/temata/ resulted in 301 Moved Permanently` |
 | EpicGamesFree | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/EpicGamesFree_1_current.html) | ✔️ |
 | EpicGamesFree | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/EpicGamesFree_1_pr.html) | ✔️ |
 | FDroidRepo | [1 Latest Updates (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/FDroidRepo_1_current.html) | ✔️ |
@@ -121,7 +127,7 @@
 | Trello | [1 Board (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Trello_1_pr.html) | ✔️ |
 | Trello | [2 Card (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Trello_2_current.html) | ✔️ |
 | Trello | [2 Card (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Trello_2_pr.html) | ✔️ |
-| Twitch | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Twitch_1_current.html) | ⚠️ `The feed has no items` |
+| Twitch | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Twitch_1_current.html) | ✔️ |
 | Twitch | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Twitch_1_pr.html) | ✔️ |
 | TwitterV2 | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/TwitterV2_1_current.html) | ❌ `Bridge returned error 0! (20798)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | TwitterV2 | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/TwitterV2_1_pr.html) | ❌ `Bridge returned error 0! (20798)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
@@ -155,7 +161,7 @@
 | Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Youtube_4_pr.html) | ✔️ |
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Youtube_5_pr.html) | ✔️ |
-| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/2026/51/rave-n-run-hamburg-joggen-techno-musik resulted in 403 Forbidden` |
-| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/2026/51/rave-n-run-hamburg-joggen-techno-musik resulted in 403 Forbidden` |
+| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/politik/ausland/2026-12/ukraine-russland-selenskyj-putin-waffenruhe-gefangenenaustausch-donald-trump resulted in 403 Forbidden` |
+| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5252/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20798)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/politik/ausland/2026-12/ukraine-russland-selenskyj-putin-waffenruhe-gefangenenaustausch-donald-trump resulted in 403 Forbidden` |
 
-*last change: Friday 2026-12-11 22:29:25*
+*last change: Friday 2026-12-11 22:32:27*
