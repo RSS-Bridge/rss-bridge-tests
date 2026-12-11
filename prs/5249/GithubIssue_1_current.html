@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>Project issues: github.com/RSS-Bridge/rss-bridge</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://github.com/RSS-Bridge/rss-bridge/issues" target="_blank">Project issues: github.com/RSS-Bridge/rss-bridge</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-GithubIssueBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubIssueBridge&amp;context=Project+Issues&amp;u=RSS-Bridge&amp;p=rss-bridge&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5236"
+                    >Private-address guard does not cover 100.64.0.0/10 (RFC 6598 shared address space)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-08 16:22:01">
+                                2026-12-08 16:22:01                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: ucsurf                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Hello,
+
+While reviewing lib/contents.php at ce40cae, we noticed that the private/reserved-address guard for outgoing requests lets RFC 6598 shared address space (100.64.0.0/10) through, even with the defaults allow_private_addresses = false and allow_reserved_addresses = false. We are suggesting a hardening fix.
+
+Where: getContents() (lib/contents.php:113-133) rejects a target when Ipv4Address::isPrivate() or isReserved() returns true. Those are filter_var(..., FILTER_FLAG_NO_PRIV_RANGE) and filter_var(..., FILTER_FLAG_NO_RES_RANGE) (lib/network.php:50-57). PHP flags neither for 100.64.0.0/10. On PHP 8.4, filter_var('100.100.100.200', FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE) and the NO_RES_RANGE variant both return the address unchanged, so the check passes.
+
+Why it matters: generic bridges fetch a user-supplied URL (for example XPathBridge url, CssSelectorBridge home_page), and on a default install display is open to anyone. Hosts that have a route into 100.64.0.0/10 can therefore be made to fetch those addresses and return the content in the feed. That includes Tailscale nodes (which use 100.64.0.0/10 for the tailnet), CGNAT/ISP-internal networks, and Alibaba Cloud ECS (metadata at 100.100.100.200).
+
+Suggested fix: also treat 100.64.0.0/10 as private in Ipv4Address::isPrivate(). We tested this locally with PHP 8.4: 100.64.0.1, 100.100.100.200 and 100.127.255.255 become private, while 100.63.255.255, 100.128.0.1 and 8.8.8.8 stay public.
+
+```diff
+--- a/lib/network.php
++++ b/lib/network.php
+@@ public function isPrivate(): bool
+-        return filter_var($this->ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE) === false;
++        if (filter_var($this->ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE) === false) {
++            return true;
++        }
++        // RFC 6598 shared address space 100.64.0.0/10 (CGNAT, Tailscale, some cloud
++        // metadata services) is internal but not covered by FILTER_FLAG_NO_PRIV_RANGE
++        $long = ip2long($this->ip);
++        return $long !== false && ($long & 0xFFC00000) === 0x64400000;
+```
+
+A ready-to-apply patch (fix.patch, one commit against ce40cae) is available, and we are happy to open it as a PR. In the longer term, FILTER_FLAG_GLOBAL_RANGE (PHP 8.2+, the TODO in lib/network.php:46) would cover this and the other special-use ranges.
+
+Credit: Ugur Celik (ucsurf), @ucsurf
+
+— Ugur Celik (ucsurf) · https://uc.surf
+We find and report security issues in open source before attackers do. If our work helped you, a small contribution keeps it going and makes the internet a little safer for everyone:
+https://buymeacoffee.com/ucsurf
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5209"
+                    >Bridges ignoring custom_timeout?</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-28 22:18:40">
+                                2026-11-28 22:18:40                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: ertyu                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    I wanted to disable caching for a feed.
+I set custom_timeout = true in config.ini.php
+That added the timeout field to bridges.
+So I ended up with a new feed URL with &_cache_timeout=0 included
+After that tweak it seemed to clear the cache and provide me a fresh feed.
+However hours later it was again showing me a stale feed.
+
+This was for CssSelectorBridge
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5198"
+                    >[DealabsBridge] is down</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-20 19:05:40">
+                                2026-11-20 19:05:40                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Sentenza-Git                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+ Access to the “Search by keyword(s)” and “Listings by category” sections is down.
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to dealabs bridge
+2. Create a new bridge using “Search by keyword(s)” or “Listings by category”
+3. No results
+4. Bridge returned no error
+
+**Screenshots**
+
+<img width="1839" height="1006" alt="rssbridge" src="https://github.com/user-attachments/assets/93cadc59-4a2c-45d9-87c5-f19f48dddde6" />
+
+**Additional context**
+Version: 2025-08-05
+OS: Linux
+PHP: 8.2.35
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5181"
+                    >Private addresses disallowed</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-10 19:59:15">
+                                2026-11-10 19:59:15                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: psyciknz                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+Got an error on a bridge for private addresses disallowed, but I can't tell if its the bridge reporting that of where it's accessing or just a return from th edestination that rss-bridge is reporintg.
+
+```
+ Type: Exception
+Code: 0
+Message: Private addresses disallowed: gotify.local
+File: lib/contents.php
+Line: 128 
+```
+
+the bridge is one I wrote to consolidate all my gotify messages into rss.  So it reaches out to the container and pulls all the messages.
+
+Both rss-bridge and gotify are in the same network.
+But I can't tell if this is rss-bridge reporting that the gotify sever can;'t be local, or if it a return from making a req2uest to gotify and gotify is saying no private access allowed.
+
+I think it's the former.
+
+I dont know what config I'd need to change in rss-bridge to allow access ot local services.  This is a new config change I assume in relation to the PHP issues recently.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5159"
+                    >Commit 2a91a0b broke IPv6 support</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-26 18:51:05">
+                                2026-10-26 18:51:05                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Phantop                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Following commit 2a91a0b, IPv6-only domains no longer work. This is because the new anti-SSRF code is only written for IPv4. I'm unsure if this breaks any bridges, but it definitely causes issues for bridges that take arbitrary URLs, such as the CSS Selector Bridge
+
+Example test URL: https://rss-bridge.org/bridge01/?action=display&bridge=CssSelectorBridge&home_page=https%3A%2F%2Fwww.kamig.tech%2F&url_selector=a&url_pattern=&content_selector=&content_cleanup=&title_cleanup=&limit=&format=Html
+
+I have a very dirty patch that makes things work, but I'm not PR-ing it as it's probably not at all the best way to do things: https://github.com/Phantop/rss/blob/main/patches/ipv6.diff
+
+Here's the above bridge working on my own instance running that patch: https://rssb-0727.fly.dev/?action=display&bridge=CssSelectorBridge&home_page=https%3A%2F%2Fwww.kamig.tech%2F&url_selector=a&url_pattern=&content_selector=&content_cleanup=&title_cleanup=&limit=&format=Html                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5150"
+                    >cURL error SSL connection timeout: 28</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-22 23:47:59">
+                                2026-10-22 23:47:59                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Pizzabroodje                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    After updating from a september 2023 installation to latest master, I kept getting a cURL error in Marktplaatsbridge.
+
+It seems like this is caused by using HTTP/2 without curl-impersonate or BoringSSL. 
+Manually changing to HTTP/1.1 and uncommenting the useragent line in config seems to have partially solved the error.
+The error is on and off though so I'm still a bit clueless as to what's causing this.                 </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5144"
+                    >Security: HtmlFormat XSS filter is case-sensitive and misses event handlers/svg (fix in #5143); Host header can poison the feed cache</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-19 16:23:03">
+                                2026-10-19 16:23:03                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: tpq2030                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ## Summary                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5137"
+                    >CraigslistBridge: SSRF via unvalidated region parameter, bypasses intended craigslist.org-only host restriction</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-18 08:05:57">
+                                2026-10-18 08:05:57                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: carfeii                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ## Summary
+
+`CraigslistBridge` is designed to fetch search results only from `*.craigslist.org` subdomains, per its own parameter description ("The subdomain before craigslist.org in the URL"). It builds the fetch URL by direct string concatenation of the raw, unvalidated `region` input into the host position, with no `type`/`pattern` restriction on that parameter. A value containing a `/` character breaks out of the intended subdomain position, redirecting the bridge's server-side HTTP fetch to an arbitrary host of the caller's choosing. This is the same root cause and mechanism as the already-reported `BooruprojectBridge` finding in issue #5098, which explicitly names `CraigslistBridge` as a possible sibling instance.
+
+Affected versions: confirmed on commit `69a23d1222489b8e9e183353888081f1557bfa5e`.
+
+## Details
+
+`bridges/CraigslistBridge.php`:
+
+```php
+const PARAMETERS = [
+    [
+        'region' => [
+            'name' => 'Region',
+            'title' => 'The subdomain before craigslist.org in the URL',
+            'exampleValue' => 'sfbay',
+            'required' => true
+            // no 'type' -> defaults to 'text'
+            // no 'pattern' -> no format restriction at all
+        ],
+        'search' => [ ... ],
+        ...
+    ]
+];
+
+public function getURI()
+{
+    if (!is_null($this->getInput('region'))) {
+        $domain = 'https://' . $this->getInput('region') . '.craigslist.org/search/';
+        return urljoin($domain, $this->getInput('search'));
+    }
+    return parent::getURI();
+}
+
+public function collectData()
+{
+    $uri = $this->getURI();
+    $html = getSimpleHTMLDOM($uri);   // fetches the URL server-side
+    ...
+}
+```
+
+`region` has no `type`/`pattern` entry in `PARAMETERS`, so `lib/ParameterValidator.php` applies no format restriction to it. Because `region` is concatenated directly before the fixed `.craigslist.org/search/` suffix, a `/` in the input terminates the intended hostname early; everything after it becomes part of the path on the attacker-chosen host instead of the hostname. `urljoin()` (`lib/php-urljoin/src/urljoin.php`) then merges this already-malicious base string with the `search` parameter, but does not re-validate or restore the intended host.
+
+## Steps To Reproduce
+
+(available upon request)
+
+## Impact
+
+An RSS-Bridge operator who whitelists `CraigslistBridge` (believing, per the bridge's own parameter description, that it can only reach `*.craigslist.org`) can be made to issue arbitrary outbound HTTP requests to cloud instance-metadata endpoints (credential theft on AWS/GCP/Azure-hosted deployments), internal/private network services, or arbitrary external hosts as a proxy/redirector. Since RSS-Bridge caches and returns fetched content as a feed, response content from the attacker-chosen host may be partially reflected back to the requester through the generated feed's output.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5115"
+                    >rss-bridge using deprecated code as of current stable php 8.5.x</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-07 03:14:05">
+                                2026-10-07 03:14:05                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: zapovit                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+Running rss bridge using a php 8.5.x host presently generates stderr due to deprecated code:
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Install to AMP stack with at least php 8.5.10
+2. View server logs
+
+**Expected behavior**
+App should run using current stable release of php
+
+**Screenshots**
+Log entries on litespeedtech/openlitespeed 1.8.5-lsphp85:
+```
+[44] [172.22.0.3:57474#rss-bridge] [STDERR] [2026-10-07 02:58:28] rssbridge.ERROR (shutdown) 8192: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in lib/http.php line 195 
+
+[41] [172.22.0.3:42012#rss-bridge] [STDERR] [2026-10-07 02:58:11] rssbridge.ERROR (shutdown) 8192: The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead in bridges/FB2Bridge.php line 259 
+...
+[40] [172.22.0.5:56832#rss-bridge] [STDERR] [2026-10-07 03:01:04] rssbridge.ERROR (shutdown) 8192: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in lib/http.php line 195
+
+[40] [172.22.0.5:44460#rss-bridge] [STDERR] [2026-10-07 03:01:27] rssbridge.ERROR (shutdown) 8192: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in lib/http.php line 195 
+
+```
+**Desktop (please complete the following information):**
+
+**Sartphone (please complete the following information):**
+ 
+
+**Additional context**
+Installed as a php script to an openlitespeed docker container. Do not recall having seen these errors with php 8.4.x but can't confirm. Note that litespeed uses its own custom PHP api `lsphp`
+
+Hope this helps
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5110"
+                    >InstagramBridge gives a blank feed for this specific user.</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-05 04:10:05">
+                                2026-10-05 04:10:05                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: WinnerWind                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+When trying to make an instagram feed for the user `shencomix` (Public) then a blank feed is given. I tested this on a private instance and also the public instance.
+
+Instagram feeds for other users like `adamtots` (Public) work fine.
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Make a feed for `shencomix` on the InstagramBridge
+2. After a short wait, feed is blank.
+
+**Expected behavior**
+A feed to come.
+
+**Screenshots**
+N/A
+
+**Desktop (please complete the following information):**
+ - OS: Arch Linux x86_64
+ - Browser Librewolf
+ - Version Git
+
+**Smartphone (please complete the following information):**
+I don't have a smartphone
+
+**Additional context**
+Add any other context about the problem here.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5106"
+                    >adamtots - Picuki failed with: https://www.picuki.com/profile/adamtots resulted in 403 Forbidden</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-10-03 06:42:36">
+                                2026-10-03 06:42:36                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: WinnerWind                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ```
+CloudFlareException: https://www.picuki.com/profile/adamtots resulted in 403 Forbidden in lib/http.php line 32
+
+index.php(73): RssBridge->main()
+lib/RssBridge.php(39): RssBridge->{closure}()
+lib/RssBridge.php(37): BasicAuthMiddleware->__invoke()
+middlewares/BasicAuthMiddleware.php(13): RssBridge->{closure}()
+lib/RssBridge.php(37): CacheMiddleware->__invoke()
+middlewares/CacheMiddleware.php(44): RssBridge->{closure}()
+lib/RssBridge.php(37): ExceptionMiddleware->__invoke()
+middlewares/ExceptionMiddleware.php(17): RssBridge->{closure}()
+lib/RssBridge.php(37): SecurityMiddleware->__invoke()
+middlewares/SecurityMiddleware.php(19): RssBridge->{closure}()
+lib/RssBridge.php(37): MaintenanceMiddleware->__invoke()
+middlewares/MaintenanceMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(37): TokenAuthenticationMiddleware->__invoke()
+middlewares/TokenAuthenticationMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(34): DisplayAction->__invoke()
+actions/DisplayAction.php(54): DisplayAction->createResponse()
+actions/DisplayAction.php(89): PicukiBridge->collectData()
+bridges/PicukiBridge.php(52): getSimpleHTMLDOM()
+lib/contents.php(180): getContents()
+lib/contents.php(135): HttpException::fromResponse()
+lib/http.php(32)
+
+Query string: action=display&bridge=PicukiBridge&context=Username&u=adamtots&count=12&format=Html
+Version: 2025-08-05
+Os: Linux
+PHP version: 8.2.33
+```
+Maintainer: @marcus-at-localhost                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5101"
+                    >Username botb_musikplattform - Posts, Stories & Tags - Imgsed failed with: Unable to find user `botb_musikplattform`</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-30 10:54:51">
+                                2026-09-30 10:54:51                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: flxholle                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ```
+ClientException: Unable to find user `botb_musikplattform` in lib/utils.php line 256
+
+index.php(73): RssBridge->main()
+lib/RssBridge.php(39): RssBridge->{closure}()
+lib/RssBridge.php(37): BasicAuthMiddleware->__invoke()
+middlewares/BasicAuthMiddleware.php(13): RssBridge->{closure}()
+lib/RssBridge.php(37): CacheMiddleware->__invoke()
+middlewares/CacheMiddleware.php(44): RssBridge->{closure}()
+lib/RssBridge.php(37): ExceptionMiddleware->__invoke()
+middlewares/ExceptionMiddleware.php(17): RssBridge->{closure}()
+lib/RssBridge.php(37): SecurityMiddleware->__invoke()
+middlewares/SecurityMiddleware.php(19): RssBridge->{closure}()
+lib/RssBridge.php(37): MaintenanceMiddleware->__invoke()
+middlewares/MaintenanceMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(37): TokenAuthenticationMiddleware->__invoke()
+middlewares/TokenAuthenticationMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(34): DisplayAction->__invoke()
+actions/DisplayAction.php(54): DisplayAction->createResponse()
+actions/DisplayAction.php(89): ImgsedBridge->collectData()
+bridges/ImgsedBridge.php(62): throwClientException()
+lib/utils.php(256)
+
+Query string: action=display&post=on&story=on&tagged=on&context=Username&u=botb_musikplattform&bridge=ImgsedBridge&format=Html
+Version: 2025-08-05
+Os: Linux
+PHP version: 8.2.33
+```
+Maintainer: @sysadminstory                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5098"
+                    >BooruprojectBridge: SSRF via unvalidated 'i' parameter, bypasses intended booru.org-only host restriction</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-20 15:35:12">
+                                2026-09-20 15:35:12                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: router0mail                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ## Summary
+`BooruprojectBridge` is designed to fetch content only from `*.booru.org` subdomains -- the UI explicitly labels its `i` parameter as "Booru subdomain (subdomain.booru.org)". However, the bridge builds the fetch URL by naive string concatenation of the raw, unvalidated `i` input into the host position, and RSS-Bridge's parameter validator applies **no format restriction** to this field (no `type`, no `pattern`). An attacker can supply a value containing a `/` character to break out of the intended subdomain position and redirect the bridge's server-side HTTP fetch to an arbitrary host of their choosing -- completely bypassing the bridge author's intended `booru.org`-only restriction.
+
+This is not the generic "RSS-Bridge fetches arbitrary sites by design" risk (that applies to bridges that intentionally accept a full URL, e.g. `XPathBridge`, `MoinMoinBridge`); `BooruprojectBridge` explicitly does **not** intend to accept an arbitrary host, only a subdomain label, and that restriction is what's broken.
+
+## Affected Component
+`bridges/BooruprojectBridge.php` (extends `bridges/DanbooruBridge.php`), current `main` branch.
+
+## Root Cause
+```php
+// bridges/BooruprojectBridge.php
+const PARAMETERS = [
+    'global' => [
+        'p' => [ 'name' => 'page', 'defaultValue' => 0, 'type' => 'number' ],
+        't' => [ 'name' => 'tags', 'required' => true, 'exampleValue' => 'tagme', ... ]
+    ],
+    'Booru subdomain (subdomain.booru.org)' => [
+        'i' => [
+            'name' => 'Subdomain',
+            'required' => true,
+            'exampleValue'  => 'rm'
+            // no 'type' -> defaults to 'text'
+            // no 'pattern' -> no format restriction at all
+        ]
+    ]
+];
+...
+protected function getURI()
+{
+    if (!is_null($this->getInput('i'))) {
+        return 'https://' . $this->getInput('i') . '.booru.org/';   // line 63
+    }
+    ...
+}
+```
+
+```php
+// bridges/DanbooruBridge.php
+protected function getFullURI()
+{
+    return $this->getURI()
+    . 'posts?&page=' . $this->getInput('p')
+    . '&tags=' . urlencode($this->getInput('t'));
+}
+public function collectData()
+{
+    $html = getSimpleHTMLDOMCached($this->getFullURI());   // fetches the URL server-side
+    ...
+}
+```
+
+`lib/ParameterValidator.php`'s `validateTextValue()` falls back to bare `filter_var($value)` (no filter constant = no-op passthrough) when no `pattern` is set for a `text`-type parameter -- confirmed via standalone PHP: `filter_var("169.254.169.254/latest/meta-data/")` returns the string unmodified.
+
+Because `i` is concatenated directly before the fixed `.booru.org/` suffix, a `/` in the attacker's input terminates the intended hostname early. Everything after that `/` (including the literal `.booru.org/` suffix and the rest of the query string) becomes part of the **path** on the attacker-chosen host instead of the hostname.
+
+## Proof of Concept (isolated-algorithm-verified)
+```php
+<?php
+$value = "169.254.169.254/latest/meta-data/";
+var_dump(filter_var($value));
+// string(35) "169.254.169.254/latest/meta-data/"   <- passed through unmodified
+
+$uri = 'https://' . $value . '.booru.org/';
+echo $uri . "\n";
+// https://169.254.169.254/latest/meta-data/.booru.org/
+
+$full = $uri . 'index.php?page=post&s=list&pid=0&tags=tagme';
+echo $full . "\n";
+// https://169.254.169.254/latest/meta-data/.booru.org/index.php?page=post&s=list&pid=0&tags=tagme
+```
+
+Resulting live request against an RSS-Bridge instance:
+```
+GET /?action=display&format=Atom&bridge=Booruproject&t=tagme&i=169.254.169.254%2Flatest%2Fmeta-data%2F
+```
+causes the server to issue a GET request to `https://169.254.169.254/latest/meta-data/.booru.org/index.php?...` -- i.e. to the AWS instance-metadata IP, or any other internal/attacker host of the requester's choosing, not to any `*.booru.org` host as the bridge's own parameter label promises.
+
+## Areas checked, confirmed clean (same shape, correctly guarded)
+- `bridges/NewgroundsBridge.php` -- same host-concatenation shape, but `collectData()` runs `preg_match('/^\w+$/', $username)` before use, rejecting `/`. Not exploitable.
+- `GroupBundNaturschutzBridge.php`, `OnVaSortirBridge.php`, `NewOnNetflixBridge.php`, `WebfailBridge.php` -- same shape, but all use `type: list` parameters restricted server-side to a hardcoded `values` array. Not exploitable.
+
+## Possible sibling instance, not separately verified here
+`bridges/CraigslistBridge.php` -- `region` is free-text feeding `'https://' . region . '.craigslist.org/search/'`, structurally identical. Worth checking with the same fix.
+
+## Impact
+An RSS-Bridge operator who whitelists `BooruprojectBridge` -- believing (per the bridge's own UI label) that it can only reach `*.booru.org` -- can be made to issue arbitrary outbound HTTP requests to cloud metadata endpoints (credential theft on AWS/GCP/Azure-hosted instances), internal/private network services, or arbitrary external hosts as a proxy/redirector. Since RSS-Bridge caches and returns fetched content as a feed, response content may also be partially reflected back to the requester.
+
+## Suggested Fix
+Add a `pattern` (e.g. `'pattern' => '[\w-]+'`) to the `i` parameter in `BooruprojectBridge::PARAMETERS`, mirroring the `\w+` validation already used in `NewgroundsBridge`. More generally, any bridge parameter concatenated into a URL's authority/host component before validation should be restricted to `^[\w-]+$` at the parameter-definition level, since `type: text` performs no sanitization by default. Worth auditing all `PARAMETERS` entries used in host-position string concatenation (see `CraigslistBridge.php` noted above).
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5095"
+                    >403 on ArsTechnica bridge</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-17 21:56:45">
+                                2026-09-17 21:56:45                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Zlewness                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+Details
+Type: HttpException
+Code: 403
+Message: https://arstechnica.com/ai/2026/09/apple-reportedly-building-server-packed-with-m-series-ultra-chips-for-ai/ resulted in 403 Forbidden
+File: lib/http.php
+Line: 34
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to 'https://rss-bridge.org/bridge01/?action=display&bridge=ArsTechnicaBridge&section=index&format=Html'
+2. See error
+
+**Additional context**
+If you change the scraper to impersonate a browser better, with browser headers like a `User-Agent`, and `Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Sec-Fetch-User: ?1` 
+then ArsTechnica allows readers to scrape it without 403.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5094"
+                    >Username ur._.sanyaaa - Posts, Stories & Tags - Imgsed Bridge failed with: Unable to find user `ur._.sanyaaa`</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-15 03:45:47">
+                                2026-09-15 03:45:47                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Kamoksh                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ```
+Exception: Unable to find user `ur._.sanyaaa` in bridges/ImgsedBridge.php line 62
+
+index.php(68): RssBridge->main()
+lib/RssBridge.php(39): RssBridge->{closure}()
+lib/RssBridge.php(37): CacheMiddleware->__invoke()
+middlewares/CacheMiddleware.php(44): RssBridge->{closure}()
+lib/RssBridge.php(37): ExceptionMiddleware->__invoke()
+middlewares/ExceptionMiddleware.php(17): RssBridge->{closure}()
+lib/RssBridge.php(37): SecurityMiddleware->__invoke()
+middlewares/SecurityMiddleware.php(19): RssBridge->{closure}()
+lib/RssBridge.php(37): MaintenanceMiddleware->__invoke()
+middlewares/MaintenanceMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(37): BasicAuthMiddleware->__invoke()
+middlewares/BasicAuthMiddleware.php(13): RssBridge->{closure}()
+lib/RssBridge.php(37): TokenAuthenticationMiddleware->__invoke()
+middlewares/TokenAuthenticationMiddleware.php(10): RssBridge->{closure}()
+lib/RssBridge.php(34): DisplayAction->__invoke()
+actions/DisplayAction.php(54): DisplayAction->createResponse()
+actions/DisplayAction.php(90): ImgsedBridge->collectData()
+bridges/ImgsedBridge.php(62)
+
+Query string: action=display&bridge=ImgsedBridge&context=Username&u=ur._.sanyaaa&post=on&story=on&tagged=on&format=Html
+Version: 2025-01-26 (git.master.b52f015)
+Os: Linux
+PHP version: 7.4.33
+```
+Maintainer: @sysadminstory                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
