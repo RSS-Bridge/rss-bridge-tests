@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>Mailman2Bridge</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://list.org" target="_blank">Mailman2Bridge</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-Mailman2Bridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=Mailman2Bridge&amp;context=Mailman+2&amp;url=https%3A%2F%2Fmailman.nginx.org%2Fpipermail%2Fnginx-announce%2F&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://mailman.nginx.org/pipermail/nginx-announce/2025/BY63B4EFDM7IA67PH7YADWSYUYPIMLLR.html"
+                    >[nginx-announce] nginx-1.29.1</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2025-08-13 17:25:27">
+                                2025-08-13 17:25:27                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: pluknet@nginx.com (Sergey Kandaurov)                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Changes with nginx 1.29.1                                        13 Aug 2025<br />
+<br />
+    *) Security: processing of a specially crafted login/password when using<br />
+       the "none" authentication method in the ngx_mail_smtp_module might<br />
+       cause worker process memory disclosure to the authentication server<br />
+       (CVE-2025-53859).<br />
+<br />
+    *) Change: now TLSv1.3 certificate compression is disabled by default.<br />
+<br />
+    *) Feature: the "ssl_certificate_compression" directive.<br />
+<br />
+    *) Feature: support for 0-RTT in QUIC when using OpenSSL 3.5.1 or newer.<br />
+<br />
+    *) Bugfix: the 103 response might be buffered when using HTTP/2 and the<br />
+       "early_hints" directive.<br />
+<br />
+    *) Bugfix: in handling "Host" and ":authority" header lines with equal<br />
+       values when using HTTP/2; the bug had appeared in 1.17.9.<br />
+<br />
+    *) Bugfix: in handling "Host" header lines with a port when using<br />
+       HTTP/3.<br />
+<br />
+    *) Bugfix: nginx could not be built on NetBSD 10.0.<br />
+<br />
+    *) Bugfix: in the "none" parameter of the "smtp_auth" directive.<br />
+<br />
+<br />
+-- <br />
+Sergey Kandaurov                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://mailman.nginx.org/pipermail/nginx-announce/2025/34YD7LU3RBWOYV2PQTIXHSEHQVPNEYB5.html"
+                    >[nginx-announce] nginx security advisory (CVE-2025-53859)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2025-08-13 17:19:56">
+                                2025-08-13 17:19:56                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: pluknet@nginx.com (Sergey Kandaurov)                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    A security issue was identified in ngx_mail_smtp_module,<br />
+which might allow an attacker to cause buffer over-read,<br />
+potentially resulting in sensitive information leak<br />
+in a HTTP request to the authentication server (CVE-2025-53859).<br />
+<br />
+The issue happens during the SMTP authentication process and requires<br />
+the attacker to make preparations against the target system to extract<br />
+the leaked data.<br />
+<br />
+The issue affects nginx 0.7.22-1.29.0.<br />
+The issue is fixed in nginx 1.29.1.<br />
+<br />
+For older versions, any of the following measures can be used<br />
+as a temporary workaround:<br />
+<br />
+(1) disable the "none" parameter in the "smtp_auth" directive.<br />
+(2) remove the "Auth-Wait" header line in the authentication server response.<br />
+<br />
+Patch for the issue can be found here:<br />
+<br />
+https://nginx.org/download/patch.2025.smtp.txt<br />
+<br />
+-- <br />
+Sergey Kandaurov                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://mailman.nginx.org/pipermail/nginx-announce/2025/H2BZSCWSIKMSWGIOLVJF3C3EKOTMSTA5.html"
+                    >[nginx-announce] njs-0.9.1</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2025-07-10 21:38:24">
+                                2025-07-10 21:38:24                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: xeioex@nginx.com (Dmitry Volyntsev)                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Hello,<br />
+<br />
+I'm glad to announce a new release of NGINX JavaScript module (njs).<br />
+<br />
+This release adds Fetch API support to the QuickJS engine, bringing<br />
+it to feature parity with njs. Additionally, the shared dictionary now<br />
+includes state file support, allowing its contents to persist across<br />
+nginx restarts.<br />
+<br />
+Read more about QuickJS support:<br />
+     https://blog.nginx.org/blog/quickjs-engine-support-for-njs<br />
+<br />
+Learn more about njs:<br />
+<br />
+- Overview and introduction:<br />
+       https://nginx.org/en/docs/njs/<br />
+- NGINX JavaScript in Your Web Server Configuration:<br />
+       https://youtu.be/Jc_L6UffFOs<br />
+- Extending NGINX with Custom Code:<br />
+       https://youtu.be/0CVhq4AUU7M<br />
+- Using node modules with njs:<br />
+       https://nginx.org/en/docs/njs/node_modules.html<br />
+- Writing njs code using TypeScript definition files:<br />
+       https://nginx.org/en/docs/njs/typescript.html<br />
+<br />
+Feel free to try it and give us feedback on:<br />
+<br />
+- Github:<br />
+       https://github.com/nginx/njs/issues<br />
+<br />
+Additional examples and howtos can be found here:<br />
+<br />
+- Github:<br />
+       https://github.com/nginx/njs-examples<br />
+<br />
+Changes with njs 0.9.1                                       10 Jul 2025<br />
+<br />
+     nginx modules:<br />
+<br />
+     *) Feature: added Fetch API for QuickJS engine.<br />
+<br />
+     *) Feature: added state file for a shared dictionary.<br />
+<br />
+     *) Bugfix: fixed handling of Content-Length header when<br />
+        a body is provided for Fetch API.<br />
+<br />
+     *) Bugfix: fixed qjs engine after bellard/quickjs at 458c34d2.<br />
+<br />
+     *) Bugfix: fixed NULL pointer dereference when processing<br />
+        If-* headers.<br />
+<br />
+     Core:<br />
+<br />
+     *) Feature: added ECDH support for WebCrypto.<br />
+<br />
+     *) Improvement: reduced memory consumption by the object hash.<br />
+        The new hash uses 42% less memory per element.<br />
+<br />
+     *) Improvement: reduced memory consumption for concatenation of<br />
+        numbers and strings.<br />
+<br />
+     *) Improvement: reduced memory consumption of<br />
+        String.prototype.concat() with scalar values.<br />
+<br />
+     *) Bugfix: fixed segfault in njs_property_query().<br />
+        The issue was introduced in b28e50b1 (0.9.0).<br />
+<br />
+     *) Bugfix: fixed Function constructor template injection.<br />
+<br />
+     *) Bugfix: fixed GCC compilation with O3 optimization level.<br />
+<br />
+     *) Bugfix: fixed constant is too large for 'long' warning<br />
+        on MIPS -mabi=n32.<br />
+<br />
+     *) Bugfix: fixed compilation with GCC 4.1.<br />
+<br />
+     *) Bugfix: fixed %TypedArray%.from() with the buffer is detached<br />
+        by the mapper.<br />
+<br />
+     *) Bugfix: fixed %TypedArray%.prototype.slice() with overlapping<br />
+        buffers.<br />
+<br />
+     *) Bugfix: fixed handling of detached buffers for typed arrays.<br />
+<br />
+     *) Bugfix: fixed frame saving for async functions with<br />
+        closures.<br />
+<br />
+     *) Bugfix: fixed RegExp compilation of patterns with<br />
+        escaped '[' characters.                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://mailman.nginx.org/pipermail/nginx-announce/2025/DJRIH5GONBXBAVVKUAB7DNEMTPDKBZXY.html"
+                    >[nginx-announce] nginx-1.29.0</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2025-06-24 19:01:05">
+                                2025-06-24 19:01:05                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: pluknet@nginx.com (Sergey Kandaurov)                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Changes with nginx 1.29.0                                        24 Jun 2025<br />
+<br />
+    *) Feature: support for response code 103 from proxy and gRPC backends;<br />
+       the "early_hints" directive.<br />
+<br />
+    *) Feature: loading of secret keys from hardware tokens with OpenSSL<br />
+       provider.<br />
+<br />
+    *) Feature: support for the "so_keepalive" parameter of the "listen"<br />
+       directive on macOS.<br />
+<br />
+    *) Change: the logging level of SSL errors in a QUIC handshake has been<br />
+       changed from "error" to "crit" for critical errors, and to "info" for<br />
+       the rest; the logging level of unsupported QUIC transport parameters<br />
+       has been lowered from "info" to "debug".<br />
+<br />
+    *) Change: the native nginx/Windows binary release is now built using<br />
+       Windows SDK 10.<br />
+<br />
+    *) Bugfix: nginx could not be built by gcc 15 if ngx_http_v2_module or<br />
+       ngx_http_v3_module modules were used.<br />
+<br />
+    *) Bugfix: nginx might not be built by gcc 14 or newer with -O3 -flto<br />
+       optimization if ngx_http_v3_module was used.<br />
+<br />
+    *) Bugfixes and improvements in HTTP/3.<br />
+<br />
+<br />
+-- <br />
+Sergey Kandaurov                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://mailman.nginx.org/pipermail/nginx-announce/2025/O4FLSPVILJBQYRXB32XXRPGE5WQRH6BL.html"
+                    >[nginx-announce] njs-0.9.0</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2025-05-06 19:36:18">
+                                2025-05-06 19:36:18                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: xeioex@nginx.com (Dmitry Volyntsev)                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Hello,<br />
+<br />
+I'm glad to announce a new release of NGINX JavaScript module (njs).<br />
+<br />
+This release features a 30% performance improvement for the njs engine<br />
+and support for GCC 15.<br />
+<br />
+Learn more about njs:<br />
+<br />
+- Overview and introduction:<br />
+       https://nginx.org/en/docs/njs/<br />
+- NGINX JavaScript in Your Web Server Configuration:<br />
+       https://youtu.be/Jc_L6UffFOs<br />
+- Extending NGINX with Custom Code:<br />
+       https://youtu.be/0CVhq4AUU7M<br />
+- Using node modules with njs:<br />
+       https://nginx.org/en/docs/njs/node_modules.html<br />
+- Writing njs code using TypeScript definition files:<br />
+       https://nginx.org/en/docs/njs/typescript.html<br />
+<br />
+Feel free to try it and give us feedback on:<br />
+<br />
+- Github:<br />
+       https://github.com/nginx/njs/issues<br />
+<br />
+Additional examples and howtos can be found here:<br />
+<br />
+- Github:<br />
+       https://github.com/nginx/njs-examples<br />
+<br />
+Changes with njs 0.9.0                                       06 May 2025<br />
+<br />
+      Core:<br />
+<br />
+      *) Feature: refactored working with built-in strings, symbols<br />
+         and small integers.<br />
+         Performance improvements (arewefastyet/benchmarks/v8-v7 benchmark):<br />
+         Richards: +57% (631 → 989)<br />
+         Crypto: +7% (1445 → 1551)<br />
+         RayTrace: +37% (562 → 772)<br />
+         NavierStokes: +20% (2062 → 2465)<br />
+         Overall score: +29% (1014 → 1307)<br />
+<br />
+     *) Bugfix: fixed handling of undefined values of a captured group<br />
+        in RegExp.prototype[Symbol.split]().<br />
+<br />
+     *) Bugfix: fixed GCC 15 build with <br />
+-Wunterminated-string-initialization.                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
