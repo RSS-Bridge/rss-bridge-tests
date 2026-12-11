@@ -1,0 +1,2460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>LWN Free Weekly Edition</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://lwn.net/free/bigpage" target="_blank">LWN Free Weekly Edition</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-LWNprevBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1110270/"
+                    >Asymmetric cryptography is feeling the squeeze</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>December 1, 2026
+           </div>
+<style>
+math { font-size: larger; }
+</style>
+
+<p>
+Asymmetric cryptography depends on having problems that are easy to solve if some
+private information is known, and hard to solve otherwise. What exactly "easy" and
+"hard" mean in this context may need some rethinking, however, following recent
+mathematical discoveries.
+Integer factorization (which
+<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
+RSA</a> encryption relies on)
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&amp;version=1">
+has been discovered to be easier</a> than previously thought.
+Researchers from
+the Max Planck Institute for Security and Privacy and Ruhr University Bochum
+may have also figured out how to
+<a href="https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/refs/heads/main/subexponential-ecdl.pdf">
+solve the discrete-logarithm problem</a> (which
+<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
+elliptic-curve cryptography</a> relies on)
+in sub-exponential time on a classical computer.
+Researchers from
+<a href="https://www.zju.edu.cn/english/">
+Zhejiang University</a> then refined that algorithm to
+<a href="https://eprint.iacr.org/2026/3020.pdf">operate deterministically</a>.
+[Edit: this article originally attributed the whole discovery to Zhejiang
+University, which is incorrect.]
+Finally, a
+<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
+separate advance</a> may
+<a href="https://cirg.org/statements/1/">
+expose theoretical flaws</a> in the most common <a href="/Articles/973231/">post-quantum
+lattice-based encryption</a>.
+None of these discoveries pose
+practical risks to existing cryptosystems, but they do show that simply
+increasing key sizes will not be enough to keep cryptography safe in the long term.
+</p>
+
+<h4>Background</h4>
+
+<p>
+There is one obvious way to break any kind of encryption: just try every
+possible key and see if one of them works. If keys are N bits, then there are
+<math><msup><mn>2</mn><mi>N</mi></msup></math>
+possible keys to try, and any attempt at brute force must take
+time asymptotically proportional to
+<math><msup><mn>2</mn><mi>N</mi></msup></math>
+operations.
+Symmetric encryption, which assumes that both parties already have a shared
+secret key, is not known to have any way to do better than that
+(except for
+<a href="https://en.wikipedia.org/wiki/Grover%27s_algorithm">
+Grover's algorithm</a> on a quantum computer, which can do
+the brute forcing in only
+
+<math><msqrt><msup><mn>2</mn><mi>N</mi></msup></msqrt></math> [edited to correct
+a typo]
+operations). There are, however,
+algorithms that can break asymmetric encryption more quickly than brute-force.
+Asymmetric encryption
+allows two parties without an existing shared secret to communicate
+securely and underlies almost all security on the internet.
+To keep their security comparable to that of symmetric-encryption algorithms,
+asymmetric-encryption algorithms compensate by making the keys much larger.
+</p>
+
+<p>
+RSA encryption relies on the fact that it is difficult to determine the prime
+factors of some numbers. Most numbers have small prime factors, which makes it
+easy to reduce the size of the problem; numbers whose only prime factors are,
+themselves, large, are believed to be difficult to factor. An RSA public key is
+based on such a number, although there are additional steps involved. Anyone
+capable of factoring the public key can recover the private key.
+</p>
+
+<p>
+The
+<a href="https://arxiv.org/abs/2010.05450">
+best proven integer-factorization algorithm</a> that was known in
+September 2026 and was applicable to RSA took a number of operations
+asymptotically proportional
+to <math><msup><mn>2</mn><mfrac><mrow><mi>N</mi></mrow>5</mfrac></msup></math>.
+[Edit: the
+<a href="https://en.wikipedia.org/wiki/General_number_field_sieve">
+general number field sieve</a> is faster in practice, but not proven to be
+faster in all cases.]
+As a consequence, RSA keys that are 3072 bits long are generally considered to
+provide equivalent security to 128-bit symmetric-encryption keys.
+</p>
+
+<p>
+The elliptic curves used in cryptography have a similar story. Each elliptic
+curve is a set of discrete points constructed from an underlying finite field to
+fit on a particular shape of curve. Those points can be combined using an
+operation that is somewhat analogous to multiplication. Repeatedly performing
+the operation is therefore an analog of exponentiation. Reversing the process to
+determine which power a particular base point has been raised to in order to
+produce a result, is known as the
+<a href="https://en.wikipedia.org/wiki/Discrete_logarithm">
+discrete logarithm</a>, and is also believed to be hard.
+</p>
+
+<p>
+The best known
+algorithm for the discrete-logarithm problem is
+<a href="https://en.wikipedia.org/wiki/Pollard's_rho_algorithm_for_logarithms">
+Pollard's rho algorithm for logarithms</a>,
+which takes a number of operations
+proportional to
+<math><msqrt><msup><mn>2</mn><mi>N</mi></msup></msqrt></math>, [edited to
+correct a typo]
+where <math><msup><mn>2</mn><mi>N</mi></msup></math> is the size of the <b>cyclic
+subgroup generated by some chosen point, usually chosen such that it is
+close to</b> the size of the underlying finite
+field. Elliptic-curve-based protocols generally pick finite fields that are
+bigger than 256 bits, so that they have 128-bit equivalent security.
+</p>
+
+<p>
+Lattice-based cryptography, which is most famous for its use in "post-quantum"
+encryption schemes, is probably the strongest of the three main families of
+asymmetric encryption in use today. It depends on the difficulty of correcting
+certain classes of errors in equations over integer lattices (discrete arrays of
+points in high-dimensional space with even spacing between points), a problem
+known as <a href="https://en.wikipedia.org/wiki/Learning_with_errors">learning
+with errors</a>. Lattice-based cryptosystems, such as the NIST-standardized
+ML-KEM, also need large key sizes for security. NIST's medium-sized lattice keys
+are 15,616 bits.
+</p>
+
+<p>
+As long as increasing key sizes makes an attacker spend much more
+computing power to break the encryption than a user needs to perform the
+encryption, there has always been something of a safety net against better
+attacks: just keep increasing the key size.
+</p>
+
+<h4>New limits</h4>
+
+<p>
+In October 2026, OpenAI and Anthropic both released papers providing a new
+algorithm for the
+<a href="https://en.wikipedia.org/wiki/Boolean_satisfiability_problem#3-satisfiability">
+3-SAT problem</a>. Take N boolean variables and construct a list of clauses that must
+all be true. Each clause has the form "A or B or C" where A, B, and C are either
+a boolean variable or its negation. The 3-SAT problem asks whether there is any
+way to assign true and false values to the variables that makes the whole list
+of clauses true. 3-SAT is a classical example of a hard problem that other hard
+problems can be expressed in terms of. Many other problems, such as
+<a href="https://en.wikipedia.org/wiki/Knapsack_problem">knapsack packing</a>,
+can be rewritten as 3-SAT problems.
+</p>
+
+<p>The
+<a href="https://shivakintali.github.io/papers/ETH.pdf">
+newly discovered algorithm</a> is capable of solving 3-SAT in subexponential time:
+for any positive choice of a number ε, it is possible to solve
+3-SAT in time asymptotically proportional to
+<math><msup><mn>2</mn><mi>εN</mi></msup></math>.
+As ε gets smaller,
+the amount of up-front work that the algorithm has to do grows, but never by
+more than the time it saves for large enough inputs. The longstanding
+<a href="https://en.wikipedia.org/wiki/Exponential_time_hypothesis">
+exponential-time hypothesis</a> (ETH) that the linked paper disproves
+was the supposition that 3-SAT could not be solved so quickly. Since 3-SAT is so
+general, a way to use the same theoretical framework to factor integers in
+subexponential time was published
+less than a day after the disproof of the ETH.
+</p>
+
+<p>
+It took until the end of October for that logic to be applied to elliptic curves, and
+the results weren't as dramatic. The algorithm published by Max Planck and Ruhr
+University researchers can solve the discrete-logarithm problem in time asymptotically
+proportional to:
+</p>
+
+<math display="block" style="font-size: x-large;" xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>N</mi>
+    <mfrac>
+      <mn>1</mn>
+      <msqrt>
+        <mi>ln</mi>
+        <mo>⁡</mo>
+        <mi>ln</mi>
+        <mo>⁡</mo>
+        <msub>
+          <mi>log</mi>
+          <mn>2</mn>
+        </msub>
+        <mo>⁡</mo>
+        <mi>N</mi>
+      </msqrt>
+    </mfrac>
+  </msup>
+</math>
+
+<p>
+which is faster than Pollard's rho algorithm.
+</p>
+
+<p>
+The caveat is that the new algorithms are
+<a href="https://en.wikipedia.org/wiki/Galactic_algorithm">
+"galactic"</a>: they are faster for large
+enough inputs, but for inputs of a practical size, they are still slower. This
+is why their running times are given only as asymptotic proportionalities, and
+not as plain numbers. So,
+public keys cannot be factored any faster with this new knowledge. But, these
+new results
+set an implied upper bound on the size of RSA and elliptic-curve public
+keys: past a certain threshold,
+increasing the size of the key will no longer increase the amount of work
+attackers have to do any faster than the amount of work it takes to encrypt.
+Since algorithms only improve over time, RSA and elliptic-curve cryptography
+are being squeezed between
+algorithmic improvements from below (requiring larger key sizes) and above
+(setting a limit on how big those key sizes can be).
+</p>
+
+<p>
+Right now, that upper bound is comfortably far away. The crossover point for
+elliptic curves lies somewhere around 2<sup>4096</sup>-bit finite fields. If
+there turns out to be a more efficient way to compute 3-SAT, or if researchers
+find additional simplifications, that number could come down quickly. The
+research is too new for there to be any follow-up papers at the moment, but,
+historically, algorithmic breakthroughs of this kind are often followed by a
+period of rapid progress before research hits a wall again.
+</p>
+
+<p>
+Complexity-theory researcher Scott Aaronson said, in a
+<a href="https://scottaaronson.blog/?p=10387">
+recent blog post</a>:
+</p>
+
+<blockquote class="bq">
+I have specific information that the labs will soon release a major
+breakthrough in theoretical cryptanalysis—which breakthrough, however, <em>will not
+lead to imminent danger</em> for any currently deployed cryptosystems. I wish I could
+tell you more about that, but I can't on the record. And then, separately from
+that, I've heard endless rumors and speculations about what else the labs might
+have, including breaks that would cause imminent danger if they were real. And
+I'm forced to take such rumors seriously, given how many previous rumors about
+mathematical breakthroughs at the labs have turned out to be correct, and given
+also that, just on priors, it would be astonishing good luck if all our current
+crypto protocols managed to survive the onslaught of the newly superhuman AI
+mathematicians without a scratch. But I don't have any specific, actionable
+information there.
+</blockquote>
+
+<p>
+His statement
+<a href="https://scottaaronson.blog/?p=10405">appears</a> to have been referring
+to Anthropic's discovery of a way to break the most common form of lattice-based
+cryptography more quickly on a quantum computer. That algorithm is also
+galactic, and only applies to a subset of all hard lattice problems, leaving
+lattice-based cryptography under less pressure than elliptic-curve cryptography. Still, this is undoubtedly not
+the end of cryptographically relevant algorithmic breakthroughs.
+</p>
+
+<p>
+We have never had a proof that the problems underlying asymmetric cryptography
+are difficult, only a feeling that they must be based on the fact that decades
+of work by mathematicians had not made the problems much easier. Now, we know
+for a fact that the problems are not hard in a rigorous mathematical sense, only
+hard in an economic and engineering sense. Practically, the discoveries of the
+past few months have not changed the security and feasibility of our encryption
+systems; emotionally, it may be a good time to reflect on what assumptions our
+digital security relies on, and whether we are
+prepared to trust them going forward.
+</p>
+<p><a href="/Articles/1110270/#Comments">Comments (59 posted)</a>
+</p><p>
+<a name="1110591"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1110591/"
+                    >Hardening system-call dispatch</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>December 2, 2026
+           </div>
+Much of the work the kernel does is in response to system calls, each of
+which is identified by a unique number.  When the kernel receives a
+system-call request, it must map that number to a specific function to call
+within the kernel.  This dispatch operation, clearly, must be carefully
+done; if dispatch goes off the rails, the integrity and security of the
+system will be lost in the ensuing wreckage.  So it is not surprising that
+attackers often focus on system-call dispatch as a way to compromise a
+system.  Much work has been done to harden this part of the kernel over the
+years; <a href="/ml/all/20261102112549.714541309@infradead.org">this
+early-November patch series</a> from Peter Zijlstra is a set of small
+changes that aims to increase the security of this crucial kernel
+operation.
+<p>
+Since a system call is identified by a small integer, the obvious way to
+dispatch system calls is with some sort of <tt>switch</tt> statement:
+</p><p>
+</p><pre>
+    switch (sys_call_number) {
+      case 0: return sys_read(args);
+      case 1: return sys_write(args);
+      /* 471 more on x86_64 */
+    };
+</pre>
+<p>
+The actual implementation (for x86_64 systems) can be seen in <a href="https://elixir.bootlin.com/linux/v7.3.4/source/arch/x86/entry/syscall_64.c#L34"><tt>arch/x86/entry/syscall_64.c</tt></a>,
+though there is, inevitably, some macro magic involved.  When the compiler
+sees this statement, its logical response is to create a long table of
+pointers to the system-call implementations, then (after a bounds check)
+implement the <tt>switch</tt> as an indirect call, using the system-call
+number as in index into that long table.  The result is efficient in both
+space and time.
+</p><p>
+It is also, however, a weak point for security.  When the CPU is executing
+speculatively, it may generate calls from system-call numbers that are far
+out of range, leading to (speculative) execution of unexpected code.  For
+this reason, kernel configurations that include speculative-execution
+defenses also build the kernel with the <tt>-fno-jump-tables</tt> compiler
+option, which forces the compiler to emit code that does a binary search
+through the system-call-number space to find the right function to call.
+The result is slower and larger, but it also eliminates the indirect call;
+that, in turn, eliminates the need to use <a href="https://support.google.com/faqs/answer/7625886">retpolines</a>, which
+have their own performance costs, in system-call dispatch.
+</p><p>
+The <a href="/ml/all/20261102114000.436794287@infradead.org">first
+patch</a> in Zijlstra's series simply causes the x86 kernel build to use
+<tt>-fno-jump-tables</tt> in all cases, regardless of other configuration
+settings.  The result is more uniformity across kernel configurations, and
+the ability to remove some speculative-execution barriers in the
+system-call path.
+</p><p>
+This change brings another advantage, though.  Current systems increasingly
+use <a href="/Articles/1098670/">forward-edge control-flow integrity</a> as
+a defense against compromise.  Any place in the kernel where indirect
+function calls are made is a potential target for an attacker; system-call
+dispatch (when jump tables are used) is just one example.  Control-flow
+integrity defends the system against unintended indirect calls by adding a
+special marker to the prologue of functions that are intended to be the
+target of an indirect call.  At run time, whenever an indirect call is
+executed, a check is made to ensure that this marker exists; otherwise a
+trap is generated.  Some implementations can also ensure that the prototype
+of the called function matches the caller's expectation.
+</p><p>
+When jump tables are <i>not</i> used to implement system-call dispatch, there is
+no code in the kernel that will call any of the system-call implementations
+indirectly.  That, in turn, means that those functions can be explicitly
+marked as <i>not</i> being legitimate targets of indirect calls; <a href="/ml/all/20261102114000.771366690@infradead.org">the fourth patch</a>
+in the series does exactly that.  The result is hundreds of potential
+target functions in the kernel that are no longer callable indirectly,
+making it harder for an attacker who is able to corrupt an indirect call to
+compromise the system.
+</p><p>
+Meanwhile, the <a href="/ml/all/20261102114000.661335545@infradead.org">third patch</a>
+describes the current ability to place breakpoints and kernel probes in the
+system-call-dispatch path as "<q>unfortunate</q>".  The ability to
+intercept kernel execution at that point could open the door to a number of
+actions, such as perhaps adding a new private system call, that the kernel
+developers would rather avoid.  This patch aims to prevent that from
+happening; understanding it requires a bit of context.
+</p><p>
+Normally, all kernel code is open to "instrumentation" — the placement of
+kprobes, tracepoints, and such.  There are places, though, where that
+cannot be allowed, usually because they would perturb the operation of the
+kernel at a sensitive point, or because the instrumentation subsystem
+itself is not prepared to be invoked there.  Functions that should not be
+accessed in this way are declared with the <tt>noinstr</tt> attribute; see,
+for example, the definition of <a href="https://elixir.bootlin.com/linux/v7.3.4/source/drivers/cpuidle/cpuidle.c#L211"><tt>cpuidle_enter_state()</tt></a>.
+Functions that are marked this way are placed into a special executable
+section that instrumentation cannot reach.
+</p><p>
+What happens, though, when a <tt>noinstr</tt> function calls another
+function where instrumentation is allowed?  The answer depends entirely
+upon the context.  In places where the use of instrumentation is not safe
+at all, such a call would be an error; it would expose that code to
+perturbation further down the call chain.  The <tt>objtool</tt> utility,
+which processes the compiled kernel code as part of the build process,
+checks for that type of call and issues a warning when one is found,
+preventing such bugs from being introduced.
+</p><p>
+Other times, though, only the <tt>noinstr</tt> function itself requires
+protection, but that function can safely call others that allow
+instrumentation.  For such cases, there is a pair of macros —
+<tt>instrumentation_begin()</tt> and <tt>instrumentation_end()</tt> — that
+mark portions of a <tt>noinstr</tt> function that can safely call other,
+non-<tt>noinstr</tt> functions.  These macros place a marker in the code
+that <tt>objtool</tt> can track; they can be nested to multiple levels.
+</p><p>
+System-call dispatch should be protected from instrumentation, but the
+actual system-call implementations that it calls should be instrumentable.
+So it would make sense to mark the dispatcher as <tt>noinstr</tt>, then
+surround the big <tt>switch</tt> statement inside the dispatcher with
+<tt>instrumentation_begin()</tt> and <tt>instrumentation_end()</tt> calls.
+Doing so, however, has a performance cost.
+</p><p>
+Eliminating the jump table for the dispatcher's <tt>switch</tt> statement
+has some advantages, as described above, but there is another one.  Since
+each <tt>case</tt> in that statement takes the form of "<tt>return
+some_function()</tt>", those cases can be implemented as tail calls, where
+execution jumps directly to the called function.  That avoids the overhead
+of creating a new stack frame and an extra <tt>return</tt> when the called
+function is done.  Unfortunately, <tt>instrumentation_end()</tt> must add a
+<tt>nop</tt> instruction as a target for its special marker, and that
+defeats the tail-call optimization.
+</p><p>
+The patch series <a href="/ml/all/20261102114000.552033727@infradead.org">adds</a> another
+macro, <tt>instrumentation_weak()</tt>, that has the effect of allowing
+instrumentation through to the end of a <tt>noinstr</tt> function.  Unlike
+the existing macros, it does not nest, so must be used with care.  Since
+there is no end marker, there is no longer an impediment to tail-call
+optimization.  The x86 system-call dispatcher gains a <tt>noinstr</tt>
+annotation and an <tt>instrumentation_weak()</tt> call in this series.
+</p><p>
+The <a href="/ml/all/20261102114000.994159236@infradead.org">final step</a>
+is to mark the system-call dispatcher (and a handful of other functions)
+with <tt>__noendbr</tt> annotations, indicating that they cannot be called
+indirectly.  This is probably already the case in current kernels, as a
+result of existing protections.  At boot time, the kernel (with help from a
+list created by <tt>objtool</tt>) will clear the special marker (that
+indicates a legitimate indirect-call target) on all functions that do not
+have their address taken somewhere, and which are thus not called
+indirectly; that makes indirect calls to those functions impossible going
+forward.  The <tt>__noendbr</tt> annotation provides the same protection
+unconditionally.
+</p><p>
+Commentary on this patch series was relatively subdued, with the most
+substantive comment perhaps being <a href="/ml/all/awJjRvCwceyMA8Nw@jpoimboe/">a complaint</a> about the
+<tt>instrumentation_weak()</tt> name.  The series has not yet found its way
+into linux-next.  That may yet happen, though, before the 7.5 merge window
+opens; there does not seem to be any compelling reason to not protect the
+system-call dispatcher in these ways.
+</p><p><a href="/Articles/1110591/#Comments">Comments (14 posted)</a>
+</p><p>
+<a name="1103714"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1103714/"
+                    >Tainting (or not) on manual driver binding</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>November 25, 2026
+           </div>
+<a href="/Articles/1101211/">Early in the 7.4 merge window</a>, Greg
+Kroah-Hartman applied a <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424">patch</a>
+that caused the kernel to be marked as tainted whenever user space manually
+binds or unbinds a device driver to a device.  This change was meant to be
+a defense against a flood of spurious bug reports generated by fuzzers, but
+it also turned out to get in the way of some real use cases.  After some
+discussion, the patch has been reverted, but this situation hints at an
+area where better kernel interfaces are needed.
+<p>
+A booting system is confronted with a long list of devices, each of which
+needs to be connected to the appropriate driver.  Making that connection is
+normally left up to the bus-level code.  Some buses supply enough
+information that finding the right driver is just a matter of looking up a
+device ID in a table.  In other cases, it may be necessary to refer to a
+supplemental devicetree file to know which devices exist and where they can
+be found.  Once that has been worked out, the bus will bind the device to
+its driver, and everything (hopefully) works from then on.
+</p><p>
+It is possible, though, for user space to change these bindings.  Each
+driver entry under sysfs contains a pair of files, called <tt>unbind</tt>
+and <tt>bind</tt>.  Writing a device ID to the <tt>unbind</tt> file will
+disconnect the named device from the driver, while writing an ID to the
+<tt>bind</tt> file will connect a device to a new driver; see <a href="/Articles/143397/">this 2005 article by Kroah-Hartman</a> for an
+overview of how it works.  There is a separate mechanism, the <a href="https://docs.kernel.org/driver-api/driver-model/binding.html#driver-override"><tt>driver_override</tt>
+file</a> in each device's sysfs directory, that can be used to override the
+normal binding process for that device.  Either mechanism can cause a
+device to be bound to a driver of the user's choice.
+</p><p>
+
+
+Unsurprisingly, these mechanisms can be used to create all types of mayhem
+on a running system.  If a network driver finds itself told to drive a
+display controller, the chances of good results are quite small.  According
+to the merged patch, fuzzers have jumped onto this ability with a
+vengeance:
+</p><p>
+</p><blockquote class="bq">
+	This api over the years has been abused and recently come under a
+	major fuzzing "attack" through tools like syzbot which decided that
+	it would attempt to just randomly bind any driver to any type of
+	device, causing loads of unneeded errors and pointless kernel
+	patches to be generated by unsuspecting new developers.
+</blockquote>
+<p>
+His response was to add a new taint flag whenever a driver binding is
+changed manually; that flag will show up in any subsequent kernel crashes,
+letting developers know that something strange had happened.  That, in
+turn, would let developers treat any such reports as low-priority problems.
+The idea was that this change would not bother anybody; manual driver
+binding is normally only done by developers, and the operation itself still
+succeeds as before.
+</p><p>
+Except, as it turns out, manual binding is not limited to developers; there
+are some virtualization-related functionalities that depend on it.  The
+kernel's <a href="https://docs.kernel.org/driver-api/vfio.html">VFIO</a>
+subsystem is designed to enable the use of alternative drivers for devices.
+Specifically, it is used to make a given device available directly to a
+virtual machine, employing an I/O memory-management unit (IOMMU) to prevent
+that virtual machine from accessing other devices or compromising the host
+system.  Direct access to the device provides higher performance than going
+through a virtio layer, which is naturally appealing.  But setting up a
+VFIO device requires unbinding whatever driver the host system may have
+bound to that device, then binding the VFIO user-space driver instead.
+Alex Williamson <a href="/ml/all/20261023181326.0dc2f7ed@shazbot.org">described</a> the
+results of this change this way:
+</p><p>
+</p><blockquote class="bq">
+	Effectively every use case of vfio relies on this behavior.  We
+	rely on unbinding the default driver from the device before using
+	driver_override and drivers_probe.  That means every hypervisor
+	with device assignment and every userspace driver use case now
+	experiences a tainted kernel. That seems like a significant
+	regression.
+</blockquote>
+<p>
+There is, he said, no alternative to doing things this way; VFIO cannot
+claim the ID of every device that might possibly be handed to it.  That is
+a decision that must be made in user space.  As Leon Romanovsky <a href="/ml/all/20261026122243.GA28851@unreal">pointed out</a>, the <a href="https://docs.kernel.org/PCI/pci-iov-howto.html">SR-IOV subsystem</a>,
+which supports the splitting of a single device into multiple "virtual
+functions", is also heavily dependent on the ability to rebind devices.
+Jason Gunthorpe <a href="/ml/all/20261026224611.GB1685504@ziepe.ca">described</a>
+confidential-computing use cases where user space must perform
+configuration and manual driver binding to get the system into a working
+state.
+</p><p>
+Kroah-Hartman was initially resistant to suggestions that the patch should
+be reverted; he <a href="/ml/all/2026102437-vista-unsoiled-b089@gregkh">told</a> Williamson:
+"<q>It was never 'best practice', you took a debugging option and somehow
+thought it was a valid use case</q>".  He <a href="/ml/all/2026102637-buggy-mothball-2a08@gregkh">suggested</a> simply
+removing the in-kernel drivers for the devices in question, and said that,
+in any case, the addition of a taint flag was not a regression.  Michal
+Pecio <a href="/ml/all/20261027070300.4c45616a.michal.pecio@gmail.com">responded</a>
+that users "<q>don't reboot systems to kick a kernel driver off a PCI
+device to try something in a disposable VM on a whim</q>", noted that it is
+common for users to use the in-kernel driver for one instance of a device
+while using subsystems like VFIO for the other, and pointed out that
+systems running with the "panic on taint" flag would definitely notice a
+regression.
+</p><p>
+In the end, though, Kroah-Hartman <a href="/ml/all/2026102849-turkey-series-ac07@gregkh">gave in</a> and
+reverted the patch in question, saying that he would try to rework it into
+a more acceptable shape for a future attempt.  It is not yet clear what
+that might look like.  Perhaps what is really needed is to rethink the
+interfaces for binding devices to drivers.  A new interface could be
+designed for use in situations where there is a clear need to substitute a
+driver for an alternative that is meant to be used in that situation, but
+not to make nonsensical connections without at least marking the system as
+tainted.
+</p><p><a href="/Articles/1103714/#Comments">Comments (20 posted)</a>
+</p><p>
+<a name="1108358"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1108358/"
+                    >DNF4 and modularity slated to go away in Fedora 46</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>November 30, 2026
+           </div>
+<p>The Fedora Project <a href="https://lwn.net/Articles/969640/">switched to
+DNF5</a>, a <span class="nobreak">C++</span> rewrite of the <a href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/">DNF package
+manager</a>, with the <a href="https://fedoramagazine.org/announcing-fedora-linux-41/">Fedora 41</a>
+release in October 2024. However, remnants of the legacy DNF4 stack remain
+in the distribution as well as throughout the tooling used to build and release
+Fedora Linux. This will require more planning and porting work before the DNF4
+components are removed for good. After a few weeks of deliberation and
+discussion, the <a href="https://docs.fedoraproject.org/en-US/fesco/">Fedora
+Engineering Steering Committee (FESCo)</a> has <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786">given
+the green light</a> to move forward with a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support">change
+proposal</a> to finally remove the legacy DNF4 software stack as well as the
+support for <a href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity">modularity initiative</a>
+that allowed multiple components with different lifecycles.</p>
+
+<p>The proposal, put forward by Fellipe Henrique, Petr Pisar, and others on the
+<a href="https://docs.fedoraproject.org/en-US/infra/release_guide/overview/">release
+engineering</a> team, <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#Summary">calls
+for removing</a> "<q>the entire legacy DNF4 software stack</q>". That includes
+the <a href="https://github.com/rpm-software-management/dnf#dandified-yum-4"><tt>dnf</tt>
+version 4.x</a> command-line utility, <a href="https://github.com/rpm-software-management/microdnf#microdnf"><tt>microdnf</tt></a>,
+<a href="https://github.com/rpm-software-management/libdnf#libdnf"><tt>libdnf</tt>
+v1</a>, as well as a number of Python modules and DNF plugins. It also finally
+allows Fedora to retire the C library for working with module metadata
+files, <a href="https://github.com/fedora-modularity/libmodulemd#libmodulemd"><tt>libmodulemd</tt></a>.</p>
+
+<p>Modularity was meant to allow users to update specific projects independently
+of the rest of the distribution. For example, users might want to use the
+latest-and-greatest Python version without disturbing system tools that were
+written in Python. However, the modularity initiative <a href="https://lwn.net/Articles/805180/">suffered from a number of problems</a>
+and eventually was <a href="https://fedoraproject.org/wiki/Changes/RetireModularity">retired</a> in
+2024. Fedora stopped building modules with Fedora 39 in 2024, but various
+DNF4 software continued to depend on <tt>libmodulemd</tt>. With the change,
+Fedora package management will rely entirely on <a href="https://github.com/rpm-software-management/dnf5#dnf5">DNF5</a>.</p>
+
+<p>There are a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#Benefit_to_Fedora">number
+of benefits</a> to the plan, according to the proposal. For users, one of the
+advantages is that it prevents conflicts between DNF4 and DNF5. Running both on
+the same system is discouraged, but users can accidentally trigger DNF4 with
+outdated scripts (for example), which can lead to broken transaction history,
+inconsistent configuration handling, and so forth.</p>
+
+<p>Getting rid of DNF4 also allows the DNF developers to shed legacy code
+(more of a liability than ever given the use of LLMs in scanning for
+vulnerabilities) and to focus entirely on the DNF5 stack, at least as far as
+Fedora is concerned. No doubt the developers will have to deal with DNF4 bugs
+for Red Hat Enterprise Linux well into the next decade.</p>
+
+<h4>Dependencies and discussion</h4>
+
+<p>There are some drawbacks to pulling the plug on DNF4 as well; mostly in the
+form of the work that's needed to remove legacy code. The proposal identified a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#DNF4_/_python3-dnf_/_libdnf_Reverse_Dependencies">lengthy
+list</a> of packages that depend on the DNF4 components that are being retired. It includes
+Fedora infrastructure tooling that is used to put the distribution together,
+system-management tools, as well as quite a few DNF plugins that do not yet have
+DNF5 replacements. These either need to be updated to use DNF5 equivalents or
+will be retired in Fedora 46.</p>
+
+<p>When Aoife Moloney <a href="https://lwn.net/ml/all/CAJqbrbfOqUZ938ZVjfw0d5gRRp+65JQxjjrsWEf6okaXYAmFEA@mail.gmail.com">announced</a>
+the change proposal on the fedora-devel list for discussion, Zbigniew Jędrzejewski-Szmek <a href="https://lwn.net/ml/all/as5iZRdjf6dysJOY@kawka3.in.waw.pl">expressed excitement</a>
+about the prospect. "<q>Yay! This is long overdue, let's finally finish the
+transition to dnf5.</q>" FESCo member "Maxwell G" was more subdued, however. He <a href="https://lwn.net/ml/all/f9f0d44f-c1bf-427f-b4ca-10ef6cf81840@gtmx.me">said</a>
+that he was happy to see <tt>libmodulemd</tt> and the old DNF4 stack going away,
+but he worried about the change proposal's contingency plan of keeping the
+legacy packages in the Fedora repositories for an additional release cycle. He
+wanted the proposal to identify the most critical components—such as
+release-engineering scripts—that needed to be ported away from DNF4
+"<q>and then have the actual completion of those porting efforts be the blocker
+for dnf4 retirement</q>".</p>
+
+<p>Modularity found few fans in the Fedora community, but Remi Collet is one of
+them. He <a href="https://lwn.net/ml/all/21682062-f920-482f-97b2-cc3541b3e06d@FamilleCollet.com">said</a>
+that he is still using it in his own repository for various software, such as
+PHP, Redis, and Valkey: "<q>So please keep modularity until [a] true alternative
+exists.</q>" Richard W.M. Jones <a href="https://lwn.net/ml/all/20261014114543.GM31067@redhat.com">suggested</a>
+that containers were a "<q>true alternative</q>" to modularity in that they
+allowed building environments with different mixes of packages. Kevin Fenzi <a href="https://lwn.net/ml/all/atENX2EiGD6etlM5@orm.scrye.com">wondered</a> if it
+would be possible to keep <tt>libmodulemd</tt> and allow a DNF5 plugin to handle
+it rather than requiring DNF5 to support modularity natively. Jędrzejewski-Szmek
+<a href="https://lwn.net/ml/all/atEXqPM_9uU6zR3R@kawka3.in.waw.pl">said</a> that
+modularity still had a handful of users, "<q>but it's such a fringe feature at
+this point that it's not worth the complication in basic tooling</q>".</p>
+
+<p>Miro Hrončok <a href="https://lwn.net/ml/all/1e0263f0-deb4-42d0-a82d-c632f0a8068d@redhat.com/">thought</a>
+that the change proposal failed to acknowledge user scripts that would be
+affected by removal of DNF4 components. He gave the example of
+<tt>/usr/bin/repoquery</tt>, which is provided by a DNF plugin. He was concerned
+there would be hundreds of user and packager scripts that would be affected when
+the DNF4 plugins went away. He also said that Fedora's release-engineering tools
+that rebuild Python would need to be updated to use <tt>libdnf5</tt>, but the
+change proposal had not considered the impact on release engineering. Adam
+Williamson <a href="https://lwn.net/ml/all/5e8c7cc2633ba55f69f3909a7a4b17b1a712679c.camel@fedoraproject.org/">said</a>
+that it was possible to just use <tt>dnf repoquery</tt> instead. "<q>I got used
+to the switch a long time ago now.</q>" Hrončok <a href="https://lwn.net/ml/all/7da51536-3988-4c85-9570-d3ba44f9c96c@redhat.com/">agreed</a>
+that he could, but thought that Fedora should provide backward compatibility
+for command names for the sake of its users.</p>
+
+<h4>Approval</h4>
+
+<p>FESCo has to approve proposals before the changes are implemented. In the <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702">FESCo
+ticket</a>, Maxwell G
+<a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1369463">reiterated</a>
+his concerns from the fedora-devel discussion and gave a "<q>procedural -1</q>"
+for the proposal. He <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1371344">added
+later</a> that he supported the removal of DNF4, "<q>I just want to ensure we do
+it in a way that doesn't cause breakage to critical components.</q>" FESCo
+member Neal Gompa <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1369466">echoed</a>
+the concerns. "<q>Without a plan for porting, this just becomes an unfunded
+mandate, and the packages will be pulled back into Fedora. We need a concrete
+effort to port our stuff to DNF v5 first.</q>"</p>
+
+<p>The objections spurred a fair amount of discussion and several other
+dependencies on DNF4 were discovered, such as <a href="https://forge.fedoraproject.org/quality/relvalconsumer#relvalconsumer"><tt>revalconsumer</tt></a>,
+which is used in Fedora's release-validation testing. The <a href="https://coreos.github.io/rpm-ostree/">rpm-ostree</a> tooling used to
+create some of Fedora's image-based editions still uses <tt>libdnfv4</tt>, but
+Timothée Ravier <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1377985">said</a>
+that should not be affected by the removal of DNF4 packages because it bundles
+the dependency rather than depending on the separate package.</p>
+
+<p>After discussion in <a href="https://meetbot.fedoraproject.org/meeting_matrix_fedoraproject-org/2026-11-17/fesco.2026-11-17-18.01.log.html">FESCo's
+meeting on November 17</a>, the change proposal was approved with six votes
+in favor and none against, "<q>with the addition that change owners track and
+address all the infrastructure/applications noted in the fesco/releng tickets
+BEFORE retiring [the] dnf4 stack</q>".</p>
+
+<p>If all goes well, the vast majority of Fedora users will not notice any
+changes; though it's likely that there will be corner cases where packagers and
+other users find that scripts depending on DNF4 fail. It will also be
+interesting to see if, and how, the removal of DNF4 packages impacts any of the
+distributions based on Fedora—such as <a href="https://aws.amazon.com/linux/">Amazon Linux</a>, <a href="https://azure.microsoft.com/en-us/products/azure-linux">Azure Linux</a>,
+the <a href="https://universal-blue.org/">Universal Blue</a> derivatives, and
+others.</p>
+
+<p></p>
+<p><a href="/Articles/1108358/#Comments">Comments (1 posted)</a>
+</p><p>
+<a name="1106537"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1106537/"
+                    >Added indirection allows for larger BPF programs</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>November 19, 2026
+           </div>
+<p>
+The BPF verifier has historically worked by tracing every possible path of
+execution through a program, checking, at each instruction, that various safety
+properties hold. This works, but it can result in an exponential increase in the
+number of states that need checking in programs with complicated control-flow.
+Alexei Starovoitov, one of the kernel's core BPF maintainers, has shared
+<a href="https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/">
+a patch set</a> that substantially reworks how the verifier tracks states, in
+order to reduce the size of that exponential explosion.
+</p>
+
+<p>
+The verifier does already have some ways to eliminate redundant states. For
+example, before the main verification pass, it performs a dataflow analysis in
+order to determine which BPF registers are in use at any given point. Later, if
+two explored states would differ only by the value given to a register that is
+never read, they can be collapsed into one.
+</p>
+
+<p>
+These simplifications do a good job on traditional BPF programs, where the
+programmer has some flexibility to write the algorithm in such a way that
+the simplifications can apply. Starovoitov, however, would like to see
+<a href="/Articles/1075067/">
+existing Rust libraries used in BPF</a> as part of
+<a href="https://lwn.net/ml/bpf/20261026025943.404450-1-alexei.starovoitov@gmail.com/">
+a campaign</a> to make it easier to write
+and maintain BPF programs. Those libraries are not written with the BPF verifier
+in mind, and therefore contain patterns of control-flow that cause exponential
+explosion.
+</p>
+
+<p>
+Starovoitov's solution is to increase the number of paths of control-flow that the verifier can
+collapse into one by restructuring the main verifier pass around sets of states.
+The verifier already tracked some register values abstractly, so a single state
+effectively represents a set of possible values.
+For example, a particular state might record that
+register <tt>r1</tt> contains exactly five, or that it
+contains some number between three and seven. The verifier tracks sets of
+possible values using
+<a href="/Articles/977815/">
+a custom structure</a> that can represent common patterns of
+signed and unsigned values. Moving to track sets of states (with each state
+tracking a
+set of values) essentially provides another level of record keeping that the
+verifier can use to detect and collapse redundant paths.
+</p>
+
+<p>
+It would be too costly, however, to track a set of states for every single
+instruction in the BPF program. Instead, Starovoitov's patch set associates a
+set of states with the first instruction in each basic block. When, during
+exploration of the paths of control-flow in the program, the verifier returns to
+the start of a basic block, it checks whether the state can be collapsed into
+one of the existing states.
+</p>
+
+<p>
+That design necessitates a change to the order in which the verifier considers
+possible control-flow paths. Before Starovoitov's patch set, the verifier
+employed depth-first checking: it would investigate a path of control-flow all of
+the way to the program's exit, and then backtrack to the last possible fork in
+the path. When considering sets of states associated with basic blocks, this
+would waste work. When a subsequent state joins a set, the existing analysis
+would be
+unlikely to cover that state's requirements, requiring the control-flow path to
+be rechecked. Instead, the patch set
+<a href="https://lwn.net/ml/all/20261105204513.2230344-20-alexei.starovoitov@gmail.com/">
+traverses basic blocks in topological order</a>, visiting every (non-looping)
+predecessor of a block before considering the block itself.
+</p>
+
+<p>
+The actual check of which states can be discarded, collapsed, or added to a
+basic block's set of states is interesting as well.
+The easiest case is when the current verifier state is a subset of one of the
+existing states. In that case, the verifier can determine that the safety
+checks that would be done on the current state have already been done for the
+more general state, and can safely stop exploring this branch. Another simple
+case is when the current state is more general than one of the existing states
+in the set. In that case, more exploration is still needed, but the more general
+state can replace the more specific one in the set, possibly making future
+exploration more likely to finish early.
+</p>
+
+<p>
+When there are no states that are strictly more or less general than each other, the verifier has a
+choice to make. Two states can be merged into one more general state (an operation
+that Starovoitov's patch set calls
+<a href="https://lwn.net/ml/all/20261105204513.2230344-6-alexei.starovoitov@gmail.com/">
+a join</a>), or the new state can be added to the set of tracked states. These
+two options are a tradeoff between exactness (keeping the two states separate)
+and reducing memory use (merging them). Ideally, the verifier would know exactly when
+merging two states will lose information that will turn out to be necessary
+later. Unfortunately, time travel has not been invented yet, so instead it must
+approximate, using a series of heuristics.
+</p>
+
+<p>
+The basic algorithm in
+<a href="https://lwn.net/ml/all/20261105204513.2230344-8-alexei.starovoitov@gmail.com/">
+this patch</a> checks whether or not the relatively simple state-merging code in
+the join patch can merge two states.
+<a href="https://lwn.net/ml/all/20261105204513.2230344-14-alexei.starovoitov@gmail.com/">
+This later patch</a> adds in more nuanced and conditional rules drawn from
+various pieces of example code present in the BPF self-tests.
+</p>
+
+<p>
+Interestingly, the heuristics are switched on or off dynamically in response to
+memory usage. Each set of states tracked by the verifier has a maximum size, and
+as the set approaches that size, the verifier is more likely to merge states
+instead of keeping them separate. Hopefully, this means that the verifier can be
+precise about the behavior of small programs, while gracefully degrading
+to coarser checks for large programs.
+</p>
+
+<p>
+When the verifier does combine states in a way that loses information, most of
+the problem comes from losing track of the relationships between separate
+variables. For example, if the correctness of a piece of code relies on the
+difference between two numbers, combining states can erase that information:
+</p>
+
+<pre>
+    if (c) {
+        i = 3;
+        n = 4;
+    } else {
+        i = 7;
+        n = 8;
+    }
+
+    array[n - i]
+</pre>
+
+<p>
+If the verifier tracks the states "<tt>i = 3; n = 4</tt>" and "<tt>i = 7; n = 8</tt>"
+separately, it can tell that the array access will always be to index 1. If
+those states are combined into "<tt>3 &lt;= i &lt;= 7; 4 &lt;= n &lt;= 8</tt>", the verifier
+won't be able to say whether the array access is always to a particular index;
+it could access an offset anywhere from -3 to five, which could result in the
+program failing to verify. Because states are collapsed
+less aggressively when verifying small programs, this is most likely to come up
+with large, complex programs that were unlikely to have passed the old verifier
+either.
+</p>
+
+<h4>Results</h4>
+
+<p>
+Starovoitov's cover letter includes some comparisons of how many instructions
+the verifier checks, with and without his patch. Some particularly complicated
+<a href="/Articles/922405/">
+sched_ext</a> programs drop from more than 1,000,000 instructions to 17,893 instructions,
+and from 131,088 instructions to 196 instructions, respectively. These gains are
+particularly noticeable for programs with complex loops.
+</p>
+
+<p>
+In particular, if the verifier cannot see that a loop terminates within a set
+number of iterations, or understand
+it with the recently merged <a href="/Articles/1076121/">scalar-evolution</a>
+analysis, it will automatically insert a <a href="/Articles/964381/"><tt>may_goto</tt> instruction</a> and aggressively merge
+loop states until the analysis converges. The end result is that it is no longer
+possible to have a BPF program rejected for containing an infinite loop;
+instead, the run time of the program will be bounded by run-time checks.
+</p>
+
+<p>
+Even though Starovoitov's changes were primarily aimed at enabling large BPF
+programs that do not currently verify, they produced speedups for the verification of existing
+programs as well. The new verifier design handles the BPF self-tests with 63%
+fewer instructions analyzed, taking 18% less memory and 27% less time. So, even
+though the patch set adds additional states to track and checks to perform on
+them, it appears that the reduction in the number of explored control-flow paths
+makes the verifier faster overall.
+</p>
+
+<p>
+The patch set, which is currently on its second version, has not attracted much
+review for such a substantial change to the verifier. An
+<a href="https://lwn.net/ml/bpf/20261026025943.404450-1-alexei.starovoitov@gmail.com/">
+earlier version</a> drew most of the comments, with Ihor Solodrai
+<a href="https://lwn.net/ml/bpf/fbb26ce0-00a0-42ba-abc6-82c3c6201d8a@linux.dev/">
+asking</a> Starovoitov to check that the change did not have adverse effects on
+existing programs. Starovoitov
+<a href="https://lwn.net/ml/all/DMNPFLLMPZ4K.2G7GCW06P0T72@gmail.com/">
+plans</a> on sending a third version of the patch set to fix a bug found by
+Sashiko.
+</p>
+
+<p>
+With this latest set of changes, the BPF subsystem is well on its way to
+supporting programs written using normal Rust code. Whether that change will
+make it possible to write BPF programs as easily as Starovoitov hopes remains to
+be seen.
+</p>
+<p><a href="/Articles/1106537/#Comments">Comments (7 posted)</a>
+</p><p>
+<a name="1107830"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1107830/"
+                    >Bringing the Agama installer to openSUSE Tumbleweed</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>November 20, 2026
+           </div>
+<p>The <a href="https://opensuse.org/">openSUSE Project</a> has been working on
+the <a href="https://agama-project.github.io/">Agama installer</a> for four
+years; it was the default installer for <a href="https://lwn.net/Articles/1019688/">openSUSE Leap 16.0</a> when
+it was released in 2025, and has been adopted by other openSUSE flavors as
+well. Now the project is gearing up to go all-in on Agama for <a href="https://get.opensuse.org/tumbleweed/">Tumbleweed</a>, the rolling-release
+edition that is meant to be where updates and new features land first. Even so,
+the community has concerns about losing some of <a href="https://yast.opensuse.org/">YaST's</a> legacy functionality and
+the impact on installing Tumbleweed on systems that have less RAM.</p>
+
+<p>Agama has been in development since 2022; the SUSE team that maintained YaST
+had decided that it was <a href="https://lwn.net/Articles/974969/">time to start
+fresh</a> with a new installer project. The plan, at least initially, was to
+continue using YaST for other system-administration tasks—but openSUSE announced
+that it was <a href="https://lwn.net/Articles/1020408/">retiring YaST</a> when
+the <a href="https://news.opensuse.org/2025/04/30/leap-16-enters-beta/">Leap 16.0 beta</a>
+was released in April 2025. Agama would take the place of YaST as the system
+installer, <a href="https://github.com/shundhammer/myrlyn#readme">Myrlyn</a>
+became the default graphical package manager, and <a href="https://lwn.net/Articles/965434/">Cockpit</a> was adopted for system
+management.</p>
+
+<p>More than a year after Leap, which is ostensibly the most stable
+openSUSE edition, made the jump to Agama, it is finally time for Tumbleweed to
+take the plunge as well. On November 9, Dominique Leuenberger <a href="https://lwn.net/ml/all/25dc17608876044c104f92016ef5e4b52b8da387.camel%40opensuse.org/">announced</a>
+that Tumbleweed is finally catching up with Leap; the plan is to switch to Agama
+by the end of 2026. He explained that the project had "<q>held a higher bar for
+feature parity</q>" between Agama and YaST on Tumbleweed than with Leap, but
+Agama had made rapid progress. In addition, he said, with YaST no longer under
+active development, "<q>relying on it carries increasing risk</q>".</p>
+
+<p>Leuenberger said that the openSUSE project had been publishing a network-based
+installer image for Tumbleweed with Agama for a while, "<q>though because it wasn't placed in
+the standard ISO directory, many likely missed it</q>". The project had just
+added second image, with a set of curated packages for offline installations. He
+added that the project is in the process of enabling full test coverage in its
+<a href="https://en.opensuse.org/openSUSE:OpenQA">openQA testing system</a>
+"<q>to ensure stability matches the legacy YaST-based installer</q>".</p>
+
+<h4>Packages and partitions</h4>
+
+<p>Leuenberger noted that one of the changes that comes with the switch to the
+new installer is that users will no longer be able to select individual packages
+during installation, which is a deliberate design choice to streamline
+installation. This has been the trend with Linux installers for some time; while
+selecting individual packages for installation was common in the early 2000s,
+few Linux distributions currently offer the ability to pick and choose during
+installation. He closed out his announcement by inviting users to test the
+installer to help provide feedback. Users did, in fact, have some feedback.</p>
+
+<p>The loss of package selection was not well-received by all. David Rankin <a href="https://lwn.net/ml/all/3105a31d-9306-48dd-a12c-088357650ff0@gmail.com/">called
+it</a> a deal breaker. "<q>I have always done a minimal X install plus desired
+desktop and package selection, stepping through and choosing the individual
+packages. If Agama can't do that, it's not ready and should not be forced on
+[Tumbleweed] users.</q>" Shawn Dunn <a href="https://lwn.net/ml/all/ebcd4026-47fa-44d9-82bc-bca3f7bfefaf@cloverleaf-linux.org/">replied</a>
+that YaST, which is written in large part in Ruby, was unlikely to continue
+working after the next Ruby update. "<q>So there's not a hell of a lot of
+choice, unless you're going to step up to maintain YaST going forward.</q>"</p>
+
+<p>Felix Miata <a href="https://lwn.net/ml/all/67dbfe76-f80e-edc7-58a7-6277ef8f0bb4@earthlink.net">said</a>
+that package selection and de-selection during installation is what hooked him
+on SUSE more than two decades ago: "<q>it's easier to avoid unwanted/unneeded
+software in the first place than to cull it after having been installed, thus
+keeping an installation lean, and minimizing SSD writes (&amp; failures*),
+[duplication] time, &amp; bandwidth consumption</q>". He added that he had bad
+experience with SSDs not surviving until the end of their warranty
+period, which would explain a desire to minimize writes.</p>
+
+<p>Michal Suchánek <a href="https://lwn.net/ml/all/avHLtnOOwbpqdVUy%40kunlun.suse.cz/">worried</a>
+about the loss of package selection as well as changes to disk partitioning. He said that
+when he installed Leap 16.0, he was unable to create a disk layout that used
+LVM and RAID. He wanted to know whether Agama would support a layout like his
+now. After a lengthy conversation between Suchánek and a few others, Andrei
+Borzenkov <a href="https://lwn.net/ml/all/81d64232-c017-4821-822e-ae4a99328889@gmail.com/">replied</a>
+that the May 2026 release of Agama added the LVM support he needed.</p>
+
+<p>During the discussion, Malcolm Lewis <a href="https://lwn.net/ml/all/20261109132847.6a8cbaed@grover.homelinux.org/">said</a>
+that his openSUSE installations were a breeze after he learned to use Agama
+profiles. "<q>Plug in the Agama installer image, plug in a [drive] with a
+autoinst.json, boot, go make coffee come back and done.</q>" Agama supports <a href="https://documentation.suse.com/sles/16.0/html/SLES-x86-64-agama-automated-installation/index.html">automated,
+unattended installs</a>; this involves setting up a <a href="https://documentation.suse.com/sles/16.0/html/SLES-x86-64-agama-automated-installation/index.html#introduction-agama-installation-profile-structure">JSON
+document called a profile</a> that describes the installation parameters for a
+customized system. It allows more flexibility than manual installation; users
+can, for example, provide complex partitioning layouts and provide a list of
+packages to be installed. The suggestion that users should learn a configuration
+language to install openSUSE, though, <a href="https://lwn.net/ml/all/avLespseEv_zG9_f@kunlun.suse.cz/">did not please Suchánek</a>. "<q>I don't think
+requiring a user to learn a new configuration DSL [domain-specific language]
+just to install the OS is the UX to aim for. Even Gentoo does not require
+that.</q>"</p>
+
+<p>Ancor Gonzalez Sosa <a href="https://lwn.net/ml/all/fe0b6099-3094-43de-b0f2-25008b9b1f41@suse.de/">argued</a>
+that users don't need to learn a DSL to install openSUSE: it is only required if
+a user wants features such as specifying "<q>a totally customized list of
+individual packages to install, going beyond the curated patterns offered by the
+installer</q>". He said he was not aware of other Linux distributions which
+offered the advanced configuration options that Suchánek wanted. Neal Gompa <a href="https://lwn.net/ml/all/CAEg-Je-QCkFyUTAsCUwGEd-8ebRUhoEh_MXN+hykM7CNe8ZKjg@mail.gmail.com/">said</a>
+that Agama was just making the same tradeoffs that <a href="https://fedoraproject.org/wiki/Anaconda">Anaconda</a>, the installer for
+Fedora, had made 15 years ago. "<q>Agama is essentially reimplementing
+Anaconda's feature set from then.</q>"</p>
+
+<p>Leuenberger <a href="https://lwn.net/ml/all/e55e2c40f7312a63d9daa9de336f8105505cc485.camel@opensuse.org/">asked</a>
+how often Suchánek sets up his machine, so that it is necessary to be able to
+select individual packages? It would be nice to have that functionality in the
+installer, he said, but users can also install or remove packages after the
+installation is complete. If a specific setup needed to be replicated many
+times, then "<q>selecting/unselecting packages in the installer is the least
+favorable option on how to achieve it. Things like salt/ansible would
+come to mind and better suite the requirement.</q>"</p>
+
+<h4>Tech debt and memory consumption</h4>
+
+<p>There were various other complaints about lost functionality from YaST, and
+thoughts about continuing to maintain some of it, along with counter-arguments
+about the difficulty in maintaining special-case features. Gompa <a href="https://lwn.net/ml/all/CAEg-Je_8d40pytq_pAHFXQRXm2sUFPn1sfDzcRZjUA=zqzy-TQ@mail.gmail.com/">opined</a>
+that YaST just had too much complexity to continue:</p>
+
+<blockquote class="bq">
+The entire software suite is extremely complicated
+and spread across three programming languages, one of which is a
+custom one made *just for YaST*. The project has basically never gone
+through a tune-up, refactoring, or major rework since the v2 rewrite
+over 20 years ago. It's literally decades of tech debt.
+</blockquote>
+
+<p>Giacomo Comes <a href="https://lwn.net/ml/all/avU7Xm1H7DG1PsRA@storage/">said</a> that the
+conversation had made it clear that many people commenting in the discussion had
+"<q>very little experience</q>" with Agama until now. If it can't
+be done with Agama's GUI, he said, it could be done with profiles or other
+options. Santiago Zarate, who maintains the openQA code to test parts of Agama, <a href="https://lwn.net/ml/all/CAAnGafO8duEevg_z9yJahDUZEkY_1nPc7x+P5cSvBvmw798LLw@mail.gmail.com/">said</a>
+that that interactive package selection during installation is great for one-off
+situations, "<q>but a terrible thing to use regularly (purely my opinion)</q>." He
+felt that selecting packages at installation "<q>is just a bad idea</q>".</p>
+
+<p>Resource usage was a more practical concern for some users. Dominik Heidler
+<a href="https://lwn.net/ml/all/b7052bda-6acb-4861-adcd-e70df618a5e1@suse.de/">expressed
+disappointment</a> that he could not install Leap 16.0 on a machine with
+only 2GB of RAM. "<q>I went with tumbleweed and the installation using YaST
+worked fine.</q>" He said it would be a shame if users were unable to use
+older hardware just because of the installer's memory consumption. That spawned
+a discussion on possible workarounds involving using Agama's text-based mode or
+<a href="https://agama-project.github.io/docs/overview/remote">a Web
+browser on another system to complete the installation</a>.</p>
+
+<p>Resource-constrained systems and niche use cases aside, the days of
+YaST-based installs of Tumbleweed seem to be coming to a close. Leuenberger had
+said to expect that Agama-based images would be linked from <a href="https://get.opensuse.org/">openSUSE's download site</a> before the end of
+2026.</p>
+
+<p></p>
+<p><a href="/Articles/1107830/#Comments">Comments (7 posted)</a>
+</p><p>
+</p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1105400/"
+                    >C++26 contract confusion</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-19 00:00:00">
+                                2026-11-19 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>November 12, 2026
+           </div>
+<p>
+The
+<a href="https://en.wikipedia.org/wiki/International_Organization_for_Standardization">
+International Organization for Standardization</a> (ISO) has blessed seven C++
+language revisions since 1998.
+The language is mostly developed by ISO's
+<a href="https://www.open-std.org/jtc1/sc22/wg21/">
+Working Group 21</a>, which
+considers proposed additions and amendments, integrates them into a document,
+and then presents that document to the main ISO body to be voted on as a
+standard. On October 23, for the first time ever, ISO declined to ratify a document
+presented by Working Group 21, leaving the future of the C++26 standard in
+doubt. The decision was driven by controversy around a proposed new "contracts"
+feature that would add pre- and post-conditions to function signatures.
+</p>
+
+<h4>Contracts</h4>
+
+<p>
+The contracts feature proposed for inclusion in C++26 was deliberately minimal,
+following design disagreements stretching back to 2004. It allows programmers to
+write pre- and post-conditions as part of a function's signature:
+</p>
+
+<pre>
+    double sqrt(double x) const
+        pre (x &gt;= 0.0)
+        post (ret_value: ret_value &gt;= 0.0);
+</pre>
+
+<p>
+Making contracts part of a function's signature serves as a kind of
+documentation for users of the function about what the function expects.
+Additionally, it makes the information available to compilers and formal
+verification tools to use when interpreting a C++ program, in a way that is more
+convenient than traditional assertions.
+</p>
+
+<p>
+Pre-conditions can refer to the arguments passed to a function, or to class
+members when specified on a destructor or normal method.
+Post-conditions can give a name to the
+function's return value to use when writing the condition,
+and can access class members when specified on a
+constructor or normal method. The conditions are guaranteed to be checked,
+but that check can occur at compile time if the compiler is able to prove that
+it is always true or false,
+so relying on side effects that occur inside a condition
+(such as increments to a variable) is unwise. Calling
+non-const member functions from a predicate is not permitted, although it
+<em>is</em> possible to mutate a member of an object through a pointer from
+inside a predicate.
+</p>
+
+<p>
+In classic C++ fashion, the choice of what to do when a function's pre-
+or post-conditions are violated is left up to the implementation, although the
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5050.pdf">
+C++26 draft specification</a> [large PDF] suggests that implementations should allow the user
+to configure the behavior. Clang and GCC use the
+<tt>-fcontract-evaluation-semantic</tt> flag to choose the behavior, both during
+compile time (in <tt>const</tt> contexts) and at run time. There are
+four options: <tt>ignore</tt> (which does nothing), <tt>observe</tt> (which emits a warning in
+<tt>const</tt> contexts and calls a handler if a violation occurs at run time),
+<tt>enforce</tt> (which causes a compilation error in <tt>const</tt> contexts, and stops
+the program at run time), and <tt>quick-enforce</tt> (which is like enforce, but skips
+calling a user-defined handler before the program exits).
+</p>
+
+<h4>Disagreements</h4>
+
+<p>
+The basic concept of having pre- and post-conditions for functions is generally
+popular. The disagreements, both within Working Group 21 and ISO as a whole,
+come from the details of how those conditions are evaluated and enforced.
+Contracts were initially proposed
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2004/n1669.html">
+in 2004</a>; that proposal was substantially reworked, tested, and argued over
+until 2018, when
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0380r0.pdf">
+a revised design</a> was
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0542r5.html">
+proposed for inclusion in C++20</a>. In 2019, the working group backtracked,
+<a href="https://www.open-std.org/JTC1/SC22/WG21/docs/papers/2019/p1823r0.pdf">
+removing contracts</a> from C++20 in order to allow for more discussion of the
+design.
+</p>
+
+<p>
+Over the next several years, two different designs for contracts were developed.
+The
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf">
+one that was eventually included in the draft of C++26</a> and
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3640r0.pdf">
+an alternate proposal</a> that would eliminate the observe and ignore settings
+for contracts. The main disagreement between proponents of the two proposals was
+about how much programmers should be able to rely on the assertions given by a
+contract. For example, a programmer might reasonably expect this code to
+reliably fail if either of the nested pointers is null:
+</p>
+
+<pre>
+    int ddref(int** p)
+        pre(p)
+        pre(*p)
+        { return **p; }
+</pre>
+
+<p>
+But that code is not correct. Pre-conditions are not guaranteed to run in order,
+or, in a compilation unit set to ignore contract errors, to run at all. The
+correct way to write the code is:
+</p>
+
+<pre>
+    int ddref(int** p)
+        pre(p &amp;&amp; *p)
+    {
+        if (!p) throw std::logic_error("pre-condition failed");
+        if (!*p) throw std::logic_error("pre-condition failed");
+        return **p;
+    }
+</pre>
+
+<p>
+This is verbose, and introduces extra opportunities for error, so some people
+would like to have a guarantee that pre-conditions are always run and checked.
+There is also the secondary problem of C++'s
+<a href="https://en.cppreference.com/cpp/language/definition#One_Definition_Rule">
+one-definition rule</a>, which requires that, when a program is linked, only one
+definition of a function is used across the whole program. If
+translation units are compiled with different contract enforcement settings,
+this can result in the linker silently discarding contract checks from a
+translation unit that was compiled with them enabled. This is one reason why
+compiler settings should generally be the same across an entire project, but it
+is still a surprising corner case of contracts' behavior that could be mitigated
+by specifying their semantics less flexibly.
+</p>
+
+<p>
+Another recurring point of disagreement is the handling of side effects within a
+pre- or post-condition. As proposed, contracts would allow the compiler to elide
+any pre- or post-conditions that it could prove would never trigger, or to
+evaluate the conditions multiple times.
+Normally, a programmer would write a simple boolean
+check in a condition, but there is nothing preventing them from writing something like:
+</p>
+
+<pre>
+    int foo(int x)
+        pre(std::cout &lt;&lt; "Hello, World!" &lt;&lt; std::endl, x != 4)
+        { ... }
+</pre>
+
+<p>
+A
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3228r1.pdf">
+2024 proposal</a> advocated that pre- and post-conditions should be evaluated
+exactly once, so that code like the above would have predictable behavior. That
+proposal also introduced the idea of distinguishing benign side effects from
+destructive side effects, as a possible further refinement of the rules for
+contracts. That didn't go far enough for some members of the working group, with
+John Spicer
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3281r0.pdf">
+asking</a> for contracts to be "<q>regular C++</q>", and not have their own
+special-case behavior.
+</p>
+
+<p>
+The authors of the contracts proposal that was adopted in the draft of C++26
+grappled with the difficulty of ensuring
+that arbitrary C++ code is free from unwanted side effects, and ended up
+making variables <tt>const</tt> in the context of a pre- or post-condition. That
+is not sufficient to rule out side effects, but is a diagnostic that is
+efficiently implementable by compilers, and would eliminate the simplest mistakes:
+</p>
+
+<pre>
+    int foo(int* x)
+        pre((x = 4)) // Not allowed: x is const
+        pre((*x = 4)) // Allowed; you can still write through it
+        { ... }
+</pre>
+
+<p>
+(Readers unfamiliar with C++ syntax should
+note that the doubled parentheses are because C++ compilers will warn about an
+assignment being used as a boolean expression if the assignment is not wrapped
+in an additional layer of parentheses.)
+</p>
+
+<p>
+That design did not make either side happy; both those who wanted to ensure that
+the predicates did not have unwanted side effects and those who wanted regular
+C++ conditions were left unsatisfied.
+There were other, less prominent points of contention as well. Many concerns,
+including the above, were
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3573r0.pdf">
+enumerated</a> in a document authored by a group including Bjarne Stroustrup,
+the original creator of C++. The authors of the proposed contract mechanism put
+together
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3846r1.pdf">
+a point-by-point rebuttal</a> explaining why each concern was unreasonable or
+not possible to address. They also put together a
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2899r1.pdf">
+design rationale document</a> explaining many of the tradeoffs and choices
+behind the design of contracts.
+</p>
+
+<h4>Resolution</h4>
+
+<p>
+Discussion continued through 2025 and early 2026.
+Eventually, enough people in the working group were convinced by the design that
+contracts were included in the draft of C++26. The vote at the
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5040.pdf">
+March 2026 working group meeting</a> on finalizing the draft with
+contracts included had 114 people in favor, 12 opposed, and three abstaining. Herb Sutter,
+who published
+<a href="https://herbsutter.com/2026/03/29/c26-is-done-trip-report-march-2026-iso-c-standards-meeting-london-croydon-uk/">
+a write-up of the meeting</a>, said:
+</p>
+
+<blockquote class="bq">
+The unusually low number of abstentions shows that virtually all our experts now
+feel sure about their technical opinions, either for or against contracts. After
+extensive scrutiny, the committee's opinion is clear: The ISO C++ committee
+still wants contracts, and so contracts have stayed in C++26.
+</blockquote>
+
+<p>
+Despite that, several members of the working group felt strongly enough that
+contracts should not be included in the language that they wrote and signed
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4238r1.pdf">
+a plea to ISO's national bodies</a> to disapprove C++26. (A separate one-page
+summary was
+<a href="https://cppalliance.org/pdf/alliance-nb-petition.pdf">also
+published</a>.) The plea noted that ISO
+working groups are not supposed to decide everything via vote: decisions are
+made via consensus, requiring the discussion of and reconciliation with
+conflicting points of view. Voting is used for a limited number of
+procedural matters, such as the final approval of a language draft. The authors
+of the plea believed that contracts had essentially been forced through over the
+objection of a substantial minority of working group members.
+</p>
+
+<p>
+Other working-group participants
+<a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4433r0.pdf">
+did not agree</a>, naturally, saying: "<q>These claims are not true.</q>" The
+plea and its accompanying technical papers misrepresent the specification, its
+intent, how it was tested, how it moved through the working group, and a number
+of related facts, they said.
+</p>
+
+
+
+<p>
+In October 2026, the C++26 draft specification went before the ISO's main voting
+group for approval. Whether because of the advocacy against the draft or their
+own individual misgivings, the ISO national bodies
+rejected the specification. ISO distinguishes
+between "participating members" and other members. A specification requires a
+two-thirds majority of participating members to approve, and no more than one
+quarter of all cast votes (including non-participating members) to disapprove.
+The draft specification failed on both counts, with only 12 of 20 participating
+members supporting the draft, and nine negative votes out of 22 total votes.
+</p>
+
+<p>
+At this point, the working group has a few options: revise and ask for another
+vote immediately, revise and circulate that draft for comments, demote C++26 to
+a technical specification (a document describing best practices, without being
+an actual standard), or give up. It will likely decide which path to take at the
+next working group meeting, from November 16-21 in Búzios, Brazil. Sutter
+published <a href="https://isocpp.org/files/papers/P4454R0.pdf">a summary</a> of
+what he sees as the underlying problem: how to deal with a situation where a
+language's creator and its steward body disagree. His paper lists some
+historical examples of how other languages have handled analogous situations,
+and some details on possible paths forward for C++.
+</p>
+
+<p>
+Some
+working group members have already called for another vote, in the hopes that
+some of the ISO's participating members who abstained or disapproved in October
+will have changed their minds. Others have suggested that contracts should be
+removed from C++26 and the draft resubmitted, so that the other improvements to
+the language can be officially adopted.
+Given the long history of the feature, and the number of remaining disagreements
+over the basic vision of how it fits into the language, discussion at the Brazil
+meeting is sure to be spirited.
+</p>
+<p><a href="/Articles/1105400/#Comments">Comments (45 posted)</a>
+</p><p>
+<a name="1103395"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1103395/"
+                    >25 years of Buildroot</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-19 00:00:00">
+                                2026-11-19 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jake Edge                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jake Edge</b><br></br>November 13, 2026
+           <hr></hr>
+<a href="/Archives/ConferenceByYear/#2025-Embedded_Linux_Conference_Europe">ELC EU</a>
+</div>
+<p>
+<a href="https://buildroot.org/">Buildroot</a> maintainer Peter Korsgaard
+gave a <a href="https://osselceu2026.sched.com/event/f9c6efe062af6ec8de28f2b67b84e112">presentation</a> about the long history of the build tool for embedded
+Linux systems at the 2026 <a href="https://events.linuxfoundation.org/embedded-linux-conference-europe/">Embedded
+Linux Conference Europe</a>.  In it, he covered more than just the past 25
+years, looking at the current status of the project as well as what to
+expect in Buildroot's future. It was an interesting view inside this long-running project that
+has been a mainstay of the embedded-Linux world throughout almost all of
+this century.
+</p>
+
+<p>
+He introduced himself as an embedded-Linux developer who has been working
+in that area for more than 20
+years; "<q>I've done this for a long time.</q>"  These days, he is just one of the Buildroot
+maintainers. Korsgaard is from Denmark but lives in Belgium, he said.
+</p>
+
+<h4>History</h4>
+
+<p>
+"<q>25 years is a long time, right?</q>", he said to applause.  To prepare
+for the talk, he went
+through the Git history of the project, though Git was not available in the
+early days, and the mailing-list posts to try to extract some noteworthy
+highlights.  He began with the <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/ffde94bd2ca21542ae0b4518348f8e986b9d92e0">initial
+commit</a> for Buildroot, which Erik Andersen made on December 22, 2001.
+</p>
+
+<p>
+In 2001, which he emphasized was "<q>a long, long time ago</q>", <a href="https://www.nongnu.org/cvs/">CVS</a> was the
+version-control system that was used by a lot of projects, including
+Buildroot.  In those days, Buildroot used the 2.4 kernel, which did not
+have the Arm support merged yet, so Russell King's "rmk" patch set was
+applied for that support.  The Arm-based Compaq <a href="https://en.wikipedia.org/wiki/IPAQ">iPAQ</a> personal digital
+assistant had just been released; it came with <a href="https://en.wikipedia.org/wiki/Windows_CE">Windows CE</a>, but you could
+put Linux on it, which was "<q>much more interesting</q>".  That is how he
+got his start with embedded Linux.
+</p>
+
+<a href="/Articles/1106888/">
+<img align="right" alt="[Peter Korsgaard]" border="0" height="280" hspace="5" src="https://static.lwn.net/images/2026/elce-korsgaard-sm.png" title="Peter Korsgaard" width="206"></img>
+</a>
+
+<p>
+There was no <a href="https://en.wikipedia.org/wiki/Linksys_WRT54G_series">Linksys WRT54G
+wireless router</a> in those days, <a href="https://en.wikipedia.org/wiki/OpenWrt#History">thus</a> no <a href="https://openwrt.org/">OpenWrt</a>.  <a href="https://www.openembedded.org/wiki/Main_Page">OpenEmbedded</a> did not
+exist either, he said.  "<q>Which means that Buildroot is the oldest
+embedded Linux build system we have.</q>"
+</p>
+
+<p>
+Andersen was working on <a href="https://www.uclibc.org/">uClibc</a> and <a href="https://busybox.net/">BusyBox</a>;  he started Buildroot as a way to
+easily test and demo those other projects.  It was effectively a
+sub-project and was hosted at buildroot.uclibc.org; originally, it only
+supported using uClibc as the C library and BusyBox as the user-space
+component. 
+</p>
+
+<p>
+Korsgaard started using Buildroot around five years later and found that he
+needed a few more packages.  He contributed his <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/9dd69ffbfd8a99c066d84cda4f113fe1c37f3978">first
+patch</a>, adding a utility called "ethtool" for configuring the network, in April
+2006.  He did not stop there, submitting more and more patches to the point
+where "<q>probably Erik got tired of merging my stuff, so he gave me commit
+access</q>".  That was nice, since Korsgaard could merge all of his work
+directly, but there was a bit of a lurking problem.
+</p>
+
+<p>
+Andersen had not just given commit access to Korsgaard, he gave it to 30 or
+more people.  There was little coordination. "<q>It was not like a
+community discussing how should we do these things</q>", Korsgaard said.
+People would make changes for their use case, but end up breaking other use
+cases in the process.  Meanwhile, Andersen was not really active in the
+Buildroot project at that point, so he could not sort out those problems.
+Beyond that, there were no releases of Buildroot; "<q>you would do an
+update of the day and hope for the best</q>".
+</p>
+
+<p>
+That was a messy and frustrating situation for Korsgaard, but also for the others
+working on Buildroot.  It persisted for a while until he got fed up and, in
+early 2009, <a href="https://lists.buildroot.org/pipermail/buildroot/2009-January/012398.html">posted
+to the mailing list</a> suggesting that he take over the project and
+"<q>make sure that we get some releases out</q>".  He proposed time-based
+releases, four times per year, with two months of development and one month
+for stabilization.  He modeled the development process on those from two other
+projects: the Linux kernel and the <a href="https://u-boot-project.org/">U-Boot</a> boot loader.  There would be
+a single committer, patches would be posted and reviewed on the mailing
+list, and, once there was general agreement, they would be committed.
+</p>
+
+<p>
+"<q>Strangely enough, no one complained</q>", so he proceeded to make the
+<a href="https://lists.buildroot.org/pipermail/buildroot/2009-February/013883.html">first
+Buildroot release</a> (2009.02) in February.  "<q>So, off we went.</q>"
+</p>
+
+<h4>Development</h4>
+
+<p>
+The project started off using CVS, but had migrated to <a href="https://subversion.apache.org/">Subversion</a> before he got
+involved. After the switch to the single-committer model, it became clear
+that Subversion was not the right tool.  So, in May 2009, the project <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/e2cac48876e11a29fd7b873dbfe2e5b0138e3fe5">migrated
+to Git</a> "<q>and I'm happy we did that</q>".
+</p>
+
+<p>
+"<q>Just to be clear, a single maintainer isn't like a dictatorship that I
+would decide everything.</q>"  Buildroot was a community of developers who
+discussed and reviewed patches, only applying them when the group was happy
+with them. His patches were treated the same way. "<q>I think it's quite
+important to have the same rules for everyone.</q>"
+</p>
+
+<p>
+In 2012, Korsgaard fell ill and <a href="https://lists.buildroot.org/pipermail/buildroot/2012-July/420249.html">appointed
+Thomas Petazzoni as a "temporary" maintainer</a> for the 2012.08 release
+cycle.  Petazzoni is still a maintainer, so "<q>it wasn't that 'temp'</q>",
+Korsgaard said.  In
+fact, there is now a whole team of seven maintainers (plus one emeritus).  That
+is a good thing because "<q>it doesn't stop if I am away for a few days</q>".
+</p>
+
+<p>
+Since there are many people working on Buildroot, there is a need for
+face-to-face meetings at times, so there are various developer meetings.
+The first was held at ELC Europe 2009 in Grenoble, France.  Currently, they
+meet two or three times a year around major conferences; "<q>we normally do
+one at FOSDEM in springtime, one at ELCE in autumn, and sometimes one in
+summer</q>".  This year, the summer meeting was held in conjunction with <a href="https://embedded-recipes.org/2026/">Embedded Recipes</a>.
+</p>
+
+<p>
+The meetings are fairly small, with five to ten maintainers and interested
+users who can discuss new features for Buildroot.  Beyond that, they can
+also discuss more controversial features; "<q>to get those things merged,
+it's very important to sit together</q>" and work them out.  The meetings
+are also useful "<q>to look at our never-ending backlog of
+contributions</q>".  The next meeting was set to take place the next day,
+which was just after the end of ELCE.
+</p>
+
+<p>
+The meetings have taken place in a variety of venues over the years,
+including companies, hacker spaces, Airbnbs, and hotels.  "<q>Some were a
+bit nice and fancy, some were a bit less so, but always fun</q>".  He
+showed pictures of various meetings from his <a href="https://hosted-files.sched.co/osselceu2026/33/buildroot-25y-v2.pdf?_gl=1*cd1te*_gcl_au*NTc0MDExNjkxLjE3OTA2MzE3NDI.*FPAU*NTc0MDExNjkxLjE3OTA2MzE3NDI.">slides</a>.
+</p>
+
+<h4>Testing</h4>
+
+<p>
+Testing is an important part of any build-system project, since they need to be
+reliable for users.  But testing is "<q>not so easy</q>", because there are
+"<q>tons of packages, tons of options, and how do you test all of the
+combinations?</q>"  He had mentioned that problem in his "takeover" email
+in 2009, suggesting that using <a href="https://www.qemu.org/">QEMU</a>
+would help.
+</p>
+
+<p>
+To tackle the problem of combinations, Buildroot has a system to build
+random configurations.  There are machines that are dedicated to doing
+those builds and reporting their results to a <a href="https://autobuild.buildroot.net/">web dashboard</a>.  There are some
+sanity checks on the build that get reported in addition to any build
+failures. There is also a daily summary that gets posted to the mailing
+list, which makes it easier to spot problems that have been introduced from
+a recent patch, he said.
+</p>
+
+<p>
+Being able to build a system is no guarantee that it will actually work, of
+course.  To tackle that problem, Buildroot <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/a732fb222b8a60076a93d490834d459b0a1c1d6b">added
+run-time testing</a> in 2017.  These are tests of configurations
+for different use cases. For example, one might be for a specific Arm
+system with Apache enabled; the test would ensure that the system boots and
+answers on port 80.  It is a Python-based harness that does the build,
+starts it using QEMU, then runs the tests.  There are more than 800 tests,
+currently, which "<q>catch real issues when packages are bumped</q>".
+</p>
+
+<p>
+There is continuous-integration (CI) testing as well, running from the
+GitLab CI system.  It runs the package-sanity checks, run-time tests, and
+builds a number of default configurations (defconfigs) for well-known
+developer boards.
+</p>
+
+<h4>Licenses and customization</h4>
+
+<p>
+Complying with the licenses that govern the code that gets built into
+Buildroot images is another important piece.  In 2012, the project <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/7e76f904d208e4ef0bf722583897d4044264f546">added
+some infrastructure to collect licenses</a> and other legal information
+needed from packages.  That information was added as metadata to the
+packages, which can be extracted into a report using <tt>make
+legal-info</tt>; it will also create tarballs as needed for compliance
+purposes.  In 2025, support was added for creating a software bill of
+materials (SBOM) in <a href="https://cyclonedx.org/specification/overview/">CycloneDX format</a>.
+</p>
+
+<p>
+It is common for users to add things to Buildroot for their use case, such
+as additional applications or custom configuration; "<q>the question always
+is how to handle that</q>".  Back in 2013, the <a href="https://gitlab.com/buildroot.org/buildroot/-/commit/a4239f7fd1053c11bf4bb8bbc98cbe4b513f2d47"><tt>BR2_EXTERNAL</tt>
+feature</a> was added to provide a mechanism for adding local customization
+outside of the Buildroot tree.  It clearly separates which pieces are
+local, but most importantly, it allows easier upgrades of Buildroot,
+Korsgaard said.  The feature was extended in 2016 to allow for multiple
+external trees.
+</p>
+
+<h4>Association and hosting</h4>
+
+<p>
+"<q>What also happened is that we got a bit of money.</q>"  That's nice, of
+course, but it also leads to complications.  There are a bunch of
+questions that come with donations and sponsorships: "<q>Who should keep
+that money?  And how do we keep track of it?  What about taxes?</q>"  They
+created the <a href="https://buildroot.org/association.html">Buildroot
+Association</a> as a French non-profit in 2016.  The association has a bank
+account and handles payments for domain names, servers, expenses for
+developer days, and so on.
+</p>
+
+<p>
+As he noted, Buildroot originally shared its hosting infrastructure with
+uClibc and BusyBox; it started out on a server in Andersen's basement and
+then moved to a shared VM at the <a href="https://osuosl.org/">Oregon State University
+Open Source Lab</a> (OSUOSL).  Eventually, performance issues led the
+project to move its Git repositories to GitLab in 2017; the rest of the
+infrastructure, including the autobuilder, web site, and source-code
+mirror, moved to a VM at Hetzner in 2024.  The mailing list is still hosted
+at OSUOSL, however.
+</p>
+
+<h4>Long-term support</h4>
+
+<p>
+Users of tools like Buildroot sometimes wonder about updates and support
+for releases, he said.  In 2015, Chris Simmonds <a href="https://lists.buildroot.org/pipermail/buildroot/2015-October/131316.html">asked
+about a long-term support (LTS) version of Buildroot</a>.  At that time, the
+project simply did releases every three months and users who wanted fixes
+needed to upgrade to get them.  After some discussions about how to create
+a useful LTS that could be sustained by volunteers, <a href="https://lists.buildroot.org/pipermail/buildroot/2017-February/173138.html">Buildroot
+2017.02 was released</a> as the first LTS with one year of support.  The
+idea was to do monthly point releases with security and other important
+fixes until the next LTS was released.  Early in the cycle, backports were
+fairly straightforward, but the amount of effort required grew as the main
+branch diverged over time.
+</p>
+
+<p>
+Meanwhile, people were asking for longer support windows, saying "<q>one
+year is not really <i>long</i>-term support</q>".  In 2024, a <a href="https://lists.buildroot.org/pipermail/buildroot/2024-September/762689.html">plan
+for longer support</a> for "<q>professional users</q>" was announced,
+"<q>but there was a catch because we didn't really see that as something
+that could be done purely as a volunteer effort, so we were looking for
+sponsors</q>".  That led to a new kind of release that he calls "LTS-ng".
+</p>
+
+<p>
+LTS-ng offers three years of support, with monthly point releases; a new
+major LTS-ng release will come every two years, giving users a year to
+migrate.  That requires sustained effort, so sponsors were needed, but that
+means someone needs to invoice companies and manage the whole sponsorship
+effort.  "<q>Luckily, <a href="https://mind.be/">Mind</a> offered to try to
+handle it.</q>"  He noted a <a href="https://osselceu2026.sched.com/event/079b2cc2877a7c5976e2b9ae01740e6a">talk</a> earlier in the day from Mind employees
+about the LTS effort (<a href="https://www.youtube.com/watch?v=7XcasWv-IVI">YouTube video</a>).  The
+first LTS-ng release was 2025.02, which will be supported until March 2028;
+the next LTS-ng will be 2027.02.  He thanked the <a href="https://buildroot.org/sponsors.html#:~:text=LTS%20sponsors">seven sponsors in three
+tiers</a> for their assistance with the new LTS effort.
+</p>
+
+<h4>Project status</h4>
+
+<p>
+So, after "<q>the highlights of the 25 years</q>", he wanted to talk about
+the current status of Buildroot.  He looked into some numbers for the
+project, but noted that there are lots of ways to measure activity; he
+chose Git commits, releases made, and mailing-list posts.  There have been
+around 85,000 commits over the 25 years and the current rate is around
+5,000 per year, which is roughly nine commits per day.  There have been
+around 1,600 unique contributors to a code base that is now 15,000 files
+consisting of 600,000 lines of code.  His graph of Git commits showed that
+commits ramped up once Buildroot started making releases with numbers more
+or less stabilizing around 2015 or so.
+</p>
+
+<p>
+There are monthly bug-fix releases for the current version and any LTS
+editions that are active; there are also the quarterly feature releases.  That
+all adds up to 286 releases over the years.  The feature releases come
+after three months of development and are typically around 1,000 commits
+from 100 contributors.
+</p>
+
+<p>
+The main <a href="https://lists.buildroot.org/mailman/listinfo/buildroot">buildroot mailing list</a> has around 1,600 subscribers, with 2,000
+mails per month, which means about 60 per day.  There is now a <a href="https://lists.buildroot.org/mailman/listinfo/buildroot-users">buildroot-users
+mailing list</a>, though it has not seen as much activity as he thought it
+would.  The mailing-list activity graph shows much the same shape as the
+graph of Git commits, though the mailing list did not start until 2006, so
+it is more compact.
+</p>
+
+<p>
+Buildroot has packages that need to go through a series of steps: downloading the
+source, extracting it, applying patches, configuring, building, and,
+finally, installing.  Originally, there were no helpers for the steps, so
+each package did them in its own way; "<q>which works, but doesn't bring a lot
+of consistency between packages</q>".  There is now shared infrastructure
+for various types of packages and build systems, such as for <a href="https://en.wikipedia.org/wiki/GNU_Autotools">Autotools</a>, <a href="https://gitlab.kitware.com/cmake/cmake/#readme">CMake</a>, <a href="https://mesonbuild.com/">Meson</a>, <a href="https://docs.kernel.org/kbuild/kbuild.html">Kbuild</a>, and others,
+as well as for languages like Perl, Python, and more. "<q>That makes it
+quite easy to add a new package using one of these build systems</q>", he said.
+</p>
+
+<p>
+In the first release in 2009, Buildroot had 624 packages.  In the most
+recent release, there were 3,341 packages.  He pointed out a bit of a
+recent dip in the graph of package numbers, noting that the project has
+been removing some older, less-used packages because there is a new LTS
+release coming early next year. "<q>We don't really want to support
+something that is maybe not getting used very much</q>".  The project does
+not have a lot of insight into which packages are actually being used,
+however, so it tries to keep most of them around.
+</p>
+
+<p>
+As with package popularity, the project does not have a lot of information
+about who uses Buildroot, since only a subset of users will file bug
+reports, ask questions on the mailing list, or contribute patches.
+So Korsgaard <a href="https://lists.buildroot.org/pipermail/buildroot/2026-September/809351.html">asked
+for testimonials</a> in preparation for his talk.  He got a number of
+responses, a handful of which he shared; not surprisingly, there was some
+overlap with the LTS sponsors.  Representatives of the  <a href="https://www.home-assistant.io/">Home Assistant project</a> and from
+Texas Instruments were on hand to give attendees their reasons for using and
+sponsoring Buildroot.
+</p>
+
+<h4>Future</h4>
+
+<p>
+He does not see Buildroot straying from its core values in the future.
+"<q>It is known to be easy to use, easy to understand, easy to contribute
+to, and we can generate small images</q>", he said.  The latter point might
+be considered to have been more important in the past, but with current RAM
+and storage prices, "<q>it still matters, I think, and I don't expect that
+to change</q>". 
+</p>
+
+<p>
+As far as features go, "<q>I have no crystal ball</q>".  Buildroot is a
+mature project at this point, so he does not expect big, major changes.  It
+is an open-source project, and lacks a multi-year roadmap.  Over the coming
+years, he expects more of the same; new features will depend on
+"<q>whatever you contribute</q>". 
+</p>
+
+<p>
+There were a few different questions (and further testimonials) in the
+Q&amp;A session, including why the Buildroot variables start with
+<tt>BR2_</tt> (rather than just <tt>BR_</tt>). Korsgaard said he did not
+know why that was, but it was that way in the initial commit; with a grin,
+he said that the project will not change it to <tt>BR3_</tt>.  The final
+question was about maintainer stress and what contributors could do to help
+alleviate that.  Korsgaard said there are more than 800 unreviewed patches
+in the <a href="https://patchwork.buildroot.org/project/buildroot/list/">Buildroot
+Patchwork repository</a>; "<q>like all projects</q>", Buildroot needs more
+reviewers.
+</p>
+
+<p>
+A <a href="https://www.youtube.com/watch?v=qGq6TkomhFU">YouTube video</a>
+of the talk is available.
+</p>
+
+<p>
+[Thanks to the Linux Foundation, LWN's travel sponsor, for assistance in
+attending the Embedded Linux Conference Europe in Prague.]
+</p><p><a href="/Articles/1103395/#Comments">Comments (2 posted)</a>
+</p><p>
+<a name="1102988"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1102988/"
+                    >A new generation of futexes</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-19 00:00:00">
+                                2026-11-19 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>November 16, 2026
+           </div>
+<a href="https://man7.org/linux/man-pages/man7/futex.7.html">Futexes</a>
+are a kernel subsystem that provides support for fast mutexes
+in user space.  While futexes can indeed be fast, they are not fast enough
+for a number of users.  Partly as a result of that, the implementation of
+futexes has grown in complexity over the years, with two basic variants
+on offer.  The desire for faster futexes remains, though, and that inspires
+new patches, including <a href="/ml/all/20260917043339.2093426-1-suleiman@google.com">this series
+from Suleiman Souhlal</a> adding a third futex class called "futex PING"
+for "priority inheritance next generation".
+<p>
+The core idea behind futexes is to avoid entering the kernel whenever
+possible.  A thread will try to claim a futex with a single atomic
+compare-and-swap operation; if the futex is currently available, that
+operation will succeed and the thread can enter its critical section
+without making any system calls.  Should that operation fail, though, the
+thread will set a special bit (<tt>FUTEX_WAITERS</tt>) in the futex itself,
+then call into the kernel to wait until the futex is freed.  Meanwhile,
+when the owner finishes its critical section, it will try to free the futex
+by writing zero to it with another compare-and-swap operation.  If there
+are no waiters, the operation succeeds and, again, no system calls are
+required.  The presence of the <tt>FUTEX_WAITERS</tt> bit will prevent that
+operation from succeeding, though; in that case, the owner will make a
+system call to tell the kernel that it should wake one of the waiting
+threads to claim the futex.
+</p><p>
+Normal futexes can be fast, though not, as Andres Freund pointed out in <a href="/Articles/1096827/">a recent talk</a>, as fast some would like.
+They also, however, can suffer from <a href="https://en.wikipedia.org/wiki/Priority_inversion">priority
+inversion</a>, where a low-priority process holding a futex can delay the
+execution of a higher-priority process.  To address this problem, the
+kernel gained <a href="https://www.kernel.org/doc/html/latest/locking/pi-futex.html">priority-inheritance
+(PI) futexes</a>, which will lend a high-priority thread's priority to a
+lock holder until it can release the lock.  PI futexes have their own
+problems, though.  Among other things, they are fair, in that threads will
+acquire the lock in the order that they queue for it.  Fairness is good,
+but it also hurts performance.  Once a PI futex is released, the new owner
+must wake, go through the scheduling process, and actually run on a CPU
+before it can claim the futex.  That leaves the futex unavailable but with
+no owner for a period, and the new owner, when it shows up, is likely to
+have a cold cache.  In some workloads, this fairness can result in a
+significant loss of throughput.
+
+</p><p>
+The idea behind PING futexes is to get the best of both worlds, avoiding
+priority inversion while also avoiding the performance hit of PI futexes.
+There are two significant changes made to get to that point.
+</p><p>
+The first is that PING futexes can be stolen, making them explicitly
+unfair.  When a PING futex with waiters is unlocked in the kernel, it will
+be initially marked as being free, but still with waiters, and will stay in
+that state while the first waiting thread wakes.  If any other thread tries
+to claim the futex during that time, it will see that state and grab the
+futex out from under the thread that was meant to own it.  The stealing
+thread is already running and cache-hot, so it can dive immediately into
+its critical section without delay.
+</p><p>
+In some cases, in fact, the stealing thread might even complete the
+critical section before the thread that woke to claim the mutex gets around
+to it.  Other times, though, the victim thread will wake to find that its
+futex has vanished and it must go back to sleep to try again.  Before that
+happens, though, the kernel's bookkeeping for the futex is updated to
+reflect its current owner, but also the fact that it was stolen.  The next
+time the futex is released, the kernel will hand it directly to the first
+waiter without allowing it to be stolen.  In this way, futex larceny can
+delay a thread, but it cannot starve that thread entirely.
+</p><p>
+To improve the chances of a successful steal, a thread attempting to
+acquire a mutex could spin on it for a brief period before calling into the
+kernel to wait.  Spinning can happen on the kernel side too, and in a
+somewhat more intelligent manner; the kernel will not spin if the owner of
+the futex is running on the same CPU.  In the current implementation,
+though, multiple threads could be spinning in the kernel in the hope of
+stealing the same futex, which is clearly not optimal (as comments in the
+code point out).
+</p><p>
+The other significant change with PING futexes is the use of <a href="/Articles/953438/">proxy execution</a>, rather than priority
+inheritance, to avoid priority inversion.  Proxy execution, which lends a
+thread's entire execution environment to a lock holder, works more
+uniformly across all of the available scheduling classes than priority
+inheritance does; it also respects constraints like the donor's CPU
+affinity.  When a thread benefiting from proxy execution releases a futex,
+the kernel will wake the donor thread rather than the first waiter,
+allowing the highest-priority thread to acquire the futex next.
+</p><p>
+The problem being addressed here is not new; Waiman Long was working on his
+<a href="https://lore.kernel.org/all/1490204338-1856-1-git-send-email-longman@redhat.com/">throughput-optimized
+futexes series</a> in 2017, but never got it to the point where it could be
+merged.  This work, too, relied on stealing, but did not use proxy
+execution (which did not exist in the kernel at that time).  The PING futex
+work may be slow to come together as well.  Scheduling maintainer Peter
+Zijlstra has <a href="/ml/all/20260917153831.GL4121339@noisy.programming.kicks-ass.net/">objected</a>
+to some of the locking changes and <a href="/ml/all/20260918120600.GM1837346@noisy.programming.kicks-ass.net/">suggested</a>
+an alternative that may not be entirely trivial to implement.  He has also
+<a href="/ml/all/20260917085805.GD2009045@noisy.programming.kicks-ass.net/">described</a>
+the work as "<q>way premature</q>" since there are other plans to improve
+futexes; others disagree with that assessment, though.  There is a desire to use
+proxy execution for PI futexes as well; this change could affect the design
+of PING futexes, but is also not trivial to implement.  So, while it seems
+clear that there is a desire for futexes with better performance, the path
+to implementing them in the kernel still has some obstacles to overcome.
+</p><p><a href="/Articles/1102988/#Comments">Comments (1 posted)</a>
+</p><p>
+<a name="1106913"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1106913/"
+                    >Zellij manages terminal workspaces with style</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-11-19 00:00:00">
+                                2026-11-19 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>November 17, 2026
+           </div>
+<p><a href="https://zellij.dev">Zellij</a> is a relatively new entrant in the
+<a href="https://en.wikipedia.org/wiki/Terminal_multiplexer">terminal-multiplexer</a>
+category. Like <a href="https://www.gnu.org/software/screen/">GNU
+Screen</a> and <a href="https://github.com/tmux/tmux/wiki">tmux</a> it gives
+users the ability to manage a workspace inside a terminal with split panes,
+provides session management, and so forth; but Zellij also includes a web server for
+browser access to a terminal session, is extensible via a plugin API, and is likely
+more beginner-friendly than its predecessors. Its most recent release, <a href="https://github.com/zellij-org/zellij/releases/tag/v0.46.0">version 0.46</a>,
+adds a standalone terminal emulator, a built-in inbox for notifications, and a settings
+screen so users can configure the application without fussing with
+configuration files. While the low version number might suggest that it is not
+yet ready for serious use, it seems stable and full-featured enough to
+meet the needs of many users.</p>
+
+<h4>Background</h4>
+
+<p>The initial release, <a href="https://github.com/zellij-org/zellij/releases/tag/v0.1.0-alpha">0.1.0-alpha</a>,
+was published in January 2021, though it seems to have been a quiet affair; the
+first release acknowledged by the <a href="https://github.com/zellij-org/zellij/blob/main/CHANGELOG.md">changelog</a>
+is <a href="https://github.com/zellij-org/zellij/releases/tag/v0.5.0-beta">0.5.0-beta</a>
+which was <a href="https://zellij.dev/news/beta/">announced</a> in April 2021. The project's announcement stated that its aim was to make Zellij "<q>a
+general purpose application development platform in the future</q>". The 0.5.0
+release was a bit more modest than that, however; it handled terminal
+multiplexing, but did not yet have some of the basics that users had come to
+expect from Screen or tmux, such as session persistence and sharing. These days,
+many terminal emulators let users create new tabs or split windows—but
+Screen and tmux allow users to "detach" from a session and resume it later,
+which makes life much easier. Zellij has since acquired those features and quite
+a few more.</p>
+
+<p>It is written in Rust and it has a WebAssembly <a href="https://zellij.dev/documentation/plugins.html">plugin system</a> that can
+be used to control Zellij and manage its behavior. Tmux has a sort of <a href="https://github.com/tmux-plugins/tpm#tmux-plugin-manager">third-party
+plugin system</a>, but it does not seem to be something supported by the project
+itself.</p>
+
+<p>Zellij plugins can be written in
+other languages as long as they can be compiled to WebAssembly, but Rust is the
+only supported language for plugins at the moment. Some of its 
+user-interface features are, in fact, implemented using plugins: the <a href="https://github.com/zellij-org/zellij/tree/main/default-plugins">default
+plugins source code</a> provides good examples of what developers can accomplish
+with the <a href="https://zellij.dev/documentation/plugin-api.html">plugin
+API</a>.</p>
+
+<p>The name comes from an <a href="https://en.wikipedia.org/wiki/Zellij">Arabic word for a mosaic-tilework
+art form</a>. The application's interface lacks
+the majesty and complex geometry of those classic tileworks, but Zellij does seem like an
+apt name for a project that lets users turn a terminal emulator into a tiled
+workspace with multiple panes and tabs containing their own applications.</p>
+
+<p>The project's <a href="https://github.com/zellij-org/zellij/blob/main/GOVERNANCE.md">governance
+document</a> notes that there are 13 current members who are empowered to make
+decisions for the project. They are expected to bring "<q>larger and more
+controversial</q>" topics to the full quorum of members. Aram Drevekenin is
+the "benevolent dictator for life": he is responsible for "<q>steering the
+project and making large decisions regarding finances and collaboration</q>". He
+has veto power over decisions made by the members, but only as a last
+resort.</p>
+
+<h4>Getting and using Zellij</h4>
+
+<p>A number of Linux distributions <a href="https://zellij.dev/documentation/installation.html#third-party-repositories">have
+Zellij packages in their repositories</a>, but there are notable exceptions such
+as Debian and Fedora. Other distributions have packages but tend to be
+one or more releases behind. The project provides binaries for x86-64 and Arm 64-bit systems; it has a <a href="https://zellij.dev/documentation/desktop-setup.html">setup wizard</a> to
+copy the binary to a "permanent folder", such as <tt>$home/.local/bin</tt>, and
+set up a desktop entry so that it appears in a desktop environment's application
+menus. Users can also choose to <a href="https://github.com/zellij-org/zellij#how-do-i-install-it">install it using
+Cargo</a>, but the project recommends using operating-system packages. The
+project also warns against installing it from its main branch because it
+contains pre-release code that may be broken or contain unusable features.</p>
+
+<p>Once installed, Zellij can be entirely keyboard-driven, but users can also
+make use of the mouse to manage most of its operations. For example, when Zellij
+is started, it shows a menu at the bottom of the screen that lists the <a href="https://zellij.dev/documentation/changing-modifiers.html#the-primary-modifier-default-ctrl">primary
+modifier</a> (which is used to access different modes) and a <a href="https://zellij.dev/documentation/keybindings-modes.html">list of modes</a>
+to manage windows (panes) or tabs, search through text in a window,
+resize windows, and more. Users can type <tt>Ctrl+p</tt> to enter pane mode,
+then <tt>n</tt> to create a new pane—or they can just use the mouse to
+click on the pane menu item, and then click the new button. Zellij also has a
+right-click mouse menu with a set of frequently used operations; the menu is
+editable via Zellij's settings, so users can add or remove operations as they wish.</p>
+
+<p>Many users will want to either set up the <a href="https://zellij.dev/documentation/keybinding-presets.html#the-unlock-first-non-colliding-preset"><tt>unlock-first</tt>
+preset</a> or <a href="https://zellij.dev/documentation/changing-modifiers.html">configure alternate
+keybindings</a> immediately after installation. By default, Zellij uses
+<tt>Ctrl</tt> as its primary modifier key, and <tt>Alt</tt> as its secondary
+modifier. For instance, <tt>Ctrl+t</tt> invokes the tab mode, and then users can
+type <tt>n</tt> for a new tab, <tt>r</tt> to rename the tab, <tt>Tab</tt>
+to cycle between tabs, and so forth.</p>
+
+<blockquote>
+<a href="/Articles/1107479/#z">
+<img alt="[Zellij]" border="0" class="photo" src="https://static.lwn.net/images/2026/zellij-sm.png" title="Zellij"></img>
+</a>
+</blockquote>
+
+<p>The problem, of course, is that plenty of terminal applications also use
+<tt>Ctrl</tt> as a modifier key but Zellij intercepts it before it's passed on
+to the application. For example, I use <a href="https://lwn.net/Articles/993498/">aerc</a> as my mail client, and several
+operations use <tt>Ctrl</tt> as part of the default keybindings. That conflicts
+with Zellij's defaults, though, because it uses <tt>Ctrl</tt> plus another
+character to switch between its modes. To get around that, the <tt>unlock-first</tt> preset
+requires users to type <tt>Ctrl+g</tt> to "unlock" the interface to use its
+other modes. So, to invoke the tab mode, a user would need to type
+<tt>Ctrl+g</tt> and then <tt>t</tt>.</p>
+
+<p>Zellij <a href="https://zellij.dev/tutorials/colliding-keybindings/">makes it
+possible</a> to reconfigure the defaults to avoid collisions without having to
+unlock modes first. I have configured <tt>Alt</tt> as the primary
+modifier—which does not seem to conflict with any of the applications I use
+regularly in the terminal—and <tt>Alt+Shift</tt> as the secondary
+modifier, which allows me to use aerc, Vim, and other terminal applications in
+Zellij without any hassles. For the purpose of this article, however, I will use
+the default keybindings in examples to avoid confusion.</p>
+
+<p>As a longtime user of tmux, I initially resisted switching to Zellij
+because I was hesitant to have to learn yet another set of key
+bindings. Clearly, more
+than a few other people felt the same way; the project added a <a href="https://zellij.dev/news/floating-panes-tmux-mode/#tmux-mode">tmux mode</a>
+in 2022. It's not a full replica of tmux keybindings, but it does support a
+number of basic tmux shortcuts and might be useful for folks who want to make
+the switch without having to relearn the basics right away.</p>
+
+<h4>Standalone terminal</h4>
+
+<p>Like Screen and tmux, Zellij works inside any terminal emulator to manage a
+user's workspace—but, with the 0.46 release, the project added the <a href="https://zellij.dev/documentation/zellij-terminal.html">Zellij Terminal</a>
+to turn it into its own standalone application. Running <tt>zellij terminal</tt>
+starts a full terminal emulator that integrates with a Linux desktop environment
+just like any other desktop applications. It provides desktop notifications,
+such as a pop-up when task finishes in Zellij, and a tray icon that displays a
+count of notifications. The icon also has a right-click menu for quick access to
+common commands.</p>
+
+<p>Naturally, it has the option of light or dark mode, and includes <a href="https://zellij.dev/documentation/theme-list.html">a wide selection of
+themes</a>. If none of the included themes are just right, users can define
+their own—the <a href="https://zellij.dev/documentation/themes.html#theme-definition-specification">documentation
+for theme definitions</a> is quite comprehensive and should be more than enough
+to help tweak existing themes or create new ones. With the 0.46 release, the project
+added a settings screen that includes a built-in theme editor; users can
+simply tweak a theme by making a copy of the theme and adjusting its colors to
+suit.</p>
+
+<blockquote>
+<a href="/Articles/1107479/#term">
+<img alt="[Zellij terminal with settings]" border="0" class="photo" src="https://static.lwn.net/images/2026/zellij-term-sm.png" title="Zellij terminal with settings"></img>
+</a>
+</blockquote>
+
+<p>The built-in terminal also moves Zellij closer to being what the project's
+developers envisioned when it was launched: an application
+development-platform. The <a href="https://zellij.dev/documentation/">user
+guide</a> has <a href="https://zellij.dev/documentation/distributions.html">instructions on using
+Zellij as a library</a> so that developers can use it as a platform for their
+own applications.</p>
+
+<h4>Tabs, tiling, and layouts, oh my</h4>
+
+<p>As one would expect, Zellij supports splitting a terminal window into
+multiple panes to run different commands in each, creating tabs with their own
+sets of panes, and so forth. It goes a bit farther, though, and offers users the
+ability to create panes that sit above the rest of the windows and tabs in a
+floating layer. The default keybinding to create a floating pane is
+<tt>Alt+f</tt>; the same shortcut will dismiss the floating layer or re-summon
+it if it's needed again. The floating layer can contain multiple free-floating
+panes. Users can also manipulate the windows using the mouse rather than
+shortcuts, if they prefer—Zellij allows resizing and moving windows using
+the mouse as if it were a regular window manager.</p>
+
+<p>It not only lets users manage their terminal workspace; it makes it easy
+to save a layout for later use. Layouts are stored as text files using the <a href="https://kdl.dev/">KDL</a> document language and can be applied when a
+Zellij session is launched or applied to an existing session. A layout can not only define
+the number, position, and size of panes for a session—it can also specify
+commands to run within the panes. As an example, if a user wanted to start
+with a two-pane layout, with Vim running in one pane and <tt>top</tt> in
+the other, the configuration would look something like this:</p>
+
+<pre>
+    layout {
+       pane size=1 borderless=true {
+          plugin location="zellij:bars" {
+              role "tab-bar"}
+       }
+       pane split_direction="vertical" {
+          pane command="top"
+          pane command="vim" {
+	      args "/home/jzb/scratch.kdl"
+              }
+       }
+       pane size=1 borderless=true {
+          plugin location="status-bar" 
+       }
+    }
+</pre>    
+
+<p>The first layout stanza <a href="https://zellij.dev/documentation/tab-bar-alias.html">defines
+the tab bar</a> at the top of the workspace and loads the built-in
+<tt>bars</tt> plugin. The next defines the middle two panes with <tt>top</tt>
+and <tt>vim</tt> commands running. Note that it's not necessary to define the
+size of these panes; they will simply fill whatever space that is not taken by the top
+and bottom panes, which do have the sizes specified. The last stanza loads the
+<a href="https://zellij.dev/documentation/status-bar-alias.html"><tt>status-bar</tt>
+plugin</a> which displays the current mode, the actions available, and
+the shortcuts the actions are assigned to. The final result will look like the
+screenshot shown below, though the theme may be different.</p>
+
+<blockquote>
+<a href="/Articles/1107479/#layout">
+<img alt="[An example of a Zellij layout]" border="0" class="photo" src="https://static.lwn.net/images/2026/zellij-layout-sm.png" title="An example of a Zellij layout"></img>
+</a>
+</blockquote>
+
+<p>When a new session is launched, it is given a two-word name like
+"tremendous-goose", "zippy-platypus", or "judicious-yak". Sessions can be
+renamed if one finds the names too silly or just not memorable enough. The
+<tt>zellij sessions</tt> command will list all of the existing sessions,
+<tt>zellij attach <em>session-name</em></tt> will attach to a session, and
+<tt>zellij kill-session <em>session-name</em></tt> will kill the ill-fated
+session. Zellij does support auto-complete, so it's not necessary to type the
+entire session names.</p>
+
+<p>Users can share sessions over the web using the <a href="https://zellij.dev/documentation/web-client.html">built-in web
+server</a>. When the server is started, Zellij displays a login token to be used
+to authenticate with a session; these are only displayed once and cannot be
+pulled up again. If a new one is needed, though, <tt>zellij web
+--create-token</tt> will generate a new token. Existing tokens can also be
+revoked, which is the only option for tokens one forgot to save the first
+time around.</p>
+
+<p>Users can connect to a session with their web browser or with another Zellij
+session. For example, <tt>zellij attach https://my-server:8082/session-name</tt>
+would prompt the user for the authentication token and then bring up the remote
+session locally. The default port is 8082, though that (of course) can be
+changed as well. Web sharing can allow users to connect to a session with full
+access or read-only access. To share a session in read-only mode, users have to
+generate a read-only token. The documentation gives instructions on how
+to use self-signed TLS certificates to share sessions over HTTPS instead of
+HTTP.</p>
+
+<p>The only real complaint I have with Zellij at this stage in its development
+is a minor one: the project does not have man pages. Its user documentation is
+excellent, and <tt>zellij <em>command</em> --help</tt> will display basic usage
+and options for its commands, but it would be nice to have more expansive
+documentation that does not require a web browser to get to. On the other hand, I
+can understand why the project has not invested any time in man pages; it is
+still undergoing fairly rapid development (three releases in 2026 so far), and
+it's a multi-platform application. I'd wager that Linux users are a large chunk
+of the project's audience, but man pages are not in much demand by Windows
+users.</p>
+
+<h4>Roadmap and contributions</h4>
+
+<p>Since the project is still pre-1.0, there are quite a few features on the <a href="https://zellij.dev/roadmap/">roadmap</a> that have yet to be
+implemented. The planned features are divided into three primary categories:
+configuration experience, plugin experience, and user experience. The project
+has a graphic divided into those three categories, with yellow boxes
+indicating the upcoming features (with links to their associated GitHub issues)
+and purple boxes for the features that have been implemented.</p>
+
+<p>The project's <a href="https://github.com/zellij-org/zellij/blob/main/CONTRIBUTING.md"><tt>CONTRIBUTING.md</tt></a>
+provides instructions on packaging Zellij for distributions, explains how to
+build Zellij, run its tests, and gives guidance for code contributions. It also
+documents what the project considers a "good" bug report or enhancement
+suggestion, and suggests that potential contributors create an issue to discuss
+non-trivial changes before submitting a pull request. The project does not
+forbid the use of LLMs—but it does ask that people avoid using LLMs to
+generate the text of issues and pull requests, as LLMs tend to generate
+"<q>needlessly wordy</q>" descriptions that the maintainers are forced to wade
+through.</p>
+
+<p>Overall, Zellij seems like a good choice for users looking for an alternative
+to Screen or tmux. It offers all the basics one might want from a terminal
+multiplexer, plus an official plugin API, session restore even after reboot, and
+desktop integration that is not available in Screen or tmux. It has far more
+features and capabilities than I've been able to cover here, most of which will
+be apparent after using the application for a few days.</p>
+<p><a href="/Articles/1106913/#Comments">Comments (40 posted)</a>
+</p><p>
+<a name="1108153"></a></p>                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
