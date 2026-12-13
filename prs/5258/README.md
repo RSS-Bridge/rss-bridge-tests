@@ -1,10 +1,8 @@
 ## Pull request artifacts
 | Bridge | Context | Status |
 | - | - | - |
-| BlizzardNews | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/BlizzardNews_1_current.html) | ✔️ |
-| BlizzardNews | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/BlizzardNews_1_pr.html) | ✔️ |
 | Crewbay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Crewbay_1_current.html) | ✔️ |
-| Crewbay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Crewbay_1_pr.html) | ✔️ |
+| Crewbay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Crewbay_1_pr.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1001 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.crewbay.com/job/12583` |
 | EBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/EBay_1_current.html) | ❌ `Bridge returned error 403! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ebay.com/sch/i.html?_nkw=atom+rss&_sop=10&_dmd=1 resulted in 403 Forbidden` |
 | EBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/EBay_1_pr.html) | ❌ `Bridge returned error 403! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ebay.com/sch/i.html?_nkw=atom+rss&_sop=10&_dmd=1 resulted in 403 Forbidden` |
 | Epicgames | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Epicgames_1_current.html) | ✔️ |
@@ -44,8 +42,8 @@
 | TwitterV2 | [3 By list ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/TwitterV2_3_current.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | TwitterV2 | [3 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/TwitterV2_3_pr.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | Unogs | [1 Global (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_1_current.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&limit=30` |
-| Unogs | [1 Global (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_1_pr.html) | ❌ `Bridge returned error 502! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&limit=30 resulted in 502 Bad Gateway` |
-| Unogs | [2 Country (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_2_current.html) | ❌ `Bridge returned error 502! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30 resulted in 502 Bad Gateway` |
-| Unogs | [2 Country (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_2_pr.html) | ❌ `Bridge returned error 502! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30 resulted in 502 Bad Gateway` |
+| Unogs | [1 Global (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_1_pr.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&limit=30` |
+| Unogs | [2 Country (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_2_current.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30` |
+| Unogs | [2 Country (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5258/Unogs_2_pr.html) | ❌ `Bridge returned error 0! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30` |
 
-*last change: Sunday 2026-12-13 16:27:50*
+*last change: Sunday 2026-12-13 16:47:39*
