@@ -14,4 +14,4 @@
 | Sitemap | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5262/Sitemap_1_current.html) | ❌ `Bridge returned error 404! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5262/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20800)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 
-*last change: Sunday 2026-12-13 16:22:04*
+*last change: Sunday 2026-12-13 16:27:42*
