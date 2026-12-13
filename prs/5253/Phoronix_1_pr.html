@@ -86,6 +86,102 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://www.phoronix.com/news/Experimental-ReFS-Write-Linux"
+                    >Experimental ReFS Linux Driver Adds Initial Write Support</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 14:00:41">
+                                2026-12-13 14:00:41                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Michael Larabel                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="LINUX STORAGE" src="https://www.phoronix.com/assets/categories/linuxstorage.webp" width="100" height="100" /></div> As reported on last month, <a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">AI and reverse engineering led to a new Linux driver for Microsoft's ReFS</a>. That driver was initially read-only, but following additional work by its lead developer and leveraging AI agents, there is preliminary write support.  <br />  <br />This experimental ReFS open-source Linux driver now has gone beyond just read-only support to have experimental write support as well as the ability to create ReFS file-systems on Linux using the new <em>mkfs.refs</em> tool. The write support is for ReFS 3.4 and newer with older ReFS versions not currently supported, among other limitations. The write support depends upon the <em>-o rw</em> mount option.  <br />  <br />Those wanting to learn more about this AI-drive ReFS driver for Linux systems can find the out-of-tree code via <a href="https://github.com/nvaert1986/linux-refs/releases/tag/v2.0.0-beta3">GitHub</a>. More details on the new write support via <a href="https://www.phoronix.com/forums/forum/phoronix/general-discussion/1674913-microsoft-refs-beta-experimental-write-support">this forum thread</a>.</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0"
+                    >RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 11:39:30">
+                                2026-12-13 11:39:30                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Michael Larabel                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="RADEON" src="https://www.phoronix.com/assets/categories/radeon.webp" width="100" height="100" /></div> Merged this week to Mesa 27.0 Git by Konstantin Seurer of Valve's Linux graphics driver team was yet another optimization to benefit RADV Vulkan ray-tracing performance on this open-source driver. <br /> <br />Seurer recently reworked and optimized the scratch initialization code used along the RADV ray-tracing code path. That work is now merged for the Mesa 27.0 release due out in February. <br /> <br />He noted in the Mesa merge request that this reduces the acceleration structure build time by about 0.1 ms in Doom Eternal. Yes, small, but ultimately adding up on top of all the other RADV ray-tracing optimizations we have seen over the past year and going back further as well. These days the RADV Vulkan ray-tracing performance has matured to being quite competitive and working out well for AMD Radeon Linux gamers. <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=amd-radeon-rx9070-linux&image=amd_rx9070_6_med" alt="Radeon RX 9070 XT" /></p> <br />No other performance numbers were shared as part of this set of eight patches. <br /> <br />More details on this latest optimization in Mesa for RADV via the <a href="https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/45548">merge request</a>.</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16"
+                    >AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 11:29:21">
+                                2026-12-13 11:29:21                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Michael Larabel                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="AMD" src="https://www.phoronix.com/assets/categories/amd.webp" width="100" height="100" /></div> AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year for Linux users in <a href="https://www.phoronix.com/news/AMD-Ryzen-AI-NPUs-Linux-LLMs">finally making the Ryzen AI NPUs useful on Linux</a> and recently <a href="https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source">fully open-sourcing the driver stack</a>. This year also brought <a href="https://www.phoronix.com/news/FastFlowLM-1.0">their v1.0 release</a> as they became integrated with ROCm. Before rounding out the year there is one more big feature coming down for Linux users. <br /> <br />Friday's release of FastFlowLM 1.0.16 brings OGA-HIPEP in preview form for Linux users. Previously OGA-HIPEP was only available on Windows. <br /> <br />In the never-ending world of new acronyms and projects in the AI/LLM space especially on the AMD side, OGA-HIPEP is a GPU execution back-end introduced earlier this year in FastFlowLM. This back-end is for Ryzen AI GPUs and built around the ONNX Runtime GenAI "OGA" and ROCm HIP Execution Provider "HIP EP" interfaces. This path allows for compiling ONNX graphs to MLIR and down to HIP kernels from there for executing on Radeon/Instinct hardware with ROCm HIP. This provides a GPU execution path for FastFlowLM in addition to its Ryzen AI NPU focus. <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=oga_hipep" alt="OGA-HIPEP" /></p> <br />With FastFlowLM 1.0.16, the OGA-HIPEP support on Linux is considered a preview level feature. There is also a new model "minicpm-v-4.7-oga-hipep:1b" available for it now too. <br /> <br />The new FastFlowLM release also enables Qwen4-35B-A3B support on more hardware, improved speculative decoding, and supporting a variety of other new models for vision, speech, and decision making. Gemma 4 support has also seen many fixes. <br /> <br />Downloads and more details on FastFlowLM 1.0.16 via <a href="https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.16">GitHub</a>.</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://www.phoronix.com/news/xf86-input-2026-updates"
+                    >xf86-input X.Org Drivers See First New Releases In Years</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 11:11:02">
+                                2026-12-13 11:11:02                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Michael Larabel                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="X.ORG" src="https://www.phoronix.com/assets/categories/xorg.webp" width="100" height="100" /></div> For dedicated X.Org Server fans, Oracle Solaris engineer and longtime X.Org developer Alan Coopersmith has some early holiday presents. Several of the main xf86-input drivers saw new releases this weekend as their first updates in years and bringing changes like Meson build system support. <br /> <br />Several xf86-input drivers unexpectedly saw new releases this weekend for the aging codebases: <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003768.html">xf86-input-elographics 1.5.0</a> - The input driver for Elo touchscreens. The updated driver raises the minimum X.Org Server version to 1.18... Released in 2015. Plus improved man page formatting and other maintenance work as well as the option to build with Meson. <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003769.html">xf86-input-keyboard 2.1.1</a> - The X.Org keyboard driver for those not using the libinput or evdev drivers, so mainly for Solaris, BSDs, and other platforms. The keyboard driver now has Meson build system support as well as Autoconf.  Plus man page formatting work and other maintenance tasks. <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003770.html">xf86-input-mouse 2.0.1</a> - Again for those not using evdev/libinput for mouse, the classic X.Org mouse input driver is updated with Meson build system support and other minor tweaks. <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003771.html">xf86-input-synaptics 1.10.1</a> - The Synaptics touchpad X.Org driver now has Meson build system support, some adjustments for building with the GCC 16 compiler, and other maintenance changes. <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003772.html">xf86-input-vmmouse 13.2.1</a> - The VMware guest driver for mouse support now has Meson build support and other minor adjustments. <br /> <br /><a href="https://lists.x.org/archives/xorg-announce/2026-December/003773.html">xf86-input-void 1.4.3</a> - The null input driver for the X.Org Server has Meson build support and other basic changes too. <br /> <br />So for those still planning to use the X.Org Server in 2027 especially for BSD/Solaris systems where these input drivers tend to be more widely used, these new updates are now available. <br /> <br />There were plans of <a href="https://www.phoronix.com/news/X.Org-Server-26.1-Released">releasing X.Org Server 26.1</a> this year as their first xorg-server major release in <a href="https://www.phoronix.com/news/X.Org-Server-26.1-RC1">more than five years</a>. We'll see if that still materializes in 2026.</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B"
                     >Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5</a>
                 </h2>
@@ -223,102 +319,6 @@
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
                     <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="MICROSOFT" src="https://www.phoronix.com/assets/categories/microsoft.webp" width="100" height="100" /></div> Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux.  <br />  <br />WSL 3.1 is very heavy on bug fixes. There are dozens of different bug fixes scattered throughout the codebase in WSL 3.1.  <br />  <br />Some of the other stand-out changes for WSL 3.1 include Docker Image events added to wslc events, hardening of WSLC localhost resolution, improved WSLC startup diagnostics, enabling TCP_NODELAY for localhost relay connections, enabling Arbitrary Code Guard at the service level for better process security, and a variety of other enhancements.  <br />  <br />WSL 3.1 also adds a "Keep WSL VM alive" setting peek to make it more visible to users:  <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=wsl_31" alt="WSL 3.1 setting peek" /></p>  <br />The full list of Windows Subsystem for Linux 3.1 changes via <a href="https://github.com/microsoft/WSL/releases/tag/3.1.0">GitHub</a>.</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview"
-                    >Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-12 10:40:17">
-                                2026-12-12 10:40:17                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Michael Larabel                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="UBUNTU" src="https://www.phoronix.com/assets/categories/ubuntu.webp" width="100" height="100" /></div> Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets. <br /> <br />Due to government recommendations of moving to PQC as soon as possible, they are accelerating Ubuntu's transition. While Ubuntu 26.04 LTS already has PQC support, for those on Ubuntu 24.04 LTS they are working to provide updated components to help with PQC adoption. <br /> <br />They started with providing an OpenSSL 3.5 build for Ubuntu 24.04 LTS that provides ML-KEM, ML-DSA, and SLH-DSA. They are also planning on adding OpenSSH 10 and GnuTLS to their PPA moving forward too. Other crypto libraries like Nettle and libsodium may see upgrades but not yet guaranteed. <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=amd-epyc-9005-ubuntu-2504&image=amd_epyc_ubuntu2504_2_med" alt="Ubuntu 24.04 install" /></p> <br />More details on the PQC PPA and other PQC planning for Ubuntu 24.04 LTS via <a href="https://discourse.ubuntu.com/t/early-preview-post-quantum-cryptography-ppa-for-ubuntu-24-04-lts-noble/93084">this Ubuntu Discourse thread</a>.</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.phoronix.com/news/Vulkan-1.4.371"
-                    >Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-11 23:57:22">
-                                2026-12-11 23:57:22                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Michael Larabel                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="VULKAN" src="https://www.phoronix.com/assets/categories/vulkan.webp" width="100" height="100" /></div> Vulkan 1.4.371 released earlier today as this week's Vulkan API spec update for the week, bringing with it three new NVIDIA vendor extensions plus a new Mesa driver ID.   <br />  <br />The new Vulkan extensions are  VK_NV_application_driver_state, VK_NV_video_encode_downsampled_pictures, and VK_NV_video_encode_rate_limited_quantization_map.  <br />  <p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=vulkan_14371" alt="New extensions in Vulkan 1.4.371" /></p>  <br />VK_NV_application_driver_state allows for a Vulkan implementation to capture and restore an application-specific driver state blob. The blob is opaque and driver-internal that can be used for adaptive compilation features and other optimizations.   <br />  <br />VK_NV_video_encode_downsampled_pictures is for applications to provide downsampled versions of the encode input picture to video encode operations.   <br /><blockquote>"This document outlines a proposal that lets applications provide downsampled versions of the encode input picture to video encode operations, at one or more downsample factors: 2x2, 4x4, 8x8, or 16x16.  <br />  <br />Implementations whose encoder tuning profiles include analysis stages that work on reduced-resolution pictures can use these pictures instead of producing their own, and they report per video profile and per video encode quality level whether they benefit from them and which downsample factors they use.  <br />  <br />The implementation keeps the downsampled versions of the reference pictures itself, with the DPB pictures, in storage that DPB images created for this purpose provide.  <br />  <br />However the implementation performs the analysis, the application records one video encode operation per encoded picture."</blockquote>  <br />Lastly is VK_NV_video_encode_rate_limited_quantization_map that builds on the existing VK_KHR_video_encode_quantization_map and lets applications mark a quantization delta map as rate-limited.  <br />  <br />Today NVIDIA also released a new <a href="https://developer.nvidia.com/vulkan-driver">NVIDIA 621.73.04 Linux driver beta</a> with all their latest Vulkan improvements.  <br />  <br />Today's Vulkan API update also adds a driver ID for the out-of-tree Mesa Doraji driver. Doraji is a open-source Vulkan driver in development for older Qualcomm Adreno 500 series GPUs that pre-dates the Mesa TURNIP driver support. Adreno 5xx isn't a good fit for TURNIP's bindless driver design and thus is being developed separately as the Doraji driver. The Doraji driver is currently being developed via <a href="https://github.com/Pantech-device-mainline-project/android_external_mesa/tree/lineage-24.0">this GitHub repository</a>.  <br />  <br />More details on today's Vulkan 1.4.371 update via <a href="https://github.com/KhronosGroup/Vulkan-Docs/commit/5adf3d5f0c06dabf6c532aa263d2dcade334341a">Vulkan-Docs</a>.</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.phoronix.com/news/Wine-12.0-rc2"
-                    >Wine 12.0-rc2 Released With 29 Fixes For The Week</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-11 23:25:24">
-                                2026-12-11 23:25:24                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Michael Larabel                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="WINE" src="https://www.phoronix.com/assets/categories/wine.webp" width="100" height="100" /></div> Following last week's <a href="https://www.phoronix.com/news/Wine-12.0-rc1-Released">Wine 12.0-rc1</a> that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate. <br /> <br />Wine 12.0-rc2 pulls in 29 fixes for the week. Among the fixes are for apps like Photoshop CC and Microsoft Word 2016 to games like Street Fighter X Mega Man, Need for Speed: Hot Pursuit 2, and others. <br /> <br />There are also some common fixes like ASLR executables causing a crash, Wine build issues on Fedora 45, MSYS2 problems, and others. <br /> <br />The full list of Wine 12.0-rc2 changes can be found via <a href="https://gitlab.winehq.org/wine/wine/-/releases/wine-12.0-rc2">WineHQ.org</a>. <br /> <br />The weekly release candidates of <a href="https://www.phoronix.com/search/Wine+12.0">Wine 12.0</a> will continue until the stable release is ready, likely at some point in January.</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC"
-                    >Intel Announces Open-Source Texture Set Neural Compression "TSNC"</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-11 20:45:20">
-                                2026-12-11 20:45:20                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Michael Larabel                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="INTEL" src="https://www.phoronix.com/assets/categories/intel.webp" width="100" height="100" /></div> As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based rendering materials. Intel is claiming up to 18x smaller memory footprint than the original uncompressed textures.  <br />  <br />The Texture Set Neural Compression SDK includes compression and decompression APIs, an HLSL API, and also CLI tools for TSNC encode, decode, and dumping. There is also a GUI-based TSNC Editor application.  <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=intel_tsnc" alt="Intel TSNC diagram" /></p>  <br />While open-source and said to  be cross-platform, currently the build scripts cater to Microsoft Windows 11 use and for Direct3D 12 capable devices. Intel Arc B Series graphics is the main focus with the Intel TSNC but most functionality is also supported on the A-Series as well as AMD and NVIDIA GPUs.  <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=intel_tsnc_open" alt="Intel TSNC open sourced" /></p>  <br />More details on  Intel TSNC can be found at <a href="https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html?cid=iosm&source=phoronix&print">Intel.com</a>. The code is hosted on <a href="https://github.com/intel/tsnc">GitHub</a> under an MIT license.</div>                </div>
 
                 
                             </section>

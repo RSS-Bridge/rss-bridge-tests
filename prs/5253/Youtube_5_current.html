@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
     <meta name="description" content="RSS-Bridge" />
-    <title>Search: LinusTechTips - YouTube</title>
+    <title> - YouTube</title>
     <link href="static/style.css?2023-03-24" rel="stylesheet">
     <link rel="icon" type="image/png" href="static/favicon.png">
 
@@ -51,7 +51,7 @@
     <div class="container">
 
         <h1 class="pagetitle">
-            <a href="https://www.youtube.com/results?sp=EgIIAg&amp;search_query=LinusTechTips" target="_blank">Search: LinusTechTips - YouTube</a>
+            <a href="https://www.youtube.com" target="_blank"> - YouTube</a>
         </h1>
 
         <div class="buttons">
@@ -86,42 +86,142 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://www.youtube.com/watch?v=BUrOodheQHU"
-                    >The New Steam Deck Trick Nintendo Can't Shut Down</a>
+                        href="http://localhost:3000/?action=display&amp;bridge=YoutubeBridge&amp;context=Search+result&amp;s=LinusTechTips&amp;format=Html"
+                    >Bridge returned error 0! (20800)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-13 00:00:00">
-                                2026-12-13 00:00:00                            </time>
+                            <time datetime="2026-12-13 15:14:23">
+                                2026-12-13 15:14:23                            </time>
                         </p>
                     
-                                            <p class="author">
-                            by: Runs Anyway                        </p>
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    <a href="https://www.youtube.com/watch?v=BUrOodheQHU"><img src="https://img.youtube.com/vi/BUrOodheQHU/0.jpg" /></a><br />A few days after our video on Switch games running straight on Android phones with no emulator, the top comment asked the obvious question: when does that come to the Steam Deck?<br />
-<br />
-Try running those phone apps — or even their Linux builds — on a Valve Steam Deck, and they stop dead. Inside a Nintendo Switch and an Android phone sits an ARM chip speaking the exact same processor language. Inside a Steam Deck sits an AMD x86-64 PC chip that cannot read a single ARM instruction. Even running Android inside a container hits missing GPU extensions, and within days one of the biggest phone projects saw its original repository vanish at 404 before changing hands.<br />
-<br />
-So PC and Steam Deck coders took a completely different road. Instead of emulating a console live while you play, automated lifters translate a game's instructions ahead of time into plain C code and compile an actual native Windows or Linux PC executable from your own legally dumped cartridge. In roughly two months, nearly a hundred titles — from Link's Awakening, Metroid Dread, Breath of the Wild, Tears of the Kingdom, and Super Mario Bros. Wonder to brand-new Switch 2 releases like Donkey Kong Bananza and Mario Kart World — started booting natively on PC and SteamOS, turning up wild hardware quirks like a sleepy Linux graphics driver clock cap that jumped Mario Kart World from 24 fps straight to 59 fps the moment the card was woken up.<br />
-<br />
-This video is an independent software history and computer architecture documentary for news, technical education, and commentary. It does not link to, host, or distribute any recompilers, launchers, AppImages, APKs, repositories, firmware, keys, or copyrighted game files, and it is not an installation guide.<br />
-<br />
-Music:<br />
-"Eat", "Earth", "Blue Skies", and "NPC Theme" by Holizna (CC0 / Public Domain)<br />
-"Right On Red" — Music by audionautix.com (Jason Shaw), licensed under Creative Commons Attribution 4.0 (<a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">http://creativecommons.org/licenses/b...</a>)<br />
-"Long Road Ahead B" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (<a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">http://creativecommons.org/licenses/b...</a>)<br />
-<br />
-Footage, voices, and photography (thank you all):<br />
-Voices & commentary: Video Game Esoterica<br />
-Steam Deck & PC gameplay / testing: NotAGameAddict, Deck Wizard, Deck Madness, Switch On The Deck, John Eagle (MASTER RACE), ZEROstig, Arquivista . exe, Games Hub Benchmarks, SwitchRECOMP, BiGDeck, Recomp Brasil, NightmareVortex, SnowAngel 05, Morales, KRIPTLIVE, G4M3RGURU, MBF, funnyclipsde, and CozyDecky<br />
-Handheld, dumping & hardware captures: Graves, RetroPup, Zunaid Gamer 2.0, Retro Pocket, Pedro's Retro Game Finds, iFixit, High Yield, Linus Tech Tips, Valve, and Nintendo (short Orbitals trailer excerpt for commentary)<br />
-Wikimedia Commons photography: "Innenleben der Nintendo Switch" by PantheraLeo1359531 (CC BY 4.0, cut out for explainer) and "Nintendo-Switch-Cartridge" by Evan-Amos (Public domain)<br />
-<br />
-<a href="https://www.youtube.com/hashtag/steamdeck" target="_blank">#SteamDeck</a> <a href="https://www.youtube.com/hashtag/techdocumentary" target="_blank">#TechDocumentary</a> <a href="https://www.youtube.com/hashtag/gamepreservation" target="_blank">#GamePreservation</a>                </div>
+                    
+<div class="error">
+
+            
+            
+    <h2>Details</h2>
+
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> Exception        </div>
+
+        <div>
+            <strong>Code:</strong> 0        </div>
+
+        <div class="error-message">
+            <strong>Message:</strong> Unable to find json data        </div>
+
+        <div>
+            <strong>File:</strong> bridges/YoutubeBridge.php        </div>
+
+        <div>
+            <strong>Line:</strong> 264        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(68): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(37): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(35): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(35): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(35): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(17): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(35): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(35): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(35): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(33): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(54): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(89): YoutubeBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/YoutubeBridge.php(86): YoutubeBridge-&gt;collectDataInternal()        </code>
+        <br>
+            <code>
+            #18 bridges/YoutubeBridge.php(229): YoutubeBridge-&gt;fetchItemsFromFromJsonData()        </code>
+        <br>
+            <code>
+            #19 bridges/YoutubeBridge.php(575): YoutubeBridge-&gt;fetchVideoDetails()        </code>
+        <br>
+            <code>
+            #20 bridges/YoutubeBridge.php(264)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
+
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=YoutubeBridge&amp;context=Search result&amp;s=LinusTechTips&amp;format=Html    </div>
+
+    <div>
+        <strong>Version:</strong> 2025-08-05 (git.master.9ec1f57)    </div>
+
+    <div>
+        <strong>OS:</strong> Linux    </div>
+
+    <div>
+        <strong>PHP:</strong> 8.2.36    </div>
+
+    <br>
+
+    <a href="/">Go back</a>
+</div>
+
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen++-+YouTube" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=+-+YouTube+failed+with%3A+Unable+to+find+json+data&body=%60%60%60%0AException%3A+Unable+to+find+json+data+in+bridges%2FYoutubeBridge.php+line+264%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+YoutubeBridge-%3EcollectData%28%29%0Abridges%2FYoutubeBridge.php%2886%29%3A+YoutubeBridge-%3EcollectDataInternal%28%29%0Abridges%2FYoutubeBridge.php%28229%29%3A+YoutubeBridge-%3EfetchItemsFromFromJsonData%28%29%0Abridges%2FYoutubeBridge.php%28575%29%3A+YoutubeBridge-%3EfetchVideoDetails%28%29%0Abridges%2FYoutubeBridge.php%28264%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DYoutubeBridge%26context%3DSearch%2Bresult%26s%3DLinusTechTips%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.9ec1f57%29%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40No+maintainer&labels=Bridge-Broken&assignee=N" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
+
+<p class="maintainer">
+    No maintainer</p>                </div>
 
                 
                             </section>
