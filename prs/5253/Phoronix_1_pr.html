@@ -86,6 +86,30 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B"
+                    >Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 02:02:22">
+                                2026-12-13 02:02:22                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Michael Larabel                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="LINUX KERNEL" src="https://www.phoronix.com/assets/categories/linuxkernel.webp" width="100" height="100" /></div> Sent out today was the last round of drm-misc-next feature updates aiming for the upcoming Linux 7.5 merge window. Most notable is the Nouveau driver for the current upstream (pre-Nova) NVIDIA graphics finally seeing support for the Volta-based GV11B graphics. <br /> <br />The GV11B as the integrated Volta graphics found in Jetson Xavier hardware since 2018 is finally seeing Nouveau support in Linux 7.5. Going back the better part of a decade have been open-source patches for the <a href="https://www.phoronix.com/news/NVIDIA-Nouveau-GV11B-Volta-Xav">GV10B as the cut-down Xavier NX configuration</a> while it's taken until now to see the full GV11B support for up to 512 CUDA cores and 64 tensor cores with the likes of the AGX Xavier and DRIVE AGX Xavier. NVIDIA engineer Mikko Perttunen is the one that took care of the remaining work for enabling the GV11B GPU with Nouveau.  <br /> <br />In addition to the NVIDIA GV11B work on Nouveau, this week's drm-misc-next pull also retires -- removes -- the Broadcom V3D 3.3 and V3D 4.1 support from the V3D kernel driver. It also strips out the BCM7268 and BCM7278 SoC support there in not seeing much external adoption and in turn Linux driver testing. More details on that in the prior article <a href="https://www.phoronix.com/news/Broadcom-V3D-Some-Deprecations">Some Broadcom V3D Graphics Support On Path For Removed Over Lack Of Testing</a>. <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=gv11b" alt="GV11B for Nouveau" /></p> <br />With NVIDIA Volta not having the GPU System Processor (GSP), this Nouveau support is important for open-source coverage in not being supported by the in-development Nova driver. <br /> <br />More details on these drm-misc-next updates for Linux 6.5 via <a href="https://lore.kernel.org/dri-devel/1f78dabf-590c-4a71-9739-ef5ec4ce613f@linux.intel.com/">this pull request</a>.</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix"
                     >Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression</a>
                 </h2>
@@ -295,30 +319,6 @@
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
                     <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="INTEL" src="https://www.phoronix.com/assets/categories/intel.webp" width="100" height="100" /></div> As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based rendering materials. Intel is claiming up to 18x smaller memory footprint than the original uncompressed textures.  <br />  <br />The Texture Set Neural Compression SDK includes compression and decompression APIs, an HLSL API, and also CLI tools for TSNC encode, decode, and dumping. There is also a GUI-based TSNC Editor application.  <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=intel_tsnc" alt="Intel TSNC diagram" /></p>  <br />While open-source and said to  be cross-platform, currently the build scripts cater to Microsoft Windows 11 use and for Direct3D 12 capable devices. Intel Arc B Series graphics is the main focus with the Intel TSNC but most functionality is also supported on the A-Series as well as AMD and NVIDIA GPUs.  <br /><p align="center"><img src="https://www.phoronix.net/image.php?id=2026&image=intel_tsnc_open" alt="Intel TSNC open sourced" /></p>  <br />More details on  Intel TSNC can be found at <a href="https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html?cid=iosm&source=phoronix&print">Intel.com</a>. The code is hosted on <a href="https://github.com/intel/tsnc">GitHub</a> under an MIT license.</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.phoronix.com/news/Torvalds-File-Length-Limit"
-                    >Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-11 17:52:08">
-                                2026-12-11 17:52:08                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Michael Larabel                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div class="content"> <div style="float: left; padding: 0 10px 10px;"><img alt="LINUX STORAGE" src="https://www.phoronix.com/assets/categories/linuxstorage.webp" width="100" height="100" /></div> Stemming from FUSE fixes that were merged today for Linux 7.4 to fix directory listings with very long file names that likely aren't to be seen in practice, Linus Torvalds has called for enacting reasonable limits  on folder/file name lengths. <br /> <br />The Linux kernel already has <em>NAME_MAX</em> as the maximum length of a single filename or directory component to be 255 bytes, but it's not actually enforced at the virtual file-system (VFS) layer. Torvalds is wanting an enforced limit to avoid "silly and accepting garbage that isn't realistic" with obscenely long filenames. <br /> <br />Torvalds is suggesting making it a 1kB limit to deal with full Unicode characters. He wrote on <a href="https://lore.kernel.org/lkml/CAHk-=wh3-ok2GkVPZOawGtRme_TTUcLC0tKni0j76=X9yr55cw@mail.gmail.com/T/#t">the kernel mailing list</a>: <br /><blockquote>"Side note: I think we should not accept insane path components like this at all. <br /> <br />Afaik, no actual real filesystem supports them anyway, do they? <br /> <br />No, we don't have a real system-wide path component size limit, but maybe we should introduce one instead of just saying "PATH_MAX". <br /> <br />I think all normal filesystems effectively limit thins at 255 bytes - and we technically do have a <br /> <br />   #define NAME_MAX 255 <br /> <br />in [linux/limits.h], although the VFS layer typically doesn't enforce it. <br /> <br />But that NAME_MAX means that *userspace* already often rejects larger names. <br /> <br />Let's start enforcing a real limit instead of doing things like this. There is no upside in being silly and accepting garbage that isn't realistic. <br /> <br />I've pulled this, but I don't see why we are bending over backwards for "look, a bad user can do something that no real filesystem can". <br /> <br />Now, there's one subtle reason why we might accept more than 255 characters: Windows. <br /> <br />Apparently windows also has a 255 character limit, but when they did their (completely broken garbage) UCS-2 thing, they made it be 255 UCS-2 characters. <br /> <br />That's not the same thing as 255 full unicode characters, but if you translate it to a sane format (ie UTF-8), it can become 765 bytes. <br /> <br />Put another way: I think we at the VFS layer should limit path components to that. And because 765 bytes is such an odd limit, let's just make it be 1kB with the terminating zero byte. <br /> <br />Ok?"</blockquote> <br />We'll see if such a change gets cooked up in time for the Linux 7.5 merge window.</div>                </div>
 
                 
                             </section>

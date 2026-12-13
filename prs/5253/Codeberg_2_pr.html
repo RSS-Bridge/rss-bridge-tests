@@ -86,24 +86,6 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://codeberg.org/Codeberg/Community/issues/3367"
-                    >In migrating to git-pages, my repo doesn&#39;t have that webhook type (#3367)</a>
-                </h2>
-
-                <div class="item-meta">
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <div id="issue-8580101-content" class="render-content markup" > 							 								<h3 id="user-content-comment" dir="auto">Comment</h3> <p dir="auto">In <a href="https://docs.codeberg.org/codeberg-pages/migrating-from-pages-v2/" rel="nofollow">https://docs.codeberg.org/codeberg-pages/migrating-from-pages-v2/</a> ine of the steps in the webhook process says to &#34;Select git-pages from the drop-down list of webhook types.&#34;</p> <p dir="auto">In the page shown below, I do not have a git-pages type in my webhooks menu. Is there a different type I can use, or a way to get the proper type in the web page?</p>  							 						</div>                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
                         href="https://codeberg.org/Codeberg/Community/issues/3366"
                     >SSH: my keys don&#39;t work anymore (Connection to UNKNOWN port 65535: Broken pipe) (#3366)</a>
                 </h2>
@@ -529,6 +511,24 @@
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
                     <div id="issue-8195818-content" class="render-content markup" > 							 								<h3 id="user-content-comment" dir="auto">Comment</h3> <p dir="auto">Hello,</p> <p dir="auto"><a href="https://exmacello.codeberg.page/" rel="nofollow">https://exmacello.codeberg.page/</a> (repository: exmacello/pages) returns HTTP 403 to the Facebook Sharing Debugger, so no Facebook link preview is generated.</p> <p dir="auto">What we have tested:</p> <ul dir="auto"> <li>GET and HEAD from our own connection return HTTP 200 for the homepage, robots.txt and the Open Graph image, including with &#34;facebookexternalhit/1.1&#34; as the user agent.</li> <li>robots.txt is &#34;User-agent: *&#34; with no Disallow.</li> <li>The Open Graph tags are present and valid, and link previews work correctly in clients that fetch the page from the user&#39;s own device, such as WhatsApp. Only server-side fetches from Meta fail.</li> <li>The site resolves to 217.197.84.141 and 2a0a:4580:103f:c0de::2, and is reachable over both IPv4 and IPv6 from our networks.</li> <li>Reproduced on 16 November 2026, including on a previously uncached URL.</li> </ul> <p dir="auto">Our question: does Codeberg Pages apply IP-based filtering or anti-bot measures to requests for *.codeberg.page, and if so, would it be possible to allow legitimate link-preview crawlers such as Meta&#39;s (AS32934, AS63293) through?</p> <p dir="auto">If no such filtering exists on your side, that tells us the problem is within Meta&#39;s infrastructure and we will stop looking here.</p> <p dir="auto">Thank you.</p>  							 						</div>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://codeberg.org/Codeberg/Community/issues/3282"
+                    >Git HTTPS push failures 504 error, nothing recorded on status pages (#3282)</a>
+                </h2>
+
+                <div class="item-meta">
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <div id="issue-8178646-content" class="render-content markup" > 							 								<h3 id="user-content-comment" dir="auto">Comment</h3> <p dir="auto">looks same as <a href="https://codeberg.org/Codeberg/Community/issues/2887" class="ref-issue" rel="nofollow">#2887</a></p> <p dir="auto"><a href="https://social.anoxinon.de/@codebergstatus" rel="nofollow">https://social.anoxinon.de/@codebergstatus</a> has nothing</p> <p dir="auto"><a href="https://status.codeberg.org/status/codeberg" rel="nofollow">https://status.codeberg.org/status/codeberg</a> claims that only hosted CI is down</p> <p dir="auto">on push attempts I consistently get</p> <pre class="code-block"><code class="chroma language-text display">Enumerating objects: 23, done. Counting objects: 100% (23/23), done. Delta compression using up to 4 threads Compressing objects: 100% (18/18), done. Writing objects: 100% (18/18), 12.22 KiB | 658.00 KiB/s, done. Total 18 (delta 14), reused 0 (delta 0), pack-reused 0 (from 0) error: RPC failed; HTTP 504 curl 22 The requested URL returned error: 504 send-pack: unexpected disconnect while reading sideband packet fatal: the remote end hung up unexpectedly Everything up-to-date </code></pre> 							 						</div>                </div>
 
                 
                             </section>

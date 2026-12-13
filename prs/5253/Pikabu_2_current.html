@@ -86,6 +86,48 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://pikabu.ru/story/kak_vashi_kommentarii_prokachali_besplatnuyu_programmu_dlya_restavratsii_foto_amstudio_v112_s_hd_po_fragmentam_i_uncrop_14620460"
+                    >Как ваши комментарии прокачали бесплатную программу для реставрации фото: AM-Studio v1.1.2 с HD по фрагментам и Uncrop</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-13 07:30:00">
+                                2026-12-13 07:30:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: amgasanov                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <p>Привет, Пикабу!</p> <p>Продолжаю развивать <b>AM-Studio</b> - бесплатную open-source программу для локальной реставрации, раскрашивания и генерации фото на вашем ПК (без интернета, подписок и танцев с Python).</p> <p>После прошлого поста на 50+ тысяч просмотров в комментариях собрался целый список пожеланий: от обработки огромных сканов без потери чёткости до отдаления камеры и поддержки LoRA. За эти выходные всё это переехало в свежий релиз <b>AM-Studio v1.1.2</b>.</p> <figure> <img src="https://cs4.pikabu.ru/s/2026/12/13/02/af6xyqea_lg.png"> </figure> <p>Результат эффекта отдаления камеры (Uncrop)</p> <p>Что нового появилось в <b>AM-Studio v1.1.2</b>:</p> <ol><li><p><b>HD-реставрация крупных сканов без сжатия (&#x1F9E9; HD по фрагментам)</b><br>Многие писали: <i>«У меня старые групповые сканы 2500&#xD7;1800 и выше - если сжимать их до 1024 px, мелкие лица на заднем плане превращаются в кашу»</i>.<br>Теперь при загрузке фото больше 1600 px в режиме редактирования появляется галочка <b>«&#x1F9E9; HD по фрагментам»</b>. Программа сама нарезает снимок на пересекающиеся квадраты 1024&#xD7;1024, прогоняет их с единым Seed и бесшовно склеивает градиентом в полном исходном разрешении — без мыла и без вылетов по видеопамяти.</p></li><li><p><b>Объединение до 3 референс-фото (+ Фото 2, + Фото 3)</b><br>В режиме редактирования теперь можно прикрепить к основному снимку ещё два дополнительных референса. Это позволяет переносить человека на новый фон, совмещать двух людей в одном кадре или менять одежду с опорой на образец (работает на Fibo 2.0 Edit, FLUX.2 Klein и Ideogram 4.6 Dev).</p></li><li><p><b>Отдаление камеры и расширение полей (Uncrop / Zoom Out)</b><br>По запросам добавил серию из 3 готовых пресетов для бесшовной дорисовки обрезанных краёв фотографии и расширения фона вокруг объекта. Плюс увеличил высоту самого поля «Промпт», чтобы удобнее было править длинные описания.</p></li><li><p><b>Поддержка LoRA-адаптеров</b><br>Добавлена папка models/loras, выпадающий список LoRA с настройкой веса прямо во вкладке «Компоненты и LoRA» и автоматическая подстановка тега в промпт — можно подключать лёгкие стилевые модули под свои задачи.</p></li><li><p><b>Обмен пресетами в .json и шпаргалка по компонентам</b><br>Во вкладке «&#x2605; Пресеты» появились кнопки <b>«Экспорт .json»</b> и <b>«Импорт .json»</b>, чтобы легко делиться своими подборками промптов и настроек. А в раздел «? Справка» добавил понятную шпаргалку, за что отвечают VAE, CLIP-L, T5-XXL / LLM и Vision Projector для сторонних моделей.</p></li><li><p><b>Большое пополнение каталога в «&#x2B07; Модели» (скачивание в один клик с автоподбором компонентов)</b><br>Обновил встроенный менеджер моделей. Теперь прямо из программы можно в один клик скачать как лёгкие модели для карт на 4–6 ГБ VRAM, так и самые свежие флагманы:</p><ul><li><p><b>Fibo 2.0 Edit Turbo (Q4_K_M и максимальная Q8_0)</b> - главный фаворит для бережной реставрации, раскрашивания и локальной правки старых фото (сохраняет родные черты лица).</p></li><li><p><b>Ideogram 4.6 Dev (Q4_K_M)</b> - новинка для генерации сложных сцен с нуля и точных надписей внутри кадра (отлично пишет в том числе на русском).</p></li><li><p><b>FLUX.3 Image Klein 5.6B (Q4_K)</b> - новейшая модель от Black Forest Labs для генерации и редактирования по нескольким референсным фото (от 8 ГБ VRAM).</p></li><li><p><b>Qwen-Image 2.1 7B (Q4_K)</b> - новое поколение модели от Alibaba для генерации и редактирования фотографий (10–12 ГБ VRAM).</p></li><li><p><b>Z-Image-Turbo 6B (Q4_K)</b> - сверхбыстрая фотореалистичная генерация для слабых видеокарт (работает даже на 4-6 ГБ VRAM).</p></li><li><p><b>FLUX.2 Klein (4B / 9B), FLUX.1-schnell и SDXL-Turbo</b> - проверенные быстрые модели для повседневных задач.</p></li><li><p><b>Апскейлеры Sber Real-ESRGAN x4, Real-ESRGAN x4+ и 4x-UltraSharp</b> — для увеличения готовых снимков в 2&#xD7; и 4&#xD7; раза.</p></li></ul></li><li><p><b>Исправления для старых ПК и ноутбуков</b><br>Собрал переносимый бинарник sd-cli для Linux без привязки к серверным инструкциям AVX-512 (устранён вылет SIGILL на старых десктопных процессорах), добавил экономный режим 512&#xD7;512 и работу на CPU для ноутбучных встроек.</p></li></ol> <figure> <img src="https://cs3.pikabu.ru/s/2026/12/13/02/2gco5pmk_lg.jpg"> </figure> <p>Результат реставрации и раскрашивания фото</p> <p>Где скачать (Windows(10/11), Linux, macOS):</p> <ul><li><p><b>GitHub Releases (v1.1.2):</b> <a href="https://github.com/amgasanoff-bot/AM-Studio/releases" title="https://github.com/amgasanoff-bot/AM-Studio/releases">github.com</a></p></li><li><p><b>Страница проекта (открывается без VPN, там же в комментариях можно будет делиться своими .json-пресетами):</b> <a href="https://amgasanov.ru/am-studio" title="https://amgasanov.ru/am-studio">amgasanov.ru</a></p></li></ul> <p>Буду рад обратной связи, баг-репортам и вашим примерам «До / После» в комментариях!</p> <p>Также буду благодарен за звёздочку &#x2B50; на <a href="https://github.com/amgasanoff-bot/AM-Studio" title="https://github.com/amgasanoff-bot/AM-Studio">GitHub</a> (это помогает продвигать репозиторий) и подписывайтесь на <a href="https://pikabu.ru/@amgasanov" title="https://pikabu.ru/@amgasanov">профиль</a>, чтобы не пропустить следующие обновления.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">[моё]</li>
+                                                    <li class="category">Нейронные сети</li>
+                                                    <li class="category">Фотография</li>
+                                                    <li class="category">Реставрация фото</li>
+                                                    <li class="category">Черно-белое фото</li>
+                                                    <li class="category">Бесплатно</li>
+                                                    <li class="category">Open Source</li>
+                                                    <li class="category">Linux</li>
+                                                    <li class="category">Windows</li>
+                                                    <li class="category">Mac Os</li>
+                                                    <li class="category">Программа</li>
+                                                    <li class="category">Python</li>
+                                                    <li class="category">Длиннопост</li>
+                                                    <li class="category">GNU/Linux</li>
+                                                    <li class="category">IT</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://pikabu.ru/story/rayz_dlya_proekta_14614689"
                     >Райз для проекта</a>
                 </h2>
@@ -332,40 +374,6 @@
                                                     <li class="category">Текст</li>
                                                     <li class="category">GNU/Linux</li>
                                                     <li class="category">IT</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://pikabu.ru/story/keeplet_100_google_keep_dlya_kde_6_v_vide_plazmoida_14594834"
-                    >Keeplet 1.0.0: Google Keep для KDE 6 в виде плазмоида</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-05 07:00:00">
-                                2026-12-05 07:00:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: navrocky                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p>Приветы всем любителям Кед! Я сделал плазмоид для удобной работы с Google Keep заметками в нашем любимом KDE. </p> <img src="https://cs3.pikabu.ru/s/2026/12/05/00/rkio5aeg_lg.png"> <img src="https://cs6.pikabu.ru/s/2026/12/05/00/roigdk2t_lg.png"> <img src="https://cs2.pikabu.ru/s/2026/12/05/00/igommlye_lg.png"> <img src="https://cs4.pikabu.ru/s/2026/12/05/00/ikoesnfq_lg.png"> <img src="https://cs3.pikabu.ru/s/2026/12/05/01/xmf64omg.jpg"> 1/5 <ul> <li></li><li></li><li></li><li></li><li></li> </ul> <p>Мне очень нравится Google Keep на телефоне, я там веду все свои заметки, очень удобно, от списка продуктов в магазине, до списка дел на сегодня. Нравится что оно синкается между всеми устройствами. Но вот в KDE не было нормального виджета на эту тему, был только один, который показывал внутри себя webview с браузерным Google Keep, что был очень неудобно.</p> <p>Собственно так и родился этот виджет. Теперь это не вебвью, а полноценное приложение — клиент на QML. Он обладает богатым функционалом.</p> <p>Вот некоторые фичи:</p> <ul><li><p>Синхронизация с Google Keep: заметки, списки, ярлыки, цвета и фоны, архив и корзина</p></li><li><p>Редактирование в виджете: автосохранение, отмена и повтор действий</p></li><li><p>Ярлыки и поиск: боковая панель с группами и быстрый поиск по заметкам</p></li><li><p>Перетаскивание: меняйте порядок, назначайте ярлыки, переносите заметки между аккаунтами</p></li><li><p>Несколько аккаунтов: Google Keep и локальные заметки без входа и облака</p></li><li><p>Ссылки: кликабельные, с предпросмотром страницы при наведении</p></li><li><p>Офлайн&#x2011;режим: заметки доступны без сети и синхронизируются позже</p></li><li><p>Интеграция с Plasma: панель или рабочий стол, светлая и тёмная темы, горячие клавиши, KWallet</p></li><li><p>Языки: русский, английский, немецкий, испанский, французский</p></li></ul> <p>Надеюсь кому&#x2011;то он понравится и пригодится в быту и работе.</p> <p>Вот страница в KDE store: <a href="https://store.kde.org/p/2379427/" title="https://store.kde.org/p/2379427/">https://store.kde.org/p/2379427/ </a><br>Вот github проекта: <a href="https://github.com/navrocky/keeplet" title="https://github.com/navrocky/keeplet">https://github.com/navrocky/keeplet</a></p>                </div>
-
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">[моё]</li>
-                                                    <li class="category">Kde</li>
-                                                    <li class="category">Google keep</li>
-                                                    <li class="category">Todo</li>
-                                                    <li class="category">Linux</li>
-                                                    <li class="category">Программа</li>
-                                                    <li class="category">GNU/Linux</li>
                                             </div>
                             </section>
         
