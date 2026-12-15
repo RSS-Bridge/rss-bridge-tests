@@ -1,0 +1,21 @@
+## Pull request artifacts
+| Bridge | Context | Status |
+| - | - | - |
+| CssSelector | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/CssSelector_1_current.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
+| CssSelector | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/CssSelector_1_pr.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
+| Danbooru | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Danbooru_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
+| Danbooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Danbooru_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
+| Gelbooru | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
+| Gelbooru | [1 *untitled* (pr)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
+| Moebooru | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Moebooru_1_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error SSL: no alternative certificate subject name matches target hostname 'moe.dev.myconan.net': 60 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://moe.dev.myconan.net/post?page=1&tags=` |
+| Moebooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Moebooru_1_pr.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error SSL: no alternative certificate subject name matches target hostname 'moe.dev.myconan.net': 60 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://moe.dev.myconan.net/post?page=1&tags=` |
+| Releases3DS | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Releases3DS_1_current.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Releases3DS | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Releases3DS_1_pr.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Shimmie2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Shimmie2_1_current.html) | ✔️ |
+| Shimmie2 | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Shimmie2_1_pr.html) | ✔️ |
+| Sitemap | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Sitemap_1_current.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
+| Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
+| ThePirateBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
+| ThePirateBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
+
+*last change: Tuesday 2026-12-15 09:29:46*
