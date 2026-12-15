@@ -11,11 +11,15 @@
 | Moebooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Moebooru_1_pr.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error SSL: no alternative certificate subject name matches target hostname 'moe.dev.myconan.net': 60 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://moe.dev.myconan.net/post?page=1&tags=` |
 | Releases3DS | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Releases3DS_1_current.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
 | Releases3DS | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Releases3DS_1_pr.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Safebooru | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
+| Safebooru | [1 *untitled* (pr)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
 | Shimmie2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Shimmie2_1_current.html) | ✔️ |
 | Shimmie2 | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Shimmie2_1_pr.html) | ✔️ |
 | Sitemap | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Sitemap_1_current.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
+| Tbib | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
+| Tbib | [1 *untitled* (pr)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
 | ThePirateBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 | ThePirateBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 
-*last change: Tuesday 2026-12-15 09:29:46*
+*last change: Tuesday 2026-12-15 09:31:41*
