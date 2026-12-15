@@ -11,7 +11,7 @@
 | BookMyShow | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/BookMyShow_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://in.bookmyshow.com/serv/getData?cmd=QUICKBOOK&type=MT resulted in 403 Forbidden` |
 | CeskaTelevize | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/CeskaTelevize_1_current.html) | ✔️ |
 | CeskaTelevize | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/CeskaTelevize_1_pr.html) | ✔️ |
-| Cryptome | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Cryptome_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://cryptome.org/ resulted in 403 Forbidden` |
+| Cryptome | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Cryptome_1_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1002 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://cryptome.org/` |
 | Cryptome | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Cryptome_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://cryptome.org/ resulted in 403 Forbidden` |
 | CssSelectorComplex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/CssSelectorComplex_1_current.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelectorComplex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/CssSelectorComplex_1_pr.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
@@ -23,7 +23,7 @@
 | Discogs | [3 User Wantlist (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Discogs_3_pr.html) | ❌ `Bridge returned error 401! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.discogs.com/users/TheBlindMaster/wants?sort=added&sort_order=desc resulted in 401 Unauthorized` |
 | Discogs | [4 User Folder (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Discogs_4_current.html) | ⚠️ `The feed has no items` |
 | Discogs | [4 User Folder (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Discogs_4_pr.html) | ⚠️ `The feed has no items` |
-| EASeed | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/EASeed_1_current.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ea.com/seed resulted in 404 Not Found` |
+| EASeed | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/EASeed_1_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ea.com/seed` |
 | EASeed | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/EASeed_1_pr.html) | ❌ `Bridge returned error 404! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ea.com/seed resulted in 404 Not Found` |
 | EdfColorDay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/EdfColorDay_1_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined variable $contractUri` |
 | EdfColorDay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/EdfColorDay_1_pr.html) | ✔️ |
@@ -130,4 +130,4 @@
 | XenForo | [1 Thread (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/XenForo_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://xenforo.com/community/threads/guide-to-suggestions.2285/ resulted in 403 Forbidden` |
 | XenForo | [1 Thread (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/XenForo_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://xenforo.com/community/threads/guide-to-suggestions.2285/ resulted in 403 Forbidden` |
 
-*last change: Tuesday 2026-12-15 22:07:39*
+*last change: Tuesday 2026-12-15 22:09:09*
