@@ -22,4 +22,4 @@
 | ThePirateBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 | ThePirateBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5266/ThePirateBay_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 
-*last change: Tuesday 2026-12-15 09:31:41*
+*last change: Tuesday 2026-12-15 09:32:58*
