@@ -152,7 +152,7 @@
 | Wikipedia | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Wikipedia_1_current.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
 | Wikipedia | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Wikipedia_1_pr.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
 | WorldOfTanks | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/WorldOfTanks_1_current.html) | ❌ `Bridge returned error 302! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-celebrity-reveal/ resulted in 302 Found` |
-| WorldOfTanks | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/WorldOfTanks_1_pr.html) | ✔️ |
+| WorldOfTanks | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/WorldOfTanks_1_pr.html) | ❌ `Bridge returned error 302! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://worldoftanks.eu/fr/news/general-news/holiday-ops-2027-celebrity-reveal/ resulted in 302 Found` |
 | XenForo | [1 Thread (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/XenForo_1_current.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://xenforo.com/community/threads/guide-to-suggestions.2285/ resulted in 403 Forbidden` |
 | XenForo | [1 Thread (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/XenForo_1_pr.html) | ❌ `Bridge returned error 403! (20802)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://xenforo.com/community/threads/guide-to-suggestions.2285/ resulted in 403 Forbidden` |
 | Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_1_current.html) | ✔️ |
@@ -163,7 +163,7 @@
 | Youtube | [3 By custom name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_3_pr.html) | ✔️ |
 | Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_4_current.html) | ✔️ |
 | Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_4_pr.html) | ✔️ |
-| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_5_current.html) | ❌ `Bridge returned error 500! (20802)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find videoSecondaryInfoRenderer. Error at: PLFen1ef_LpiE` |
-| Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_5_pr.html) | ❌ `Bridge returned error 500! (20802)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find videoSecondaryInfoRenderer. Error at: PLFen1ef_LpiE` |
+| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_5_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: Exception`<br>❌ `Message: Unable to find json data` |
+| Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5274/Youtube_5_pr.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: Exception`<br>❌ `Message: Unable to find json data` |
 
-*last change: Tuesday 2026-12-15 20:48:09*
+*last change: Tuesday 2026-12-15 20:55:00*
