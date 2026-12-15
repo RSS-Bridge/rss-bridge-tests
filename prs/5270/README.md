@@ -3,6 +3,8 @@
 | - | - | - |
 | Auctionet | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/Auctionet_1_current.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
 | Auctionet | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/Auctionet_1_pr.html) | ❌ `Bridge returned error 301! (20802)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
+| Epicgames | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/Epicgames_1_current.html) | ✔️ |
+| Epicgames | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/Epicgames_1_pr.html) | ✔️ |
 | InternetArchive | [1 Account (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/InternetArchive_1_current.html) | ⚠️ `The feed has no items` |
 | InternetArchive | [1 Account (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/InternetArchive_1_pr.html) | ⚠️ `The feed has no items` |
 | KernelBugTracker | [1 Bug comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/KernelBugTracker_1_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
@@ -30,4 +32,4 @@
 | TwitterV2 | [3 By list ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/TwitterV2_3_current.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | TwitterV2 | [3 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5270/TwitterV2_3_pr.html) | ❌ `Bridge returned error 0! (20802)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 
-*last change: Tuesday 2026-12-15 12:57:53*
+*last change: Tuesday 2026-12-15 13:25:24*
