@@ -48,4 +48,4 @@
 | WordPress | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5279/WordPress_1_current.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://wordpress.org//?feed=atom resulted in 301 Moved Permanently` |
 | WordPress | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5279/WordPress_1_pr.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://wordpress.org//?feed=atom resulted in 301 Moved Permanently` |
 
-*last change: Wednesday 2026-12-16 22:10:15*
+*last change: Wednesday 2026-12-16 22:31:49*
