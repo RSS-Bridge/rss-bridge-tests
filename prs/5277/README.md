@@ -1,6 +1,8 @@
 ## Pull request artifacts
 | Bridge | Context | Status |
 | - | - | - |
+| Bazaraki | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Bazaraki_1_current.html) | ❌ `Bridge returned error 403! (20803)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.bazaraki.com/real-estate-for-sale/houses/?lat=0&lng=0&radius=100000 resulted in 403 Forbidden` |
+| Bazaraki | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Bazaraki_1_pr.html) | ❌ `Bridge returned error 403! (20803)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.bazaraki.com/real-estate-for-sale/houses/?lat=0&lng=0&radius=100000 resulted in 403 Forbidden` |
 | CssSelectorComplex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/CssSelectorComplex_1_current.html) | ❌ `Bridge returned error 404! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelectorComplex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/CssSelectorComplex_1_pr.html) | ❌ `Bridge returned error 404! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | EdfColorDay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/EdfColorDay_1_current.html) | ✔️ |
@@ -33,8 +35,8 @@
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | UsbekEtRica | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/UsbekEtRica_1_current.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://usbeketrica.com resulted in 301 Moved Permanently` |
 | UsbekEtRica | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/UsbekEtRica_1_pr.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://usbeketrica.com resulted in 301 Moved Permanently` |
-| Wikipedia | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Wikipedia_1_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 429 Too Many Requests` |
-| Wikipedia | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Wikipedia_1_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 429 Too Many Requests` |
+| Wikipedia | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Wikipedia_1_current.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
+| Wikipedia | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Wikipedia_1_pr.html) | ❌ `Bridge returned error 301! (20803)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
 | WorldOfTanks | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/WorldOfTanks_1_current.html) | ✔️ |
 | WorldOfTanks | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/WorldOfTanks_1_pr.html) | ✔️ |
 | Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Youtube_1_current.html) | ✔️ |
@@ -48,4 +50,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5277/Youtube_5_pr.html) | ✔️ |
 
-*last change: Wednesday 2026-12-16 12:05:42*
+*last change: Wednesday 2026-12-16 12:09:35*
