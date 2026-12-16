@@ -86,719 +86,166 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://www.nextgov.com/artificial-intelligence/2026/12/what-would-you-let-ai-take-you/417813/"
-                    >What would you let AI take from you?</a>
+                        href="http://localhost:3001/?action=display&amp;bridge=NextgovBridge&amp;category=all&amp;format=Html"
+                    >Bridge returned error 0! (20803)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
+                            <time datetime="2026-12-16 14:36:41">
+                                2026-12-16 14:36:41                            </time>
                         </p>
                     
-                                            <p class="author">
-                            by: Camille Tuutti                        </p>
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>Will Cady went into a sweat lodge on the first morning of a summit that brought Indigenous elders together with tech and finance leaders in Sonoma County, California. He introduced himself much as he would at a networking happy hour. By the third day, he was introducing himself &ldquo;more by who I am.&rdquo; When we talked, that&rsquo;s where he started: He was born next to Walden Pond.</p>
+                    
+<div class="error">
 
-<p>Walden Pond is in Concord, Massachusetts, once home to Henry David Thoreau, Ralph Waldo Emerson and Louisa May Alcott. Doris Kearns Goodwin lived there for decades, and on his last visit, Cady found out Gregory Maguire, who wrote &ldquo;Wicked,&rdquo; lives there now. He said people around Boston grow up with high expectations of what intelligence is.</p>
+            
+        
+        
+        
+        
+        
+                    <p>
+                See
+                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
+                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
+                </a>
+                for description of the curl error code.
+            </p>
+        
+    
+    <h2>Details</h2>
 
-<p>&ldquo;Even as young kids, we were really just kind of infused with a sense of the importance of language, the importance of writing,&rdquo; he said. &ldquo;It becomes part of your identity.&rdquo;</p>
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> HttpException        </div>
 
-<p>Thoreau spent two years in a cabin he built at the pond, starting in 1845, living on as little as possible to see what a life needs. He wrote about it in &ldquo;Walden.&rdquo;</p>
+        <div>
+            <strong>Code:</strong> 0        </div>
 
-<div style="text-align:center">
-<figure class="gemg-captioned" style="display:inline-block"><img alt="" height="1502" src="/media/ckeditor-uploads/2026/12/15/Men_OfMeritDAY1-178.jpg" width="1001" />
-<figcaption>WILL CADY, photo by&nbsp;Irvin Rivera</figcaption>
-</figure>
+        <div class="error-message">
+            <strong>Message:</strong> cURL error Connection timed out after 1001 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.nextgov.com/cybersecurity/2026/12/maryland-declares-state-emergency-after-unemployment-systems-hack/417775/        </div>
+
+        <div>
+            <strong>File:</strong> lib/http.php        </div>
+
+        <div>
+            <strong>Line:</strong> 192        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(68): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(37): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(35): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(35): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(35): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(17): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(35): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(35): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(35): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(33): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(54): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(89): NextgovBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/NextgovBridge.php(31): FeedExpander-&gt;collectExpandableDatas()        </code>
+        <br>
+            <code>
+            #18 lib/FeedExpander.php(38): NextgovBridge-&gt;parseItem()        </code>
+        <br>
+            <code>
+            #19 bridges/NextgovBridge.php(54): NextgovBridge-&gt;extractContent()        </code>
+        <br>
+            <code>
+            #20 bridges/NextgovBridge.php(60): getSimpleHTMLDOMCached()        </code>
+        <br>
+            <code>
+            #21 lib/contents.php(269): getContents()        </code>
+        <br>
+            <code>
+            #22 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
+        <br>
+            <code>
+            #23 lib/http.php(192)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
+
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=NextgovBridge&amp;category=all&amp;format=Html    </div>
+
+    <div>
+        <strong>Version:</strong> 2025-08-05    </div>
+
+    <div>
+        <strong>OS:</strong> Linux    </div>
+
+    <div>
+        <strong>PHP:</strong> 8.2.36    </div>
+
+    <br>
+
+    <a href="/">Go back</a>
 </div>
 
-<p>Cady has played bass professionally, worked in product and marketing and spent over eight years at Reddit. He writes a <a href="https://www.spinmagazine.com/author/willcady/">column</a>, reads tarot and co-founded <a href="https://healmvmnt.com/">HEAL MVMNT</a> with his wife, Rachelle. The acronym stands for healing, environments, art and language, which he puts next to STEM. He also supports <a href="https://www.aniwa.co/">Aniwa</a>, the group behind the summit, and he counts the sweat lodge as a technology. Unlike the algorithms on his phone, he said, it doesn&rsquo;t keep reminding him who it thinks he is.</p>
 
-<p>I told him I&rsquo;m reframing my own introduction, too. I grew up in Sweden with a Finnish last name when Finns were treated as second-class citizens there, and I wanted nothing to do with it. Last year, I applied to get my Finnish citizenship back. This fall, Finland turned me down because I&rsquo;d been a dual citizen all along and never knew. Cady also has dual citizenship, and he said that kind of discovery can turn into an identity project if you let it.</p>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Nextgov%2FFCW+-+All+Content" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
 
-<p>Before our call, I scrolled through his LinkedIn because I&rsquo;m always curious how other writers got their start. I went all the way down to 1999, when he washed dishes at Newport Creamery. His first writing job, at Performer Magazine, came 11 jobs later. Somewhere in between, he was a head intern whose entire job description reads, &ldquo;I pushed the button for the fog machine.&rdquo; I didn&rsquo;t find a writing degree.</p>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Nextgov%2FFCW+-+All+Content+failed+with%3A+cURL+error+Connection+timed+out+after+1001+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.nextgov.com%2Fcybersecurity%2F2026%2F12%2Fmaryland-declares-state-emergency-after-unemployment-systems-hack%2F417775%2F&body=%60%60%60%0AHttpException%3A+cURL+error+Connection+timed+out+after+1001+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.nextgov.com%2Fcybersecurity%2F2026%2F12%2Fmaryland-declares-state-emergency-after-unemployment-systems-hack%2F417775%2F+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2837%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2817%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2835%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2833%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2854%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2889%29%3A+NextgovBridge-%3EcollectData%28%29%0Abridges%2FNextgovBridge.php%2831%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2838%29%3A+NextgovBridge-%3EparseItem%28%29%0Abridges%2FNextgovBridge.php%2854%29%3A+NextgovBridge-%3EextractContent%28%29%0Abridges%2FNextgovBridge.php%2860%29%3A+getSimpleHTMLDOMCached%28%29%0Alib%2Fcontents.php%28269%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DNextgovBridge%26category%3Dall%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40ORelio&labels=Bridge-Broken&assignee=O" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
 
-<p>&ldquo;I have no credentials as a writer, institutionally, but constitutionally, I have an ecological relationship to writing,&rdquo; he said.</p>
+<p class="maintainer">
+    ORelio</p>                </div>
 
-<p>Cady loved science and space as a kid until someone put a guitar in his hands. He went to an arts high school, then Berklee College of Music. MIT and Harvard sit on one side of the Charles River, and Berklee, Emerson and the Boston Conservatory on the other. &ldquo;Boston itself is like two hemispheres of a brain,&rdquo; he said.</p>
-
-<p>Cady stayed on the arts side even after he went into tech. At Reddit, he led the partnerships team in the Los Angeles office and later ran KarmaLab, the company&rsquo;s in-house creative strategy agency. In tech, his job was telling engineers how people used what they&rsquo;d built.</p>
-
-<p>&ldquo;We did rightfully invest in STEM, but we divested from the arts and the humanities and we&rsquo;re experiencing the tremendous cost of that right now,&rdquo; he said. In his view, the world now knows what it can do but &ldquo;doesn&rsquo;t have much of a compass to decide what we should do.&rdquo;</p>
-
-<p>Cady puts a version of Thoreau&rsquo;s question to AI. Many people, he said, talk about AI in terms of what it could wipe out. &ldquo;Culturally, we tend to measure power by its capacity for destruction before its capacity for creation,&rdquo; he said. When AI comes for his own work, his question is, &ldquo;What do I actually want to be taken from me?&rdquo;</p>
-
-<p>A lot of work, he said, has been &ldquo;masquerading as creativity.&rdquo; He&rsquo;d consider letting go of instructional ad copy and web text that moves you from point A to point B, though he won&rsquo;t say for sure AI does it better. He draws the line at the prose in his memoir. &ldquo;There is a presence in the language that is vital to both, not just the experience of reading it, but the experience of writing it,&rdquo; he said.</p>
-
-<p>I asked him what companies miss when only engineers and data people shape their AI. Somewhere along the chain, he said, a human has to experience what they&rsquo;re building. STEM-focused engineers optimize, and Cady doesn&rsquo;t fault them for it. He just wants them to tell good friction from bad. Speed and low cost are great impulses, he said. &ldquo;We want efficiency, but do we want efficiency in how we enjoy our meals?&rdquo; he asked. &ldquo;There are places where friction is the point.&rdquo;</p>
-
-<p>The day we talked, a rainstorm had stalled the projects at his house in Los Angeles. He loved it because it meant more time with his family. In Sweden, where I was, the year&rsquo;s first heavy snowfall had me thinking less about family time and more about how fast I could get snow boots delivered to replace my sneakers. Only one of us was enjoying the friction.</p>
-
-<p>Cady&rsquo;s answer to who should decide what values go into AI went well beyond any one company. &ldquo;Every culture that has a voice on the world stage should be empowered to build an AI with their language, their cultural IP,&rdquo; he said.</p>
-
-<p>He works with Indigenous elders in the Amazon, some of whom take their causes to the United Nations, and he thinks any AI built for them should run on their language and their view of reality. Today&rsquo;s models start from English, he said. &ldquo;It&rsquo;s all built off of Britannica.&rdquo; At the Aniwa summit, he moderated a panel on where ancestral intelligence meets artificial intelligence.</p>
-
-<p>Cady&rsquo;s heritage is Celtic and Jewish, and he said his story is &ldquo;woven into the symbolism of the cards.&rdquo; He has read tarot since his dad gave him his first deck at about 7. &ldquo;He was a magical man,&rdquo; Cady said. He thinks &ldquo;storytelling is just as complex as physics,&rdquo; and he has a course on tarot for storytelling on his website.</p>
-
-<p>Since tarot and AI both promise to show you what&rsquo;s coming, I asked him what tarot gives people that an algorithm can&rsquo;t. Cady calls it a storytelling tool that invites you into a moment that won&rsquo;t happen again, and he reminds people of that when he reads for them. &ldquo;The weather will never be the way that it is right now,&rdquo; he said.</p>
-
-<p>An AI can pick a card at random and hold up its end of the conversation, he said. &ldquo;What AI cannot do is it can&rsquo;t share an embodiment. It doesn&rsquo;t experience time, and it doesn&rsquo;t experience space.&rdquo; Even a humanoid robot wouldn&rsquo;t change that, he said.</p>
-
-<p>In a reading, he said, &ldquo;you&rsquo;re being a doula to their experience, and you&rsquo;re just sharing presence. And that is only something a human being can do to a fellow human being.&rdquo;</p>
-]]></b></p><p>Will Cady went into a sweat lodge on the first morning of a summit that brought Indigenous elders together with tech and finance leaders in Sonoma County, California. He introduced himself much as he would at a networking happy hour. By the third day, he was introducing himself “more by who I am.” When we talked, that’s where he started: He was born next to Walden Pond.</p><p>Walden Pond is in Concord, Massachusetts, once home to Henry David Thoreau, Ralph Waldo Emerson and Louisa May Alcott. Doris Kearns Goodwin lived there for decades, and on his last visit, Cady found out Gregory Maguire, who wrote “Wicked,” lives there now. He said people around Boston grow up with high expectations of what intelligence is.</p><p>“Even as young kids, we were really just kind of infused with a sense of the importance of language, the importance of writing,” he said. “It becomes part of your identity.”</p><p>Thoreau spent two years in a cabin he built at the pond, starting in 1845, living on as little as possible to see what a life needs. He wrote about it in “Walden.”</p><p>Cady has played bass professionally, worked in product and marketing and spent over eight years at Reddit. He writes a <a href="https://www.spinmagazine.com/author/willcady/" target="_blank">column</a>, reads tarot and co-founded <a href="https://healmvmnt.com/" target="_blank">HEAL MVMNT</a> with his wife, Rachelle. The acronym stands for healing, environments, art and language, which he puts next to STEM. He also supports <a href="https://www.aniwa.co/" target="_blank">Aniwa</a>, the group behind the summit, and he counts the sweat lodge as a technology. Unlike the algorithms on his phone, he said, it doesn’t keep reminding him who it thinks he is.</p><p>I told him I’m reframing my own introduction, too. I grew up in Sweden with a Finnish last name when Finns were treated as second-class citizens there, and I wanted nothing to do with it. Last year, I applied to get my Finnish citizenship back. This fall, Finland turned me down because I’d been a dual citizen all along and never knew. Cady also has dual citizenship, and he said that kind of discovery can turn into an identity project if you let it.</p><p>Before our call, I scrolled through his LinkedIn because I’m always curious how other writers got their start. I went all the way down to 1999, when he washed dishes at Newport Creamery. His first writing job, at Performer Magazine, came 11 jobs later. Somewhere in between, he was a head intern whose entire job description reads, “I pushed the button for the fog machine.” I didn’t find a writing degree.</p><p>“I have no credentials as a writer, institutionally, but constitutionally, I have an ecological relationship to writing,” he said.</p><p>Cady loved science and space as a kid until someone put a guitar in his hands. He went to an arts high school, then Berklee College of Music. MIT and Harvard sit on one side of the Charles River, and Berklee, Emerson and the Boston Conservatory on the other. “Boston itself is like two hemispheres of a brain,” he said.</p><p>Cady stayed on the arts side even after he went into tech. At Reddit, he led the partnerships team in the Los Angeles office and later ran KarmaLab, the company’s in-house creative strategy agency. In tech, his job was telling engineers how people used what they’d built.</p><p>“We did rightfully invest in STEM, but we divested from the arts and the humanities and we’re experiencing the tremendous cost of that right now,” he said. In his view, the world now knows what it can do but “doesn’t have much of a compass to decide what we should do.”</p><p>Cady puts a version of Thoreau’s question to AI. Many people, he said, talk about AI in terms of what it could wipe out. “Culturally, we tend to measure power by its capacity for destruction before its capacity for creation,” he said. When AI comes for his own work, his question is, “What do I actually want to be taken from me?”</p><p>A lot of work, he said, has been “masquerading as creativity.” He’d consider letting go of instructional ad copy and web text that moves you from point A to point B, though he won’t say for sure AI does it better. He draws the line at the prose in his memoir. “There is a presence in the language that is vital to both, not just the experience of reading it, but the experience of writing it,” he said.</p><p>I asked him what companies miss when only engineers and data people shape their AI. Somewhere along the chain, he said, a human has to experience what they’re building. STEM-focused engineers optimize, and Cady doesn’t fault them for it. He just wants them to tell good friction from bad. Speed and low cost are great impulses, he said. “We want efficiency, but do we want efficiency in how we enjoy our meals?” he asked. “There are places where friction is the point.”</p><p>The day we talked, a rainstorm had stalled the projects at his house in Los Angeles. He loved it because it meant more time with his family. In Sweden, where I was, the year’s first heavy snowfall had me thinking less about family time and more about how fast I could get snow boots delivered to replace my sneakers. Only one of us was enjoying the friction.</p><p>Cady’s answer to who should decide what values go into AI went well beyond any one company. “Every culture that has a voice on the world stage should be empowered to build an AI with their language, their cultural IP,” he said.</p><p>He works with Indigenous elders in the Amazon, some of whom take their causes to the United Nations, and he thinks any AI built for them should run on their language and their view of reality. Today’s models start from English, he said. “It’s all built off of Britannica.” At the Aniwa summit, he moderated a panel on where ancestral intelligence meets artificial intelligence.</p><p>Cady’s heritage is Celtic and Jewish, and he said his story is “woven into the symbolism of the cards.” He has read tarot since his dad gave him his first deck at about 7. “He was a magical man,” Cady said. He thinks “storytelling is just as complex as physics,” and he has a course on tarot for storytelling on his website.</p><p>Since tarot and AI both promise to show you what’s coming, I asked him what tarot gives people that an algorithm can’t. Cady calls it a storytelling tool that invites you into a moment that won’t happen again, and he reminds people of that when he reads for them. “The weather will never be the way that it is right now,” he said.</p><p>An AI can pick a card at random and hold up its end of the conversation, he said. “What AI cannot do is it can’t share an embodiment. It doesn’t experience time, and it doesn’t experience space.” Even a humanoid robot wouldn’t change that, he said.</p><p>In a reading, he said, “you’re being a doula to their experience, and you’re just sharing presence. And that is only something a human being can do to a fellow human being.”<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
                 
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Artificial Intelligence</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/cybersecurity/2026/12/business-leaders-say-state-unemployment-hacks-should-be-cyber-wake-call/417817/"
-                    >Business leaders say state unemployment hacks should be cyber ‘wake-up call’</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-15 21:30:00">
-                                2026-12-15 21:30:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Chris Teale                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>The recent <a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/">cyberattacks</a> against state workforce agencies and their unemployment insurance systems should be a &ldquo;wake-up call&rdquo; to invest in cybersecurity and identity protection, experts said.</p>
-
-<p>And in response, industry observers said it shows how unprepared state governments are for such cyberattacks, especially those driven by AI. They called for more investment and preparation, warning that similar incidents will become more regular and prevalent, including next year when tax offices start accepting returns.</p>
-
-<p>&ldquo;Years of neglect of these systems has left agencies scrambling to respond,&rdquo; Hannah Quay-de la Vallee, a senior technologist at the nonprofit Center for Democracy and Technology, said in an email. &ldquo;These attacks are only going to become more common as AI makes it ever easier for bad actors to disrupt public infrastructure that is notoriously vulnerable to cyberattacks. The right move for government agencies is to proactively improve systems before they&rsquo;ve failed, so the most vulnerable members of our communities aren&rsquo;t left to bear the brunt of growing AI-driven cyber threats.&rdquo;</p>
-
-<div class="related-articles-placeholder">[[Related Posts]]</div>
-
-<p>It comes as multiple states confirmed to <em>Route Fifty </em>they had been attacked recently by artificial intelligence agents that had dramatically increased the number of unemployment insurance claims and made an unusual number of changes to claimants&rsquo; email and banking information. Maryland Gov. Wes Moore was the first to declare a <a href="https://www.route-fifty.com/cybersecurity/2026/12/maryland-declares-state-emergency-after-unemployment-systems-hack/417766/">state of emergency</a> as he responded to an outage in that state.</p>
-
-<p>Uncertainty remains about how the federal government will step in to help states rebuild their systems and protect them against future attacks. That prompted New York Gov. Kathy Hochul <a href="https://www.governor.ny.gov/news/governor-hochul-calls-washington-strengthen-cybersecurity-support-following-attacks-government">to urge</a> Congress and the Trump administration to restore staff and funding to the Cybersecurity and Infrastructure Security Agency, reauthorize the state and local cyber grant program and strengthen coordination between the states and the federal government.</p>
-
-<p>&quot;This spate of attacks highlights the critical need for significantly increased investments in state and local cybersecurity infrastructure, and for the federal government to restore its leadership in cybersecurity information-sharing,&rdquo; Quay-de la Vallee said.</p>
-
-<p>Others said, given the sheer number of state agencies that were impacted in these cyberattacks, there should be better information sharing between that level of government too.</p>
-
-<p>&ldquo;When one state sees a new tactic, others shouldn&rsquo;t learn about it from the news,&rdquo; Tim Miller, global field chief technology officer and chief cybersecurity strategist at software company Dataminr, said in an email. &ldquo;This is where real-time threat intelligence is critical to fuse external threat signals with an agency&rsquo;s own environment, prioritized by business impact. The question isn&rsquo;t just whether a threat affects you, but whether current controls leave you exposed. Teams can then prioritize and act before essential services are disrupted.&rdquo;</p>
-
-<p>One of the most troubling aspects of the attacks to many experts was how the hackers were able to break into unemployment systems and manipulate claimants&rsquo; identities. It&rsquo;s not the first time that unemployment insurance portals have been exploited by hackers. During the COVID-19 pandemic, fraudsters stole <a href="https://www.route-fifty.com/digital-government/2024/12/states-were-not-prepared-face-covid-era-ui-fraud-congressional-report-says/401531/">more than $191 billion</a> from states as their aged systems reckoned with dramatic jumps in unemployment and criminals took advantage of the more lax approach to identity checks.</p>
-
-<p>&ldquo;This wave of attacks should serve as a wake-up call,&rdquo; Jordan Burris, head of public sector at identity verification company Socure, said in an email. &ldquo;Governments at every level must be able to protect taxpayer dollars without creating additional barriers for people who have lost their jobs and need assistance. That work starts with a stronger approach to verifying someone is who they say they are online.&rdquo;</p>
-
-<p>Others suggested that calling these attacks a &ldquo;hack&rdquo; is too simplistic, as the perpetrators were able to get through relatively easily.</p>
-
-<p>&ldquo;The attackers didn&rsquo;t break into these unemployment systems,&rdquo; Gary Barlet, public sector chief technology officer at cybersecurity company Illumio, said in an email. &ldquo;They logged in through the same front door the states built for the public, and AI let them do it thousands of times faster than any person could. Fake claims from dead people and hijacked bank accounts show that once someone is inside, nothing stops them from reaching the money.&rdquo;</p>
-
-<p>Burris noted that, while fraudsters are using AI to create fake identities, break into systems and adapt their tactics to stay ahead of cybersecurity protections, governments should also use AI to protect themselves. He said an &ldquo;adaptive, integrated approach that uses AI&rdquo; would help &ldquo;to stay ahead of AI-enabled fraud.&rdquo;</p>
-
-<p>Making systems resilient is a critical focus for many outside observers, as they anticipate that the scale and intensity of these kinds of attacks will only increase. Barlet said states&rsquo; response was the &ldquo;most alarming part,&rdquo; and said this was just a &ldquo;practice run&rdquo; for tax season next year.</p>
-
-<p>&ldquo;For this kind of attack specifically, agencies need a way to shut off the risky parts without taking the whole site down,&rdquo; Eric Hulse, vice president of research and engineering at cybersecurity firm Command Zero, said in an email. &ldquo;That means freezing new claims and changes to bank or contact details while people already in the system keep getting paid. When a bank account changes on a claim, hold the next payment and notify the old email and phone number. Check claims against death records before paying, since claims came in under dead people&#39;s names this week.&rdquo;</p>
-
-<p>Systems cannot afford to go down at such vital times, the pair said, so governments have to find a way to protect themselves and prevent further intrusions without just switching everything off.</p>
-
-<p>&ldquo;When a government&rsquo;s main security tool is the power switch, the attackers have already won,&rdquo; Barlet said. &ldquo;They didn&rsquo;t need to take these systems down. The states did it for them, in December, to the people who can least afford to go without a check.&rdquo;</p>
-]]></b></p><p>The recent <a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/" target="_blank">cyberattacks</a> against state workforce agencies and their unemployment insurance systems should be a “wake-up call” to invest in cybersecurity and identity protection, experts said.</p><p>And in response, industry observers said it shows how unprepared state governments are for such cyberattacks, especially those driven by AI. They called for more investment and preparation, warning that similar incidents will become more regular and prevalent, including next year when tax offices start accepting returns.</p><p>“Years of neglect of these systems has left agencies scrambling to respond,” Hannah Quay-de la Vallee, a senior technologist at the nonprofit Center for Democracy and Technology, said in an email. “These attacks are only going to become more common as AI makes it ever easier for bad actors to disrupt public infrastructure that is notoriously vulnerable to cyberattacks. The right move for government agencies is to proactively improve systems before they’ve failed, so the most vulnerable members of our communities aren’t left to bear the brunt of growing AI-driven cyber threats.”</p> </div> </div><p>It comes as multiple states confirmed to <em>Route Fifty </em>they had been attacked recently by artificial intelligence agents that had dramatically increased the number of unemployment insurance claims and made an unusual number of changes to claimants’ email and banking information. Maryland Gov. Wes Moore was the first to declare a <a href="https://www.route-fifty.com/cybersecurity/2026/12/maryland-declares-state-emergency-after-unemployment-systems-hack/417766/" target="_blank">state of emergency</a> as he responded to an outage in that state.</p><p>Uncertainty remains about how the federal government will step in to help states rebuild their systems and protect them against future attacks. That prompted New York Gov. Kathy Hochul <a href="https://www.governor.ny.gov/news/governor-hochul-calls-washington-strengthen-cybersecurity-support-following-attacks-government" target="_blank">to urge</a> Congress and the Trump administration to restore staff and funding to the Cybersecurity and Infrastructure Security Agency, reauthorize the state and local cyber grant program and strengthen coordination between the states and the federal government.</p><p>"This spate of attacks highlights the critical need for significantly increased investments in state and local cybersecurity infrastructure, and for the federal government to restore its leadership in cybersecurity information-sharing,” Quay-de la Vallee said.</p><p>Others said, given the sheer number of state agencies that were impacted in these cyberattacks, there should be better information sharing between that level of government too.</p><p>“When one state sees a new tactic, others shouldn’t learn about it from the news,” Tim Miller, global field chief technology officer and chief cybersecurity strategist at software company Dataminr, said in an email. “This is where real-time threat intelligence is critical to fuse external threat signals with an agency’s own environment, prioritized by business impact. The question isn’t just whether a threat affects you, but whether current controls leave you exposed. Teams can then prioritize and act before essential services are disrupted.”</p><p>One of the most troubling aspects of the attacks to many experts was how the hackers were able to break into unemployment systems and manipulate claimants’ identities. It’s not the first time that unemployment insurance portals have been exploited by hackers. During the COVID-19 pandemic, fraudsters stole <a href="https://www.route-fifty.com/digital-government/2024/12/states-were-not-prepared-face-covid-era-ui-fraud-congressional-report-says/401531/" target="_blank">more than $191 billion</a> from states as their aged systems reckoned with dramatic jumps in unemployment and criminals took advantage of the more lax approach to identity checks.</p><p>“This wave of attacks should serve as a wake-up call,” Jordan Burris, head of public sector at identity verification company Socure, said in an email. “Governments at every level must be able to protect taxpayer dollars without creating additional barriers for people who have lost their jobs and need assistance. That work starts with a stronger approach to verifying someone is who they say they are online.”</p><p>Others suggested that calling these attacks a “hack” is too simplistic, as the perpetrators were able to get through relatively easily.</p><p>“The attackers didn’t break into these unemployment systems,” Gary Barlet, public sector chief technology officer at cybersecurity company Illumio, said in an email. “They logged in through the same front door the states built for the public, and AI let them do it thousands of times faster than any person could. Fake claims from dead people and hijacked bank accounts show that once someone is inside, nothing stops them from reaching the money.”</p><p>Burris noted that, while fraudsters are using AI to create fake identities, break into systems and adapt their tactics to stay ahead of cybersecurity protections, governments should also use AI to protect themselves. He said an “adaptive, integrated approach that uses AI” would help “to stay ahead of AI-enabled fraud.”</p><p>Making systems resilient is a critical focus for many outside observers, as they anticipate that the scale and intensity of these kinds of attacks will only increase. Barlet said states’ response was the “most alarming part,” and said this was just a “practice run” for tax season next year.</p><p>“For this kind of attack specifically, agencies need a way to shut off the risky parts without taking the whole site down,” Eric Hulse, vice president of research and engineering at cybersecurity firm Command Zero, said in an email. “That means freezing new claims and changes to bank or contact details while people already in the system keep getting paid. When a bank account changes on a claim, hold the next payment and notify the old email and phone number. Check claims against death records before paying, since claims came in under dead people's names this week.”</p><p>Systems cannot afford to go down at such vital times, the pair said, so governments have to find a way to protect themselves and prevent further intrusions without just switching everything off.</p><p>“When a government’s main security tool is the power switch, the attackers have already won,” Barlet said. “They didn’t need to take these systems down. The states did it for them, in December, to the people who can least afford to go without a check.”<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Cybersecurity</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/people/2026/12/senior-logingov-official-leave-gsa/417803/"
-                    >Senior Login.gov official to leave GSA</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-15 20:01:00">
-                                2026-12-15 20:01:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Christian Robles                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>Jeff Bordogna &mdash; deputy assistant commissioner for the federal government&rsquo;s digital identity verification service &mdash; is set to leave the General Services Administration this week, he <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538649095066959872/">posted on LinkedIn</a>. After more than five years of service at GSA, he wrote, he is unsure of his next gig.</p>
-
-<p>&ldquo;This has been the most rewarding and challenging job I&#39;ve ever had, and I&#39;m so proud of what our team has accomplished in the 5 years that I&#39;ve been fortunate enough to serve the public,&rdquo; Bordogna wrote.</p>
-
-<p>Bordogna&rsquo;s departure comes as the Trump administration pushes agencies to <a href="https://www.nextgov.com/digital-government/2026/08/white-house-mandates-agencies-use-logingov-public-facing-websites/415741/">adopt</a> Login.gov and GSA <a href="https://www.nextgov.com/digital-government/2026/08/gsa-teases-future-steps-improve-logingov-user-experience/415155/">seeks to improve</a> the user experience on the identity proofing platform. It also comes amid changes at Login.gov as Treasury CIO Sam Corcos was <a href="https://www.nextgov.com/people/2026/08/gsa-reinstate-fedramp-director-taps-treasury-cio-3-roles/415625/">announced</a> as Login.gov&rsquo;s acting assistant commissioner in August, among other GSA roles.</p>
-
-<p>A GSA spokesperson did not immediately respond to a request for comment on Bordogna&rsquo;s departure and Login.gov&rsquo;s leadership.</p>
-
-<p>At the GDIT Emerge: Health Transformation summit earlier this month, Bordogna praised the growth of Login.gov during his tenure.</p>
-
-<p>&ldquo;Five years ago, there wasn&rsquo;t much people talking about digital identity,&rdquo; he said. Now, &ldquo;we have well north of 100 million user accounts at this point. We&rsquo;re working with nearly every federal agency and a growing number of states,&rdquo; he added.</p>
-
-<p>But Bordogna also acknowledged that Login.gov faces challenges, such as serving hard-to-verify populations.&nbsp;</p>
-
-<p>GSA has sought to expand the platform&rsquo;s verification channels by launching <a href="https://www.login.gov/help/verify-your-identity/verify-your-identity-in-person/">in-person identity proofing</a> at United States Postal Service offices and <a href="https://www.nextgov.com/digital-government/2026/09/logingov-now-accepting-mobile-drivers-licenses/416146/">accepting mobile driver&rsquo;s licenses</a> for identity verification, he said.</p>
-
-<p>To the same end, GSA recently released a <a href="https://sam.gov/opp/7607ceb059294e109a27347982632ebf/view">request for information</a> exploring whether Login.gov can employ a user&rsquo;s existing verified identity with another credential service provider for verification. In practice, that would mean a user could apply a CLEAR or ID.me account and to Login.gov for digital identity verification instead of re-verifying their identity, Bordogna said.</p>
-]]></b></p><p>Jeff Bordogna — deputy assistant commissioner for the federal government’s digital identity verification service — is set to leave the General Services Administration this week, he <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538649095066959872/" target="_blank">posted on LinkedIn</a>. After more than five years of service at GSA, he wrote, he is unsure of his next gig.</p><p>“This has been the most rewarding and challenging job I've ever had, and I'm so proud of what our team has accomplished in the 5 years that I've been fortunate enough to serve the public,” Bordogna wrote.</p><p>Bordogna’s departure comes as the Trump administration pushes agencies to <a href="https://www.nextgov.com/digital-government/2026/08/white-house-mandates-agencies-use-logingov-public-facing-websites/415741/">adopt</a> Login.gov and GSA <a href="https://www.nextgov.com/digital-government/2026/08/gsa-teases-future-steps-improve-logingov-user-experience/415155/">seeks to improve</a> the user experience on the identity proofing platform. It also comes amid changes at Login.gov as Treasury CIO Sam Corcos was <a href="https://www.nextgov.com/people/2026/08/gsa-reinstate-fedramp-director-taps-treasury-cio-3-roles/415625/">announced</a> as Login.gov’s acting assistant commissioner in August, among other GSA roles.</p><p>A GSA spokesperson did not immediately respond to a request for comment on Bordogna’s departure and Login.gov’s leadership.</p><p>At the GDIT Emerge: Health Transformation summit earlier this month, Bordogna praised the growth of Login.gov during his tenure.</p><p>“Five years ago, there wasn’t much people talking about digital identity,” he said. Now, “we have well north of 100 million user accounts at this point. We’re working with nearly every federal agency and a growing number of states,” he added.</p><p>But Bordogna also acknowledged that Login.gov faces challenges, such as serving hard-to-verify populations. </p><p>GSA has sought to expand the platform’s verification channels by launching <a href="https://www.login.gov/help/verify-your-identity/verify-your-identity-in-person/" target="_blank">in-person identity proofing</a> at United States Postal Service offices and <a href="https://www.nextgov.com/digital-government/2026/09/logingov-now-accepting-mobile-drivers-licenses/416146/">accepting mobile driver’s licenses</a> for identity verification, he said.</p><p>To the same end, GSA recently released a <a href="https://sam.gov/opp/7607ceb059294e109a27347982632ebf/view" target="_blank">request for information</a> exploring whether Login.gov can employ a user’s existing verified identity with another credential service provider for verification. In practice, that would mean a user could apply a CLEAR or ID.me account and to Login.gov for digital identity verification instead of re-verifying their identity, Bordogna said.<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">People</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/"
-                    >OpenAI proposes a new federal agency for AI oversight</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-15 16:33:00">
-                                2026-12-15 16:33:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Grace Dille                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>OpenAI executives are in Washington on Tuesday to propose a new federal agency focused on protecting people from potential AI harms and ensuring everyone can benefit from the technology, an OpenAI spokesperson confirmed to <em>Nextgov/FCW</em>.</p>
-
-<p>OpenAI CEO Sam Altman and Co-founder and President Greg Brockman are in the nation&rsquo;s capital to make this pitch to lawmakers and the Trump administration. <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">Axios</a> was the first to report on the meetings in D.C.</p>
-
-<p>&ldquo;The U.S. can lead the way here, bringing countries together around common safety standards, potentially with a new federal agency focused on AI working alongside an international body doing the same work so that people around the world can benefit from AI while remaining in control of it,&rdquo; an OpenAI spokesperson told <em>Nextgov/FCW</em>.</p>
-
-<p>In a company <a href="https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control">blog post</a> published Tuesday, OpenAI said the new federal agency would focus on &ldquo;the most powerful AI systems and help ensure that advances in AI capabilities do not outpace our ability to keep them safe and under human control.&rdquo;</p>
-
-<p>Specifically, the company said the agency should establish limits on the capabilities of the most powerful AI systems, have the authority to inspect AI development and require developers who do not meet the agency&rsquo;s safety standards to resolve the underlying risks before proceeding.</p>
-
-<p>OpenAI said the new federal agency should also work alongside a <a href="https://openai.com/index/building-standards-next-phase-ai/">companion international body</a> to help develop common safety standards.</p>
-
-<p>The company added that it will continue to advance AI safety, but it believes the American public and technology industry &ldquo;would benefit from clear direction from the federal government.&rdquo;</p>
-
-<p>&ldquo;We look forward to working with the new Congress when they convene next year and are encouraged by the bipartisan momentum we&rsquo;re already seeing toward establishing mandatory safety standards,&rdquo; OpenAI said.</p>
-
-<p>The announcement comes after Altman spoke with world leaders on Monday on the sidelines of the G20 summit in Florida about AI regulation. An OpenAI spokesperson said that Altman &ldquo;delivered the message that the U.S. federal government must lead and move with urgency on regulating AI.&rdquo;</p>
-
-<p>OpenAI Head of Alignment Kai Chen published a <a href="https://openai.com/index/preserving-human-understanding/">blog post</a> Monday outlining how the agency aims to put this principle into action. The company said it is &ldquo;not pursuing full recursive self-improvement&rdquo; &mdash; the process through which AI independently builds AI.</p>
-
-<p>Similarly, <a href="https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/">Microsoft executives</a> visited Capitol Hill on Dec. 8 to call on Congress to pass comprehensive AI legislation in the first half of 2027. Microsoft President Brad Smith offered up five immediate steps Congress could take on AI safety and regulation.</p>
-]]></b></p><p>OpenAI executives are in Washington on Tuesday to propose a new federal agency focused on protecting people from potential AI harms and ensuring everyone can benefit from the technology, an OpenAI spokesperson confirmed to <em>Nextgov/FCW</em>.</p><p>OpenAI CEO Sam Altman and Co-founder and President Greg Brockman are in the nation’s capital to make this pitch to lawmakers and the Trump administration. <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies" target="_blank">Axios</a> was the first to report on the meetings in D.C.</p><p>“The U.S. can lead the way here, bringing countries together around common safety standards, potentially with a new federal agency focused on AI working alongside an international body doing the same work so that people around the world can benefit from AI while remaining in control of it,” an OpenAI spokesperson told <em>Nextgov/FCW</em>.</p><p>In a company <a href="https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control" target="_blank">blog post</a> published Tuesday, OpenAI said the new federal agency would focus on “the most powerful AI systems and help ensure that advances in AI capabilities do not outpace our ability to keep them safe and under human control.”</p><p>Specifically, the company said the agency should establish limits on the capabilities of the most powerful AI systems, have the authority to inspect AI development and require developers who do not meet the agency’s safety standards to resolve the underlying risks before proceeding.</p><p>OpenAI said the new federal agency should also work alongside a <a href="https://openai.com/index/building-standards-next-phase-ai/" target="_blank">companion international body</a> to help develop common safety standards.</p><p>The company added that it will continue to advance AI safety, but it believes the American public and technology industry “would benefit from clear direction from the federal government.”</p><p>“We look forward to working with the new Congress when they convene next year and are encouraged by the bipartisan momentum we’re already seeing toward establishing mandatory safety standards,” OpenAI said.</p><p>The announcement comes after Altman spoke with world leaders on Monday on the sidelines of the G20 summit in Florida about AI regulation. An OpenAI spokesperson said that Altman “delivered the message that the U.S. federal government must lead and move with urgency on regulating AI.”</p><p>OpenAI Head of Alignment Kai Chen published a <a href="https://openai.com/index/preserving-human-understanding/" target="_blank">blog post</a> Monday outlining how the agency aims to put this principle into action. The company said it is “not pursuing full recursive self-improvement” — the process through which AI independently builds AI.</p><p>Similarly, <a href="https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/">Microsoft executives</a> visited Capitol Hill on Dec. 8 to call on Congress to pass comprehensive AI legislation in the first half of 2027. Microsoft President Brad Smith offered up five immediate steps Congress could take on AI safety and regulation.<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Artificial Intelligence</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/cybersecurity/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417795/"
-                    >DHS intelligence arm hunts for aging encryption as AI advances rattle officials</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-15 15:51:00">
-                                2026-12-15 15:51:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: David DiMolfetta                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>The Department of Homeland Security&rsquo;s main intelligence unit is asking companies how they would find aging encryption across its networks and help replace it with protections designed to withstand a future quantum computer, amid concerns over how quickly advances in artificial intelligence could expose weaknesses in the encryption that protects sensitive U.S. communications.</p>
-
-<p>In a <a href="https://sam.gov/opp/b021654e98b74cc990158aa0f45ed4e0/view">request for information</a> issued Friday that focuses on various technology overhauls, the DHS Office of Intelligence and Analysis said it wants vendors to assess where its systems use methods like RSA and elliptic curve cryptography, or ECC, two longstanding cryptographic methods that help devices establish secure connections and verify digital signatures. Researchers have long known that a sufficiently powerful quantum computer could break both standards.</p>
-
-<p>The RFI also asks firms working with the office to inventory a cryptographic bill of materials, designed to help give the office a roadmap of what systems may need replacing.</p>
-
-<p>The inquiry comes shortly after the National Security Agency urged military and intelligence system operators to <a href="https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/">move faster</a> on adopting the latest post-quantum cryptography <a href="https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf">standards</a> on their systems, which are essentially newer algorithms run on ordinary computers that are designed to resist attacks by a sufficiently powerful quantum machine in the future.&nbsp;</p>
-
-<p>That warning came early this month, just after Anthropic disclosed that an unreleased version of its Claude⁠ model had found a theoretical weakness in the math behind certain standards designed to withstand a quantum attack.</p>
-
-<p>I&amp;A asked vendors to explain how their products meet those NSA standards and to provide test results. Responses are due Jan. 4, and the office may invite selected vendors to demonstrate their products, the documents add.</p>
-
-<p>I&amp;A, one of 18 U.S. intelligence agencies, helps state and local officials get federal intelligence about threats in their communities. Through state and local fusion centers scattered throughout the country, it also brings information from police and other local agencies to federal analysts.</p>
-
-<p>The office aims to &ldquo;proactively immunize all DHS I&amp;A networks, communication systems, and high-value data repositories against quantum cryptanalytic threats&rdquo; prior to the arrival of quantum computers, the RFI says.&nbsp;</p>
-
-<p>That arrival, known as &ldquo;Q-day,&rdquo; has no firm deadline, though many experts place the risk in the 2030s.&nbsp;</p>
-
-<p>But recent AI research has added urgency to the broader push to replace older cryptography. On Dec. 5, a few days after NSA issued its advisory, OpenAI and Anthropic <a href="https://www.anthropic.com/news/joint-statement-cryptography">disclosed</a> that researchers at each company had used unreleased AI models to find weaknesses in the math behind some of the currently used cryptography protecting internet traffic.&nbsp;</p>
-
-<p>The New York Times <a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html">later reported</a> that the labs found a weakness in ECC, which helps secure everyday activities like web browsing and online banking, and that exploiting that weakness may not require a quantum computer.</p>
-
-<p>The office does not say whether the labs&rsquo; recent AI research prompted its request to vendors.</p>
-
-<p>A <a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/eo-14412.pdf">June executive order</a> gives civilian agencies until the end of 2030 to adopt quantum-resistant methods on their most critical systems. By the end of 2031, those systems must also use quantum-resistant digital signatures. Those signatures can, for instance, validate that a software update came from its publisher and hasn&rsquo;t been altered.</p>
-
-<p>Many agencies have struggled to establish what systems need replacing. In a review <a href="https://www.gao.gov/products/gao-27-108740">made public in October</a>, the Government Accountability Office found that only one of 24 major federal agencies had fully inventoried its priority systems.&nbsp;</p>
-
-<p>After OpenAI and Anthropic <a href="https://www.nextgov.com/cybersecurity/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417702/">briefed</a> House lawmakers in a classified session last week, members from both parties said federal agencies should move faster to adopt quantum-resistant cryptography. Some also wanted to hear how U.S. cyber officials assessed the labs&rsquo; recent findings.</p>
-]]></b></p><p>The Department of Homeland Security’s main intelligence unit is asking companies how they would find aging encryption across its networks and help replace it with protections designed to withstand a future quantum computer, amid concerns over how quickly advances in artificial intelligence could expose weaknesses in the encryption that protects sensitive U.S. communications.</p><p>In a <a href="https://sam.gov/opp/b021654e98b74cc990158aa0f45ed4e0/view" target="_blank">request for information</a> issued Friday that focuses on various technology overhauls, the DHS Office of Intelligence and Analysis said it wants vendors to assess where its systems use methods like RSA and elliptic curve cryptography, or ECC, two longstanding cryptographic methods that help devices establish secure connections and verify digital signatures. Researchers have long known that a sufficiently powerful quantum computer could break both standards.</p><p>The RFI also asks firms working with the office to inventory a cryptographic bill of materials, designed to help give the office a roadmap of what systems may need replacing.</p><p>The inquiry comes shortly after the National Security Agency urged military and intelligence system operators to <a href="https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/">move faster</a> on adopting the latest post-quantum cryptography <a href="https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf" target="_blank">standards</a> on their systems, which are essentially newer algorithms run on ordinary computers that are designed to resist attacks by a sufficiently powerful quantum machine in the future. </p><p>That warning came early this month, just after Anthropic disclosed that an unreleased version of its Claude⁠ model had found a theoretical weakness in the math behind certain standards designed to withstand a quantum attack.</p><p>I&amp;A asked vendors to explain how their products meet those NSA standards and to provide test results. Responses are due Jan. 4, and the office may invite selected vendors to demonstrate their products, the documents add.</p><p>I&amp;A, one of 18 U.S. intelligence agencies, helps state and local officials get federal intelligence about threats in their communities. Through state and local fusion centers scattered throughout the country, it also brings information from police and other local agencies to federal analysts.</p><p>The office aims to “proactively immunize all DHS I&amp;A networks, communication systems, and high-value data repositories against quantum cryptanalytic threats” prior to the arrival of quantum computers, the RFI says. </p><p>That arrival, known as “Q-day,” has no firm deadline, though many experts place the risk in the 2030s. </p><p>But recent AI research has added urgency to the broader push to replace older cryptography. On Dec. 5, a few days after NSA issued its advisory, OpenAI and Anthropic <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">disclosed</a> that researchers at each company had used unreleased AI models to find weaknesses in the math behind some of the currently used cryptography protecting internet traffic. </p><p>The New York Times <a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" target="_blank">later reported</a> that the labs found a weakness in ECC, which helps secure everyday activities like web browsing and online banking, and that exploiting that weakness may not require a quantum computer.</p><p>The office does not say whether the labs’ recent AI research prompted its request to vendors.</p><p>A <a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/eo-14412.pdf" target="_blank">June executive order</a> gives civilian agencies until the end of 2030 to adopt quantum-resistant methods on their most critical systems. By the end of 2031, those systems must also use quantum-resistant digital signatures. Those signatures can, for instance, validate that a software update came from its publisher and hasn’t been altered.</p><p>Many agencies have struggled to establish what systems need replacing. In a review <a href="https://www.gao.gov/products/gao-27-108740" target="_blank">made public in October</a>, the Government Accountability Office found that only one of 24 major federal agencies had fully inventoried its priority systems. </p><p>After OpenAI and Anthropic <a href="https://www.nextgov.com/cybersecurity/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417702/">briefed</a> House lawmakers in a classified session last week, members from both parties said federal agencies should move faster to adopt quantum-resistant cryptography. Some also wanted to hear how U.S. cyber officials assessed the labs’ recent findings.<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Cybersecurity</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788/"
-                    >Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-14 23:35:00">
-                                2026-12-14 23:35:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Edward Graham                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p><strong>Data center construction moratorium</strong></p>
-
-<p>Sen. Josh Hawley, R-Mo., introduced <a href="https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf">legislation</a> on Wednesday that would impose a one-year moratorium on the construction or upgrading of any artificial intelligence data center in the U.S., unless the facilities meet five specific requirements.</p>
-
-<p>These include paying all associated electricity, water and utilities costs; offering 150% &ldquo;of fair market value of the property taken&rdquo; through eminent domain to build the data center; providing public hearings and community input; publicly disclosing &ldquo;all financial incentives, including tax abatements, subsidies, and other enticements&rdquo;; and not seeking any non-disclosure agreements.</p>
-
-<p>&ldquo;We have seen a massive buildout of AI data centers in communities across the nation,&rdquo; Hawley said in a <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/">statement</a>. &ldquo;Yet American families bear the burden of high utility bills. We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.&rdquo;</p>
-
-<p><strong>Holding AI developers liable for third-party harms</strong></p>
-
-<p>A group of House and Senate Democrats rolled out a <a href="https://trahan.house.gov/uploadedfiles/claim_act_final.pdf">measure</a> on Wednesday that would hold AI developers liable for injuries to nonusers resulting from use of the tools.&nbsp;</p>
-
-<p>The bill &mdash; sponsored by Sens. Richard Blumenthal, D-Conn., and Adam Schiff, D-Calif., and Reps. Lori Trahan, D-Mass., and Becca Balint, D-Vt., would hold a developer liable for AI misconduct if &ldquo;an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if committed by a person.&rdquo;</p>
-
-<p>The proposal would establish a federal cause of action, but would not preempt any state law.</p>
-
-<p>&ldquo;If an AI agent hacks your business or cleans out your bank account, you shouldn&#39;t be left holding the bag because a machine did it instead of a person,&rdquo; Trahan said in a <a href="https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878">statement</a>. &ldquo;AI agents are already acting on their own and causing real damage. The companies building these models are the ones best positioned to make them safe. The CLAIM Act makes sure they answer for what their agents do.&rdquo;</p>
-
-<p><strong>Sharing intel data with critical AI developers</strong></p>
-
-<p></p>
-
-<p>Sens. Mike Rounds, R-S.D., and Tina Smith, D-Minn., <a href="https://www.congress.gov/bill/119th-congress/senate-bill/5894">introduced</a> a measure on Thursday that would instruct the Director of National Intelligence to establish <a href="https://www.rounds.senate.gov/imo/media/doc/assist_act_of_2026.pdf">a three-year pilot program</a> to securely share intelligence and threat information with certain U.S. developers, deployers and operators of AI models and critical infrastructure services used by the Pentagon and intelligence community.&nbsp;</p>
-
-<p>Reps. Darin LaHood, R-Ill., and Josh Gottheimer, D-N.J., <a href="https://www.congress.gov/bill/119th-congress/house-bill/11305">introduced</a> a companion House measure on Wednesday.&nbsp;</p>
-
-<p>&ldquo;American companies developing artificial intelligence are on the front lines of our national security, but they don&#39;t always have access to the intelligence needed to identify and counter threats from foreign adversaries,&rdquo; Rounds said in a <a href="https://www.rounds.senate.gov/newsroom/press-releases/rounds-smith-introduce-legislation-to-strengthen-security-of-american-ai-technology">statement</a>. &ldquo;Our intelligence community has valuable information that can help these companies protect their systems, technology and intellectual property. The Assist Act will establish a secure framework for sharing that information and better protecting America&#39;s AI leadership.&rdquo;</p>
-
-<p><strong>Strengthening enforcement of export controls</strong></p>
-
-<p>Sens. Pete Ricketts, R-Neb., and Chris Coons, D-Del., <a href="https://www.congress.gov/bill/119th-congress/senate-bill/5933?s=1&amp;r=43">introduced</a> a measure on Friday that looks to strengthen international partnerships to enforce existing export controls on U.S. chips.&nbsp;</p>
-
-<p>The lawmakers said in a <a href="https://www.ricketts.senate.gov/news/press-releases/ricketts-coons-introduce-legislation-to-protect-advanced-american-technology/">press release</a> that their bill would help prevent the diversion of chips by providing &ldquo;partner countries&rdquo; with assistance and training to better identify and disband chip diversion and remote access scams.&nbsp;</p>
-
-<p>&ldquo;Communist China wants our chips and they&rsquo;ll do whatever it takes to get them,&rdquo; Ricketts said in a statement. &ldquo;To stay ahead in the global tech race, we need to make sure Beijing cannot get our technology. Export controls are a good first step, but they only work if they are properly enforced. CROSSTALK will help us work with partner nations to protect our advanced chips and strengthen global adoption of America&rsquo;s technology. These relationships will ensure America, not Communist China, wins the tech race.&rdquo;</p>
-
-<p><strong>Strengthening US leadership in open source AI development</strong></p>
-
-<p>Sen. Tom Cotton, R-Ark., introduced legislation that looks to prioritize the development and adoption of open AI models developed by U.S. citizens.</p>
-
-<p>The Open Source AI Leadership Act directs the Commerce Department to take steps to support &ldquo;the adoption and use of qualified open models in interstate and foreign commerce,&rdquo; including by reviewing existing department programs, identifying and rectifying any barriers to using open AI models and developing policies to drive the adoption of qualified models. Commerce would also be required to identify and publish risks associated with the adoption of hostile nations&rsquo; AI models.&nbsp;</p>
-
-<p>&ldquo;America must not cede the open AI model space to Communist China,&rdquo; Cotton said in a statement. &ldquo;My bill would support American open AI model development and adoption to provide users a safe alternative.&rdquo;&nbsp;</p>
-
-<p>Rep. Gabe Evans, R-Colo., introduced the companion measure in September, which <a href="https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce">passed</a> out of the House Energy and Commerce Committee later that month.</p>
-
-<p><strong>Quieter data centers</strong></p>
-
-<p>Rep. Greg Landsman, D-Ohio, rolled out a <a href="https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/turn-down-the-noise-on-data-centers-text.pdf">proposal</a> looking to address the noise emanating from data centers by requiring the Environmental Protection Agency to craft federal noise reduction guidance within 270 days of the bill&rsquo;s signing, identify useful noise reduction technology and create a noise reduction certification process.&nbsp;</p>
-
-<p>Some opponents of data center development have <a href="https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers">noted</a> that the facilities emit low-frequency humming and whirring noises that contribute to noise pollution, particularly since the facilities operate 24/7.</p>
-
-<p>&ldquo;The noise from data centers is disrupting communities and now we know it&rsquo;s costing them millions of dollars,&rdquo; Landsman said in a statement. &ldquo;The EPA needs to step in, set clear rules, and make Big Tech take responsibility for turning down the volume.&rdquo;</p>
-
-<p><strong>Regulating data center construction&nbsp;</strong></p>
-
-<p>Rep. Veronica Escobar, D-Texas, also rolled out two measures on Thursday focused on mitigating unchecked data center construction.</p>
-
-<p>The congresswoman&rsquo;s first <a href="https://escobar.house.gov/uploadedfiles/escotx_078_xml_-_data_center_guidelines.pdf">proposal</a>, the Federal Land Data Center Safeguards and Community Protection Act, would require that privately constructed or operated data centers based on public lands managed by the Pentagon or Energy Department abide by enforceable standards. These include requiring the developers to enter into community benefit agreements prior to any construction, making the centers generate 100% of their power needs &ldquo;from solar, wind, or geothermal energy&rdquo; and prohibiting the construction of data centers in localities that have experienced droughts within the past five years or would be constructed within three miles of any residential property.</p>
-
-<p>Her second <a href="https://escobar.house.gov/uploadedfiles/escotx_082_xml_-_data_center_ai_tax.pdf">measure</a>, the Data Center Tax Abuse Prevention Act, would penalize data center operators that erroneously claim a research tech credit on their facilities. Companies that are found to have abused the research tax credit would, in part, face a civil penalty equal to 100% of the tax credit and would be required to disclose &ldquo;transactions used to claim the research tax credit to the Internal Revenue Service.&rdquo;</p>
-
-<p>&rdquo;Our most vulnerable neighbors should never be forced to sacrifice their health, quality of life, or hard-earned financial resources to further enrich some of the wealthiest corporations in the world,&rdquo; Escobar said in a statement. &ldquo;If these companies want to build in our communities and benefit from our taxpayer dollars, they must be held to the highest standards of transparency and accountability. My legislation will ensure they no longer operate with impunity.&rdquo;</p>
-
-<p><strong>Tracking access to powerful open source AI models</strong></p>
-
-<p>Reps. Josh Gottheimer, D-N.J., and John Moolenaar, R-Mich., <a href="https://www.congress.gov/bill/119th-congress/house-bill/11301?s=1&amp;r=118">introduced</a> a bill on Wednesday that would require open source AI platforms &ldquo;to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools.&rdquo; Moolenaar chairs the Select Committee on China.</p>
-
-<p>In a press release, the lawmakers warned that cybercriminals can download tools from these platforms to automate digital attacks. They cite, in part, the ability to obtain Artex &mdash; an AI tool developed to test computer system security &mdash; which has reportedly been used in recent weeks to help hack into government and private sector networks. Their bill would specifically require the registration of users who upload or download these models.&nbsp;</p>
-
-<p>&ldquo;Chinese hackers are using AI for cyberattacks on American infrastructure. They use Chinese models distributed through American platforms to target our nation and hurt us,&rdquo; Moolenaar said in a statement. &ldquo;The TRACE Act requires American platforms that distribute AI models to know their customers. If they host a Chinese model, they need to know who is using it.&rdquo;</p>
-]]></b></p><p><strong>Data center construction moratorium</strong></p><p>Sen. Josh Hawley, R-Mo., introduced <a href="https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf" target="_blank">legislation</a> on Wednesday that would impose a one-year moratorium on the construction or upgrading of any artificial intelligence data center in the U.S., unless the facilities meet five specific requirements.</p><p>These include paying all associated electricity, water and utilities costs; offering 150% “of fair market value of the property taken” through eminent domain to build the data center; providing public hearings and community input; publicly disclosing “all financial incentives, including tax abatements, subsidies, and other enticements”; and not seeking any non-disclosure agreements.</p><p>“We have seen a massive buildout of AI data centers in communities across the nation,” Hawley said in a <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/" target="_blank">statement</a>. “Yet American families bear the burden of high utility bills. We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.”</p><p><strong>Holding AI developers liable for third-party harms</strong></p><p>A group of House and Senate Democrats rolled out a <a href="https://trahan.house.gov/uploadedfiles/claim_act_final.pdf" target="_blank">measure</a> on Wednesday that would hold AI developers liable for injuries to nonusers resulting from use of the tools. </p><p>The bill — sponsored by Sens. Richard Blumenthal, D-Conn., and Adam Schiff, D-Calif., and Reps. Lori Trahan, D-Mass., and Becca Balint, D-Vt., would hold a developer liable for AI misconduct if “an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if committed by a person.”</p><p>The proposal would establish a federal cause of action, but would not preempt any state law.</p><p>“If an AI agent hacks your business or cleans out your bank account, you shouldn't be left holding the bag because a machine did it instead of a person,” Trahan said in a <a href="https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878" target="_blank">statement</a>. “AI agents are already acting on their own and causing real damage. The companies building these models are the ones best positioned to make them safe. The CLAIM Act makes sure they answer for what their agents do.”</p><p><strong>Sharing intel data with critical AI developers</strong></p><p></p><p>Sens. Mike Rounds, R-S.D., and Tina Smith, D-Minn., <a href="https://www.congress.gov/bill/119th-congress/senate-bill/5894" target="_blank">introduced</a> a measure on Thursday that would instruct the Director of National Intelligence to establish <a href="https://www.rounds.senate.gov/imo/media/doc/assist_act_of_2026.pdf" target="_blank">a three-year pilot program</a> to securely share intelligence and threat information with certain U.S. developers, deployers and operators of AI models and critical infrastructure services used by the Pentagon and intelligence community. </p><p>Reps. Darin LaHood, R-Ill., and Josh Gottheimer, D-N.J., <a href="https://www.congress.gov/bill/119th-congress/house-bill/11305" target="_blank">introduced</a> a companion House measure on Wednesday. </p><p>“American companies developing artificial intelligence are on the front lines of our national security, but they don't always have access to the intelligence needed to identify and counter threats from foreign adversaries,” Rounds said in a <a href="https://www.rounds.senate.gov/newsroom/press-releases/rounds-smith-introduce-legislation-to-strengthen-security-of-american-ai-technology" target="_blank">statement</a>. “Our intelligence community has valuable information that can help these companies protect their systems, technology and intellectual property. The Assist Act will establish a secure framework for sharing that information and better protecting America's AI leadership.”</p><p><strong>Strengthening enforcement of export controls</strong></p><p>Sens. Pete Ricketts, R-Neb., and Chris Coons, D-Del., <a href="https://www.congress.gov/bill/119th-congress/senate-bill/5933?s=1&amp;r=43" target="_blank">introduced</a> a measure on Friday that looks to strengthen international partnerships to enforce existing export controls on U.S. chips. </p><p>The lawmakers said in a <a href="https://www.ricketts.senate.gov/news/press-releases/ricketts-coons-introduce-legislation-to-protect-advanced-american-technology/" target="_blank">press release</a> that their bill would help prevent the diversion of chips by providing “partner countries” with assistance and training to better identify and disband chip diversion and remote access scams. </p><p>“Communist China wants our chips and they’ll do whatever it takes to get them,” Ricketts said in a statement. “To stay ahead in the global tech race, we need to make sure Beijing cannot get our technology. Export controls are a good first step, but they only work if they are properly enforced. CROSSTALK will help us work with partner nations to protect our advanced chips and strengthen global adoption of America’s technology. These relationships will ensure America, not Communist China, wins the tech race.”</p><p><strong>Strengthening US leadership in open source AI development</strong></p><p>Sen. Tom Cotton, R-Ark., introduced legislation that looks to prioritize the development and adoption of open AI models developed by U.S. citizens.</p><p>The Open Source AI Leadership Act directs the Commerce Department to take steps to support “the adoption and use of qualified open models in interstate and foreign commerce,” including by reviewing existing department programs, identifying and rectifying any barriers to using open AI models and developing policies to drive the adoption of qualified models. Commerce would also be required to identify and publish risks associated with the adoption of hostile nations’ AI models. </p><p>“America must not cede the open AI model space to Communist China,” Cotton said in a statement. “My bill would support American open AI model development and adoption to provide users a safe alternative.” </p><p>Rep. Gabe Evans, R-Colo., introduced the companion measure in September, which <a href="https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce" target="_blank">passed</a> out of the House Energy and Commerce Committee later that month.</p><p><strong>Quieter data centers</strong></p><p>Rep. Greg Landsman, D-Ohio, rolled out a <a href="https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/turn-down-the-noise-on-data-centers-text.pdf" target="_blank">proposal</a> looking to address the noise emanating from data centers by requiring the Environmental Protection Agency to craft federal noise reduction guidance within 270 days of the bill’s signing, identify useful noise reduction technology and create a noise reduction certification process. </p><p>Some opponents of data center development have <a href="https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers" target="_blank">noted</a> that the facilities emit low-frequency humming and whirring noises that contribute to noise pollution, particularly since the facilities operate 24/7.</p><p>“The noise from data centers is disrupting communities and now we know it’s costing them millions of dollars,” Landsman said in a statement. “The EPA needs to step in, set clear rules, and make Big Tech take responsibility for turning down the volume.”</p><p><strong>Regulating data center construction </strong></p><p>Rep. Veronica Escobar, D-Texas, also rolled out two measures on Thursday focused on mitigating unchecked data center construction.</p><p>The congresswoman’s first <a href="https://escobar.house.gov/uploadedfiles/escotx_078_xml_-_data_center_guidelines.pdf" target="_blank">proposal</a>, the Federal Land Data Center Safeguards and Community Protection Act, would require that privately constructed or operated data centers based on public lands managed by the Pentagon or Energy Department abide by enforceable standards. These include requiring the developers to enter into community benefit agreements prior to any construction, making the centers generate 100% of their power needs “from solar, wind, or geothermal energy” and prohibiting the construction of data centers in localities that have experienced droughts within the past five years or would be constructed within three miles of any residential property.</p><p>Her second <a href="https://escobar.house.gov/uploadedfiles/escotx_082_xml_-_data_center_ai_tax.pdf" target="_blank">measure</a>, the Data Center Tax Abuse Prevention Act, would penalize data center operators that erroneously claim a research tech credit on their facilities. Companies that are found to have abused the research tax credit would, in part, face a civil penalty equal to 100% of the tax credit and would be required to disclose “transactions used to claim the research tax credit to the Internal Revenue Service.”</p><p>”Our most vulnerable neighbors should never be forced to sacrifice their health, quality of life, or hard-earned financial resources to further enrich some of the wealthiest corporations in the world,” Escobar said in a statement. “If these companies want to build in our communities and benefit from our taxpayer dollars, they must be held to the highest standards of transparency and accountability. My legislation will ensure they no longer operate with impunity.”</p><p><strong>Tracking access to powerful open source AI models</strong></p><p>Reps. Josh Gottheimer, D-N.J., and John Moolenaar, R-Mich., <a href="https://www.congress.gov/bill/119th-congress/house-bill/11301?s=1&amp;r=118" target="_blank">introduced</a> a bill on Wednesday that would require open source AI platforms “to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools.” Moolenaar chairs the Select Committee on China.</p><p>In a press release, the lawmakers warned that cybercriminals can download tools from these platforms to automate digital attacks. They cite, in part, the ability to obtain Artex — an AI tool developed to test computer system security — which has reportedly been used in recent weeks to help hack into government and private sector networks. Their bill would specifically require the registration of users who upload or download these models. </p><p>“Chinese hackers are using AI for cyberattacks on American infrastructure. They use Chinese models distributed through American platforms to target our nation and hurt us,” Moolenaar said in a statement. “The TRACE Act requires American platforms that distribute AI models to know their customers. If they host a Chinese model, they need to know who is using it.”<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Policy</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/digital-government/2026/12/medicares-ai-assisted-fraud-prevention-pilot-working-intended-report-says/417785/"
-                    >Medicare’s AI-assisted fraud prevention pilot ‘working as intended,’ report says</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-14 22:36:00">
-                                2026-12-14 22:36:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Christian Robles                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>A controversial federal technology experiment has successfully curtailed fraud, waste and abuse, while protecting patient safety and reducing administrative burden on medical providers, according to a <a href="https://www.cms.gov/priorities/innovation/data-and-reports/2026/wiser-six-month-report">six-month interim report</a> the Centers for Medicare and Medicaid Services published Monday.</p>
-
-<p>Since Jan. 1, the initiative &mdash; known as the Wasteful and Inappropriate Service Reduction, or WISeR, model &mdash; has had technology companies use artificial intelligence to help human clinicians determine whether Medicare should cover 13 categories of items and services that CMS says are susceptible to fraud, waste and abuse. Those items and services represent less than 1% of total Medicare claims, but approximately $3 billion in annual spending, CMS says.</p>
-
-<p>&ldquo;Preliminary findings strongly suggest the model is working as intended to promote patient safety, reduce administrative burden on health care providers, and eliminate fraud, waste, and abuse across its six pilot states,&rdquo; according to the CMS report.</p>
-
-<p>In the WISeR model&rsquo;s first six months, technology-assisted reviews have protected over 45,000 Medicare beneficiaries from &ldquo;potentially medically unnecessary and dangerous service use,&rdquo; reflecting a 22% reduction in fraud, waste and abuse, the preliminary report concludes.&nbsp;</p>
-
-<p>WISeR model companies reviewed a total of 184,889 authorization requests in the first six months, of which 16% were not affirmed. An audit showed that, in the first three months, 99% of non-affirmed authorization requests were validated by &ldquo;independent clinical reviewers based on existing Medicare coverage criteria,&rdquo; the report says.</p>
-
-<p>Those findings mean &ldquo;we are helping people who stand to benefit AND not putting unnecessary barriers in front of patients looking to access care,&rdquo; CMS Innovation Center Director Abe Sutton <a href="https://x.com/AbeSutton/status/2132557819777794493">posted Monday</a> on social media.</p>
-
-<p>An audit of the first three months determined that 50% of affirmed requests &ldquo;did not meet Medicare coverage criteria and should not have been approved,&rdquo; which shows &ldquo;a need to do more to protect patients from receiving potentially medically unnecessary items and services that could cause more harm than good,&rdquo; the report says.</p>
-
-<p>The report also finds that, in the WISeR model&rsquo;s first six months, 87.4% of all determinations were made within the targeted timeframes of three days for standard requests and two days for expedited requests.</p>
-
-<p>A CMS spokesperson <a href="https://www.nextgov.com/artificial-intelligence/2026/11/medicares-ai-assisted-coverage-review-pilot-hit-early-snags-documents-show/416978/">previously told</a> <em>Nextgov/FCW</em> that the six-month report offers a &ldquo;more complete view&rdquo; of the WISeR model&rsquo;s early performance than a trove of documents the Electronic Frontier Foundation released.</p>
-
-<p>While CMS reported positive WISeR model results, advocacy groups and Democrats have argued the initiative harms patients.</p>
-
-<p>&ldquo;CMS&#39;s six-month report touts WISeR&#39;s success in reducing use of Medicare services. But what we are hearing from beneficiaries in the six demonstration states tells a very different story: medically necessary care is being improperly denied or delayed, and patients are suffering as a result,&rdquo; Dan Adcock, director of government relations and policy for the National Committee to Preserve Social Security and Medicare, told <em>Nextgov/FCW</em>.</p>
-
-<p>Throughout the year, congressional Democrats and hospital groups have <a href="https://delbene.house.gov/news/documentsingle.aspx?DocumentID=4363">repeatedly</a> shared Adcock&rsquo;s concerns.</p>
-
-<p>Lawmakers on both sides of the aisle have <a href="https://www.healthcaredive.com/news/house-appropriations-committee-votes-block-ai-prior-authorization-pilot-wiser/822498/">sought to halt</a> the pilot through legislation, though those efforts have been thwarted. Democrats <a href="https://www.nextgov.com/digital-government/2026/11/democratic-congress-likely-scrutinize-medicaid-work-requirements-medicare-ai-test/417157/">have signaled</a> that axing the WISeR model is among their priorities when they take control of Congress next year.</p>
-
-<p>Kimberly Brandt, a CMS deputy administrator, <a href="https://www.nextgov.com/artificial-intelligence/2026/10/cms-hopes-quadruple-provider-suspensions-over-next-six-months-official-says/416640/">recently acknowledged</a> the WISeR model is flawed but remains an agency priority. Sutton echoed the sentiment.</p>
-
-<p>&ldquo;WISeR is a test and it needs more time to have our full confidence. We intend to give it the time to prove itself out,&rdquo; Sutton posted on social media. &ldquo;And we have work to do on continuing to improve the model&rsquo;s operations,&rdquo; he added.</p>
-
-<p>CMS intends to release a full-year evaluation report in the spring, according to the preliminary report.</p>
-]]></b></p><p>A controversial federal technology experiment has successfully curtailed fraud, waste and abuse, while protecting patient safety and reducing administrative burden on medical providers, according to a <a href="https://www.cms.gov/priorities/innovation/data-and-reports/2026/wiser-six-month-report" target="_blank">six-month interim report</a> the Centers for Medicare and Medicaid Services published Monday.</p><p>Since Jan. 1, the initiative — known as the Wasteful and Inappropriate Service Reduction, or WISeR, model — has had technology companies use artificial intelligence to help human clinicians determine whether Medicare should cover 13 categories of items and services that CMS says are susceptible to fraud, waste and abuse. Those items and services represent less than 1% of total Medicare claims, but approximately $3 billion in annual spending, CMS says.</p><p>“Preliminary findings strongly suggest the model is working as intended to promote patient safety, reduce administrative burden on health care providers, and eliminate fraud, waste, and abuse across its six pilot states,” according to the CMS report.</p><p>In the WISeR model’s first six months, technology-assisted reviews have protected over 45,000 Medicare beneficiaries from “potentially medically unnecessary and dangerous service use,” reflecting a 22% reduction in fraud, waste and abuse, the preliminary report concludes. </p><p>WISeR model companies reviewed a total of 184,889 authorization requests in the first six months, of which 16% were not affirmed. An audit showed that, in the first three months, 99% of non-affirmed authorization requests were validated by “independent clinical reviewers based on existing Medicare coverage criteria,” the report says.</p><p>Those findings mean “we are helping people who stand to benefit AND not putting unnecessary barriers in front of patients looking to access care,” CMS Innovation Center Director Abe Sutton <a href="https://x.com/AbeSutton/status/2132557819777794493" target="_blank">posted Monday</a> on social media.</p><p>An audit of the first three months determined that 50% of affirmed requests “did not meet Medicare coverage criteria and should not have been approved,” which shows “a need to do more to protect patients from receiving potentially medically unnecessary items and services that could cause more harm than good,” the report says.</p><p>The report also finds that, in the WISeR model’s first six months, 87.4% of all determinations were made within the targeted timeframes of three days for standard requests and two days for expedited requests.</p><p>A CMS spokesperson <a href="https://www.nextgov.com/artificial-intelligence/2026/11/medicares-ai-assisted-coverage-review-pilot-hit-early-snags-documents-show/416978/">previously told</a> <em>Nextgov/FCW</em> that the six-month report offers a “more complete view” of the WISeR model’s early performance than a trove of documents the Electronic Frontier Foundation released.</p><p>While CMS reported positive WISeR model results, advocacy groups and Democrats have argued the initiative harms patients.</p><p>“CMS's six-month report touts WISeR's success in reducing use of Medicare services. But what we are hearing from beneficiaries in the six demonstration states tells a very different story: medically necessary care is being improperly denied or delayed, and patients are suffering as a result,” Dan Adcock, director of government relations and policy for the National Committee to Preserve Social Security and Medicare, told <em>Nextgov/FCW</em>.</p><p>Throughout the year, congressional Democrats and hospital groups have <a href="https://delbene.house.gov/news/documentsingle.aspx?DocumentID=4363" target="_blank">repeatedly</a> shared Adcock’s concerns.</p><p>Lawmakers on both sides of the aisle have <a href="https://www.healthcaredive.com/news/house-appropriations-committee-votes-block-ai-prior-authorization-pilot-wiser/822498/" target="_blank">sought to halt</a> the pilot through legislation, though those efforts have been thwarted. Democrats <a href="https://www.nextgov.com/digital-government/2026/11/democratic-congress-likely-scrutinize-medicaid-work-requirements-medicare-ai-test/417157/">have signaled</a> that axing the WISeR model is among their priorities when they take control of Congress next year.</p><p>Kimberly Brandt, a CMS deputy administrator, <a href="https://www.nextgov.com/artificial-intelligence/2026/10/cms-hopes-quadruple-provider-suspensions-over-next-six-months-official-says/416640/">recently acknowledged</a> the WISeR model is flawed but remains an agency priority. Sutton echoed the sentiment.</p><p>“WISeR is a test and it needs more time to have our full confidence. We intend to give it the time to prove itself out,” Sutton posted on social media. “And we have work to do on continuing to improve the model’s operations,” he added.</p><p>CMS intends to release a full-year evaluation report in the spring, according to the preliminary report.<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Digital Government</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/modernization/2026/12/ferc-brings-cyber-and-ai-teams-together-better-identify-threats/417776/"
-                    >FERC brings cyber and AI teams together to better identify threats</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-14 21:05:00">
-                                2026-12-14 21:05:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Edward Graham                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>The Federal Energy Regulatory Commission is merging its cyber operations personnel and artificial intelligence specialists to better identify threats &mdash; part of a broader effort by the nation&rsquo;s energy regulator to modernize its legacy IT systems and adopt new capabilities, the agency&rsquo;s top IT and AI lead said on Thursday.&nbsp;</p>
-
-<p>During a fireside chat at <a href="https://events.atarc.org/cio-executive-leadership-summit/agenda/">ATARC&#39;s CIO &amp; Executive Leadership Summit</a>, FERC Chief Information Officer and Chief Super Intelligence Officer Mittal Desai noted that the agency is in the midst of a multi-year &ldquo;application layer modernization initiative&rdquo; that is focused on overhauling legacy systems and &ldquo;moving everything to cloud-enabled, low-code solutions.&rdquo;</p>
-
-<p>President Donald Trump signed an <a href="https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/">executive order</a> in September instructing agencies to refer to AI as super intelligence, or SI.</p>
-
-<p>Desai said &ldquo;the organizational change management has been probably the most difficult thing&rdquo; of this tech revamp, noting that FERC&rsquo;s workforce includes a large number of lawyers, engineers and economists, and that &ldquo;it&#39;s a dramatic change in terms of a user experience with the services they were using over a period of time.&rdquo;</p>
-
-<p>Although the agency is small by federal standards &mdash; employing roughly 1,500 across the U.S. &mdash; Mittal noted that it&rsquo;s now at the forefront of legislative activity around permitting reform, including provisions of <a href="https://www.nextgov.com/policy/2026/12/house-sends-sweeping-permitting-reform-bill-trump/417517/">a sweeping measure</a> that President Donald Trump signed into law earlier this month.&nbsp;</p>
-
-<p>&ldquo;We spent a lot of time on communication strategies, training strategies, upskilling the workforce and a lot of upper management kind of support to get to a place where we are,&rdquo; he said about FERC&rsquo;s modernization effort, adding that the agency has also been running mini-pilots &mdash; known as initial operating capabilities &mdash; to help get personnel &ldquo;comfortable using agile methodologies [and] to see if we&rsquo;ve got to make adjustments to the system for a user experience, or are we meeting a business process the way that it would effectuate the outcome.&rdquo;</p>
-
-<p>When it comes to hardening the agency&rsquo;s security, Desai said &ldquo;one thing that&rsquo;s been kind of great is that we&#39;re merging our cyber operations teams with our SI folks to look at how we can implement SI technologies.&rdquo;</p>
-
-<p>He added that the agency has been looking &ldquo;at ways where we can filter out the noise, apply agents to help identify real risk based on impact to systems &mdash; based on impact to mission, based on impact to loss of productivity &mdash; and being able to take those events and triage [them].&rdquo;</p>
-
-<p>While Desai noted that FERC is still &ldquo;in the discovery phase of this,&rdquo; he said aligning the agency&rsquo;s cyber and AI engineers is helping it &ldquo;be more on the proactive risk management side.&rdquo;</p>
-
-<p>&ldquo;You want to be able to identify, detect and protect up front, and spend less time on the respond or recover [process], and that&#39;s what we&#39;ve been focusing a lot on,&rdquo; he added.&nbsp;</p>
-
-<p>Although this effort remains in its early stages, the federal energy regulator has already moved to adopt some AI tools to enhance its broader operations. FERC&rsquo;s 2025 <a href="https://www.ferc.gov/media/ai-use-case-inventory">AI use case inventory</a>, which was released in January, lists six examples.&nbsp;</p>
-
-<p>Desai cited one use case that helps the agency summarize public comments for internal analysis as an example of a more streamlined internal regulatory process made possible by the embrace of new capabilities.&nbsp;</p>
-
-<p>&ldquo;Every order that we lay out has a commenting period,&rdquo; he said. &ldquo;We get thousands of comments. Well, that takes months to review. So how do we synthesize those man hours where we realize up to 17x to 27x gains in our testing to reduce the amount of comment analysis that we need to do, get out the information to our senior leadership to make more decisions on the orders that we&#39;re putting out? So that&#39;s been a big foray.&rdquo;&nbsp;</p>
-
-<p>Although Desai said FERC personnel were initially nervous about using AI tools, he added that the agency spent a lot of time focusing on responsible AI use, training and upskilling to help drive a broader cultural shift.&nbsp;</p>
-
-<p>&ldquo;Now we&#39;re getting a lot more feedback on the need to deliver more AI products and tools to not only support our mission support functions, but more mission-enable outcomes,&rdquo; he said.&nbsp;</p>
-]]></b></p><p>The Federal Energy Regulatory Commission is merging its cyber operations personnel and artificial intelligence specialists to better identify threats — part of a broader effort by the nation’s energy regulator to modernize its legacy IT systems and adopt new capabilities, the agency’s top IT and AI lead said on Thursday. </p><p>During a fireside chat at <a href="https://events.atarc.org/cio-executive-leadership-summit/agenda/" target="_blank">ATARC's CIO &amp; Executive Leadership Summit</a>, FERC Chief Information Officer and Chief Super Intelligence Officer Mittal Desai noted that the agency is in the midst of a multi-year “application layer modernization initiative” that is focused on overhauling legacy systems and “moving everything to cloud-enabled, low-code solutions.”</p><p>President Donald Trump signed an <a href="https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/">executive order</a> in September instructing agencies to refer to AI as super intelligence, or SI.</p><p>Desai said “the organizational change management has been probably the most difficult thing” of this tech revamp, noting that FERC’s workforce includes a large number of lawyers, engineers and economists, and that “it's a dramatic change in terms of a user experience with the services they were using over a period of time.”</p><p>Although the agency is small by federal standards — employing roughly 1,500 across the U.S. — Mittal noted that it’s now at the forefront of legislative activity around permitting reform, including provisions of <a href="https://www.nextgov.com/policy/2026/12/house-sends-sweeping-permitting-reform-bill-trump/417517/">a sweeping measure</a> that President Donald Trump signed into law earlier this month. </p><p>“We spent a lot of time on communication strategies, training strategies, upskilling the workforce and a lot of upper management kind of support to get to a place where we are,” he said about FERC’s modernization effort, adding that the agency has also been running mini-pilots — known as initial operating capabilities — to help get personnel “comfortable using agile methodologies [and] to see if we’ve got to make adjustments to the system for a user experience, or are we meeting a business process the way that it would effectuate the outcome.”</p><p>When it comes to hardening the agency’s security, Desai said “one thing that’s been kind of great is that we're merging our cyber operations teams with our SI folks to look at how we can implement SI technologies.”</p><p>He added that the agency has been looking “at ways where we can filter out the noise, apply agents to help identify real risk based on impact to systems — based on impact to mission, based on impact to loss of productivity — and being able to take those events and triage [them].”</p><p>While Desai noted that FERC is still “in the discovery phase of this,” he said aligning the agency’s cyber and AI engineers is helping it “be more on the proactive risk management side.”</p><p>“You want to be able to identify, detect and protect up front, and spend less time on the respond or recover [process], and that's what we've been focusing a lot on,” he added. </p><p>Although this effort remains in its early stages, the federal energy regulator has already moved to adopt some AI tools to enhance its broader operations. FERC’s 2025 <a href="https://www.ferc.gov/media/ai-use-case-inventory" target="_blank">AI use case inventory</a>, which was released in January, lists six examples. </p><p>Desai cited one use case that helps the agency summarize public comments for internal analysis as an example of a more streamlined internal regulatory process made possible by the embrace of new capabilities. </p><p>“Every order that we lay out has a commenting period,” he said. “We get thousands of comments. Well, that takes months to review. So how do we synthesize those man hours where we realize up to 17x to 27x gains in our testing to reduce the amount of comment analysis that we need to do, get out the information to our senior leadership to make more decisions on the orders that we're putting out? So that's been a big foray.” </p><p>Although Desai said FERC personnel were initially nervous about using AI tools, he added that the agency spent a lot of time focusing on responsible AI use, training and upskilling to help drive a broader cultural shift. </p><p>“Now we're getting a lot more feedback on the need to deliver more AI products and tools to not only support our mission support functions, but more mission-enable outcomes,” he said. <svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Modernization</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/cybersecurity/2026/12/maryland-declares-state-emergency-after-unemployment-systems-hack/417775/"
-                    >Maryland declares state of emergency after unemployment systems hack</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-14 20:52:00">
-                                2026-12-14 20:52:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Chris Teale                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>Maryland Gov. Wes Moore declared a state of emergency late last week after the state&rsquo;s unemployment insurance system was hacked, as <a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/">agencies everywhere</a> wrestle with the fallout.</p>
-
-<p>Moore <a href="https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc">said the declaration</a> enables the state to move quickly to respond, including by adapting rules and regulations, hardening critical infrastructure and activating emergency plans. There is still no timeline for the restoration of BEACON, Maryland&rsquo;s unemployment insurance platform, amid a multi-agency response in the state.</p>
-
-<p>&ldquo;With technological advancements and AI making cyber threats to our systems the new norm, our top priority is ensuring our public systems advance right along with it and protect Marylanders,&rdquo; Moore said in a statement.</p>
-
-<p>Maryland&rsquo;s appears to be the first emergency declaration in the nation, and it comes as the federal government has pledged help for states after the attacks, which were blamed on artificial intelligence tools that reportedly drove dramatic increases in claims for unemployment insurance and made an unusual number of changes to claimants&rsquo; email and banking information.</p>
-
-<div class="related-articles-placeholder">[[Related Posts]]</div>
-
-<p>The nature of federal assistance remains murky, however. In a statement last week, the U.S. Department of Labor said they are working on understanding what happened and helping states respond, but noted that system security &ldquo;is the responsibility of individual states.&rdquo;</p>
-
-<p>&ldquo;The Department of Labor continues to coordinate with our partners across the federal government to assess the breadth of the cyberattacks,&rdquo; Labor Secretary Keith Sonderling said in a statement <a href="https://www.dol.gov/newsroom/releases/osec/osec20261211-0">on Friday</a>. &ldquo;This underscores the need for states to fully utilize the cybersecurity resources and technical assistance provided by the department to protect taxpayer dollars. We will continue to support state efforts to get their systems back online.&rdquo;</p>
-
-<p>In the same email, Labor Department Inspector General Anthony D&rsquo;Esposito said the OIG and law enforcement &ldquo;are actively engaged in investigating cyber incidents affecting state workforce agencies&rdquo; and &ldquo;are working to determine the full scope of these incidents and identify those involved.&rdquo;</p>
-
-<p>An FBI spokesperson declined to comment, while spokespeople for the Cybersecurity and Infrastructure Security Agency did not respond to requests for comment. The Social Security Administration said it had taken action too.</p>
-
-<p>&ldquo;To safeguard Americans&rsquo; data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,&quot; a spokesperson said in an email. &quot;We are working with our federal partners to swiftly and safely restore connections to state systems that were not affected or have been confirmed secure.&rdquo;</p>
-
-<p>In <a href="https://x.com/MarkWarner/status/2131131305492394153?s=03">a post to X</a>, U.S. Sen. Mark Warner, a Virginia Democrat, blamed President Trump for the hacks, after he &ldquo;gutted our nation&rsquo;s cyber response,&rdquo; which includes the lack of a <a href="https://www.nextgov.com/cybersecurity/2026/11/wyden-tillis-plan-holds-trumps-cisa-nominee-after-jan-6-remarks/417347/">Senate-confirmed CISA director</a> and dramatic <a href="https://www.nextgov.com/people/2026/06/cisa-sees-leadership-shakeup-after-infrastructure-security-chief-moves-oncd/414151/">workforce cuts</a> made to the cyber agency.</p>
-
-<p>A spokesperson for the Maryland Department of Labor said in an email the agency has been &ldquo;in contact&rdquo; with the U.S. Department of Labor, and is working in &ldquo;close coordination with state and federal partners, other states, and national organizations.&rdquo; The spokesperson did not provide any more information.&nbsp;</p>
-
-<p>Meanwhile, the South Carolina Department of Labor, Licensing and Regulation spokesperson said they are &ldquo;unaware of us receiving any contact from the federal government to this point.&rdquo;&nbsp;</p>
-
-<p>Other groups have stepped up too, both inside and outside government. Texas Workforce Commission spokesperson Hunter Dworaczyk said in an email that the agency is &ldquo;working closely&rdquo; with the <a href="https://www.route-fifty.com/cybersecurity/2026/03/new-texas-cyber-command-looks-bind-state-together/412139/">Texas Cyber Command</a>, the governor&rsquo;s office and the Texas Department of Information Resources on a response. It&rsquo;s a similar story in other states, which are receiving assistance from other agencies.</p>
-
-<p>Nongovernmental bodies also are stepping up to help. The Maryland spokesperson said the National Association of State Workforce Agencies is one organization working with the state, although a NASWA spokesperson declined to give details, except to say it &ldquo;recognizes the seriousness of the reported incidents.&rdquo;</p>
-
-<p>&ldquo;We remain committed to supporting states in addressing these current and emerging risks, safeguarding claimants and employers, and maintaining the integrity of the unemployment insurance system,&rdquo; the NASWA spokesperson continued in an email.</p>
-
-<p>The nonprofit Center for Internet Security is also helping through its Multi-State Information Sharing and Analysis Center. A CIS spokesperson said the group is &ldquo;in the early stages of engaging with states&rdquo; and that its &ldquo;immediate priority is to support affected states as they work to contain the threats, assess the impact, and restore normal operations as quickly and safely as possible.&rdquo;</p>
-
-<p>&ldquo;Unfortunately, we expect cyberattacks of this nature to become increasingly frequent and sophisticated, particularly as AI enables malicious actors to identify vulnerabilities and launch attacks more quickly,&rdquo; the CIS spokesperson continued.</p>
-
-<p>Some states have been slowly providing information about what happened, although the public release of that information has been uneven.&nbsp;</p>
-
-<p>Spokespeople for the Maryland Department of Labor; the South Carolina Department of Labor, Licensing and Regulation; and the Texas Workforce Commission all confirmed they had been hit by an attack but provided no further details. Numerous other states contacted did not respond to requests for comment.</p>
-
-<p>The New Jersey Department of Labor, one agency that took its site down last week, said <a href="https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml">in a statement</a> that it was alerted to unusual activity in its single sign-on servers, which are used for several programs, including unemployment insurance applications and others. Officials said the agency moved quickly to shut down systems and notify 112 people whose personal information was compromised.</p>
-
-<p>&ldquo;New Jersey has one of the strongest cyber defense systems in the nation, and we will continue to monitor, address and adapt to the challenges posed by emerging cybersecurity threats,&quot; Gov. Mikie Sherrill said <a href="https://www.nj.gov/governor/news/2026/approved/20261210a.shtml">in a statement</a>.</p>
-
-<p>It was a similar story elsewhere. In an email, a spokesperson for the Missouri Department of Labor and Industrial Relations said officials there &ldquo;identified suspicious activity and attempted unauthorized access,&rdquo; and temporarily restricted access to its unemployment insurance systems, then took them briefly offline to deploy extra security measures.</p>
-
-<p>&ldquo;Preliminary findings indicate the activity may have been facilitated by information obtained from the dark web,&rdquo; the spokesperson continued, noting that the system has since been restored and had processed claims and payments for just over 10,000 individuals last week, which tracks with prior weeks.</p>
-
-<p>Pennsylvania&rsquo;s system had been offline and was thought to be another impacted state. But in a <a href="https://x.com/GovernorShapiro/status/2131400108109435014?s=46">post to X</a>, formerly Twitter, Gov. Josh Shapiro instead blamed &ldquo;technical difficulties&rdquo; experienced by GSI, its system vendor, and said there is &ldquo;no evidence to suggest these issues for Pennsylvania were caused by a security incident.&rdquo;</p>
-
-<p><em>Christian Robles contributed reporting.</em></p>
-]]></b></p><p>Maryland Gov. Wes Moore declared a state of emergency late last week after the state’s unemployment insurance system was hacked, as <a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/" target="_blank">agencies everywhere</a> wrestle with the fallout.</p><p>Moore <a href="https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc" target="_blank">said the declaration</a> enables the state to move quickly to respond, including by adapting rules and regulations, hardening critical infrastructure and activating emergency plans. There is still no timeline for the restoration of BEACON, Maryland’s unemployment insurance platform, amid a multi-agency response in the state.</p><p>“With technological advancements and AI making cyber threats to our systems the new norm, our top priority is ensuring our public systems advance right along with it and protect Marylanders,” Moore said in a statement.</p><p>Maryland’s appears to be the first emergency declaration in the nation, and it comes as the federal government has pledged help for states after the attacks, which were blamed on artificial intelligence tools that reportedly drove dramatic increases in claims for unemployment insurance and made an unusual number of changes to claimants’ email and banking information.</p> </div> </div><p>The nature of federal assistance remains murky, however. In a statement last week, the U.S. Department of Labor said they are working on understanding what happened and helping states respond, but noted that system security “is the responsibility of individual states.”</p><p>“The Department of Labor continues to coordinate with our partners across the federal government to assess the breadth of the cyberattacks,” Labor Secretary Keith Sonderling said in a statement <a href="https://www.dol.gov/newsroom/releases/osec/osec20261211-0" target="_blank">on Friday</a>. “This underscores the need for states to fully utilize the cybersecurity resources and technical assistance provided by the department to protect taxpayer dollars. We will continue to support state efforts to get their systems back online.”</p><p>In the same email, Labor Department Inspector General Anthony D’Esposito said the OIG and law enforcement “are actively engaged in investigating cyber incidents affecting state workforce agencies” and “are working to determine the full scope of these incidents and identify those involved.”</p><p>An FBI spokesperson declined to comment, while spokespeople for the Cybersecurity and Infrastructure Security Agency did not respond to requests for comment. The Social Security Administration said it had taken action too.</p><p>“To safeguard Americans’ data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination," a spokesperson said in an email. "We are working with our federal partners to swiftly and safely restore connections to state systems that were not affected or have been confirmed secure.”</p><p>In <a href="https://x.com/MarkWarner/status/2131131305492394153?s=03" target="_blank">a post to X</a>, U.S. Sen. Mark Warner, a Virginia Democrat, blamed President Trump for the hacks, after he “gutted our nation’s cyber response,” which includes the lack of a <a href="https://www.nextgov.com/cybersecurity/2026/11/wyden-tillis-plan-holds-trumps-cisa-nominee-after-jan-6-remarks/417347/">Senate-confirmed CISA director</a> and dramatic <a href="https://www.nextgov.com/people/2026/06/cisa-sees-leadership-shakeup-after-infrastructure-security-chief-moves-oncd/414151/">workforce cuts</a> made to the cyber agency.</p><p>A spokesperson for the Maryland Department of Labor said in an email the agency has been “in contact” with the U.S. Department of Labor, and is working in “close coordination with state and federal partners, other states, and national organizations.” The spokesperson did not provide any more information. </p><p>Meanwhile, the South Carolina Department of Labor, Licensing and Regulation spokesperson said they are “unaware of us receiving any contact from the federal government to this point.” </p><p>Other groups have stepped up too, both inside and outside government. Texas Workforce Commission spokesperson Hunter Dworaczyk said in an email that the agency is “working closely” with the <a href="https://www.route-fifty.com/cybersecurity/2026/03/new-texas-cyber-command-looks-bind-state-together/412139/" target="_blank">Texas Cyber Command</a>, the governor’s office and the Texas Department of Information Resources on a response. It’s a similar story in other states, which are receiving assistance from other agencies.</p><p>Nongovernmental bodies also are stepping up to help. The Maryland spokesperson said the National Association of State Workforce Agencies is one organization working with the state, although a NASWA spokesperson declined to give details, except to say it “recognizes the seriousness of the reported incidents.”</p><p>“We remain committed to supporting states in addressing these current and emerging risks, safeguarding claimants and employers, and maintaining the integrity of the unemployment insurance system,” the NASWA spokesperson continued in an email.</p><p>The nonprofit Center for Internet Security is also helping through its Multi-State Information Sharing and Analysis Center. A CIS spokesperson said the group is “in the early stages of engaging with states” and that its “immediate priority is to support affected states as they work to contain the threats, assess the impact, and restore normal operations as quickly and safely as possible.”</p><p>“Unfortunately, we expect cyberattacks of this nature to become increasingly frequent and sophisticated, particularly as AI enables malicious actors to identify vulnerabilities and launch attacks more quickly,” the CIS spokesperson continued.</p><p>Some states have been slowly providing information about what happened, although the public release of that information has been uneven. </p><p>Spokespeople for the Maryland Department of Labor; the South Carolina Department of Labor, Licensing and Regulation; and the Texas Workforce Commission all confirmed they had been hit by an attack but provided no further details. Numerous other states contacted did not respond to requests for comment.</p><p>The New Jersey Department of Labor, one agency that took its site down last week, said <a href="https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml" target="_blank">in a statement</a> that it was alerted to unusual activity in its single sign-on servers, which are used for several programs, including unemployment insurance applications and others. Officials said the agency moved quickly to shut down systems and notify 112 people whose personal information was compromised.</p><p>“New Jersey has one of the strongest cyber defense systems in the nation, and we will continue to monitor, address and adapt to the challenges posed by emerging cybersecurity threats," Gov. Mikie Sherrill said <a href="https://www.nj.gov/governor/news/2026/approved/20261210a.shtml" target="_blank">in a statement</a>.</p><p>It was a similar story elsewhere. In an email, a spokesperson for the Missouri Department of Labor and Industrial Relations said officials there “identified suspicious activity and attempted unauthorized access,” and temporarily restricted access to its unemployment insurance systems, then took them briefly offline to deploy extra security measures.</p><p>“Preliminary findings indicate the activity may have been facilitated by information obtained from the dark web,” the spokesperson continued, noting that the system has since been restored and had processed claims and payments for just over 10,000 individuals last week, which tracks with prior weeks.</p><p>Pennsylvania’s system had been offline and was thought to be another impacted state. But in a <a href="https://x.com/GovernorShapiro/status/2131400108109435014?s=46" target="_blank">post to X</a>, formerly Twitter, Gov. Josh Shapiro instead blamed “technical difficulties” experienced by GSI, its system vendor, and said there is “no evidence to suggest these issues for Pennsylvania were caused by a security incident.”</p><p><em>Christian Robles contributed reporting.</em><svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Cybersecurity</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.nextgov.com/digital-government/2026/12/oversight-democrats-allege-administration-hiding-poor-ssa-customer-service/417770/"
-                    >Oversight Democrats allege administration is hiding poor SSA customer service</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-14 19:14:00">
-                                2026-12-14 19:14:00                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Christian Robles                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><b><![CDATA[<p>Democrats on the&nbsp;Oversight and Government Reform Committee argue in&nbsp;a new report&nbsp;that staffing cuts, field office closures and employee reassignments have deteriorated Social Security customer service, despite the Trump administration&rsquo;s <a href="https://www.ssa.gov/news/en/press/releases/2026-06-29.html">claims to the contrary</a>.&nbsp;</p>
-
-<p><a href="https://oversightdemocrats.house.gov/imo/media/doc/waiting_hours_days_and_months_president_trumps_social_security_administration_is_hiding_customer_service_failures.pdf">The report</a> &mdash; released Friday by the incoming chairman of that panel, Rep. Robert Garcia, D-Calif. &mdash; also alleges that the administration has covered up poor customer service by changing the methodology for three key metrics and publicizing less data.&nbsp;</p>
-
-<p>&ldquo;Donald Trump is blatantly lying about the performance of an agency that millions of Americans rely on to pay for rent and put food on the table,&rdquo; Garcia said in a <a href="https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-releases-report-on-trump-administrations-failures-at-the-social-security-administration">press release</a>, adding that &ldquo;this Administration pushed drastic workforce cuts that are making it harder for people to access the benefits they are owed.&quot;</p>
-
-<p>The Social Security Administration&rsquo;s headcount declined from 57,384 in Jan. 2025 to 49,753 in Oct. 2026, according to <a href="https://data.opm.gov/explore-data/data/table-builder?v=1&amp;dataset=employment&amp;metrics=employee_count&amp;rows=snapshot_yyyymm&amp;start=202607&amp;end=202607&amp;f.agency_code=SZ">Office of Personnel Management data</a>. Following that decline, field offices saw long lines and callers faced longer wait times, according to the report. Additionally, some field offices have temporarily closed or reduced services, it adds.</p>
-
-<p>Meanwhile, SSA employees have been tasked with answering the National 800 Number with the help of an unreliable artificial intelligence tool, slowing down staff&rsquo;s ability to manage caseloads, according to the report.&nbsp;</p>
-
-<p>An SSA spokesperson pushed back on the report&rsquo;s conclusion, telling <em>Nextgov/FCW</em> that a variety of service improvements saved the public 200 million hours that otherwise would have been spent waiting for service in fiscal 2025.&nbsp;</p>
-
-<p>Those improvements include serving callers at <a href="https://oig.ssa.gov/~assets/uploads/032517.pdf">faster speeds</a> than under the Biden administration, a nearly 90% National 800 Number satisfaction rate and a reduction of field office wait times by over 30% compared to fiscal 2024.</p>
-
-<p>But the House Oversight report raises concerns about SSA&rsquo;s underlying customer service metrics.&nbsp;</p>
-
-<p>It notes that the way in which National 800 Number wait times, hearing processing speeds and disability claims processing speeds are calculated has changed under the Trump administration. With those changes, the administration has &ldquo;lowered its standards for what counts as &lsquo;success&rsquo; while making it difficult to compare current performance against historical precedent,&rdquo; the report says.</p>
-
-<p>SSA has stopped posting live data metrics that the Biden administration previously posted for the National 800 Number, such as current wait times, current callback wait times and current number of callers on hold, the report adds. The agency has also stopped posting definitions for metrics on its performance webpage and has been slow to upload routine data to data.gov, it says.</p>
-
-<p>The SSA spokesperson told <em>Nextgov/FCW</em> that the agency is more transparent under the Trump administration than the Biden administration.&nbsp;They said SSA&#39;s&nbsp;<a href="https://www.ssa.gov/ssa-performance">performance webpage</a> now lists 31 data elements, while the previous administration&rsquo;s webpage listed just 11. They also added&nbsp;that, in reports to Congress, SSA records&nbsp;the same data elements it did under the Biden administration.</p>
-
-<p><strong>Forthcoming scrutiny</strong></p>
-
-<p>The report signals that Oversight Democrats may conduct closer SSA oversight during&nbsp;the next Congress.</p>
-
-<p>&ldquo;If SSA has not resumed publishing data by December 2026, Congressional Democrats will consider elevating this issue for future congressional oversight and enforcement actions,&rdquo; the report states.</p>
-
-<p>&ldquo;Oversight Democrats will continue pursuing comprehensive data and metrics on each mode of service provided by SSA to more meaningfully assess customer service and how it has changed, particularly following the Trump Administration&rsquo;s unprecedented SSA staffing cuts,&rdquo; it continues.</p>
-
-<p>The report calls for the incoming Congress to pass the <a href="https://oversightdemocrats.house.gov/imo/media/doc/garcca_065_xml.pdf">Good Government Service Act</a>, a bill Garcia introduced Friday.&nbsp;</p>
-
-<p>The legislation would require federally designated <a href="https://www.performance.gov/cx/hisps/">High Impact Service Providers</a> &mdash; including SSA &mdash; to establish customer service metrics &ldquo;that tell the real story of Americans&rsquo; experiences, including measurable performance goals and annual assessments,&rdquo; the report states.&nbsp;</p>
-
-<p>Organizations such as the Niskanen Center, Data Foundation and the Federation of American Scientists support the legislation.</p>
-
-<p>&ldquo;We hope that government service delivery will be a bipartisan area of focus for the Oversight and Government Reform Committee in the 120th Congress,&rdquo; Niskanen Center State Capacity Director Gabe Menchaca told <em>Nextgov/FCW</em>.</p>
-]]></b></p><p>Democrats on the Oversight and Government Reform Committee argue in a new report that staffing cuts, field office closures and employee reassignments have deteriorated Social Security customer service, despite the Trump administration’s <a href="https://www.ssa.gov/news/en/press/releases/2026-06-29.html" target="_blank">claims to the contrary</a>. </p><p><a href="https://oversightdemocrats.house.gov/imo/media/doc/waiting_hours_days_and_months_president_trumps_social_security_administration_is_hiding_customer_service_failures.pdf" target="_blank">The report</a> — released Friday by the incoming chairman of that panel, Rep. Robert Garcia, D-Calif. — also alleges that the administration has covered up poor customer service by changing the methodology for three key metrics and publicizing less data. </p><p>“Donald Trump is blatantly lying about the performance of an agency that millions of Americans rely on to pay for rent and put food on the table,” Garcia said in a <a href="https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-releases-report-on-trump-administrations-failures-at-the-social-security-administration" target="_blank">press release</a>, adding that “this Administration pushed drastic workforce cuts that are making it harder for people to access the benefits they are owed."</p><p>The Social Security Administration’s headcount declined from 57,384 in Jan. 2025 to 49,753 in Oct. 2026, according to <a href="https://data.opm.gov/explore-data/data/table-builder?v=1&amp;dataset=employment&amp;metrics=employee_count&amp;rows=snapshot_yyyymm&amp;start=202607&amp;end=202607&amp;f.agency_code=SZ" target="_blank">Office of Personnel Management data</a>. Following that decline, field offices saw long lines and callers faced longer wait times, according to the report. Additionally, some field offices have temporarily closed or reduced services, it adds.</p><p>Meanwhile, SSA employees have been tasked with answering the National 800 Number with the help of an unreliable artificial intelligence tool, slowing down staff’s ability to manage caseloads, according to the report. </p><p>An SSA spokesperson pushed back on the report’s conclusion, telling <em>Nextgov/FCW</em> that a variety of service improvements saved the public 200 million hours that otherwise would have been spent waiting for service in fiscal 2025. </p><p>Those improvements include serving callers at <a href="https://oig.ssa.gov/~assets/uploads/032517.pdf" target="_blank">faster speeds</a> than under the Biden administration, a nearly 90% National 800 Number satisfaction rate and a reduction of field office wait times by over 30% compared to fiscal 2024.</p><p>But the House Oversight report raises concerns about SSA’s underlying customer service metrics. </p><p>It notes that the way in which National 800 Number wait times, hearing processing speeds and disability claims processing speeds are calculated has changed under the Trump administration. With those changes, the administration has “lowered its standards for what counts as ‘success’ while making it difficult to compare current performance against historical precedent,” the report says.</p><p>SSA has stopped posting live data metrics that the Biden administration previously posted for the National 800 Number, such as current wait times, current callback wait times and current number of callers on hold, the report adds. The agency has also stopped posting definitions for metrics on its performance webpage and has been slow to upload routine data to data.gov, it says.</p><p>The SSA spokesperson told <em>Nextgov/FCW</em> that the agency is more transparent under the Trump administration than the Biden administration. They said SSA's <a href="https://www.ssa.gov/ssa-performance" target="_blank">performance webpage</a> now lists 31 data elements, while the previous administration’s webpage listed just 11. They also added that, in reports to Congress, SSA records the same data elements it did under the Biden administration.</p><p><strong>Forthcoming scrutiny</strong></p><p>The report signals that Oversight Democrats may conduct closer SSA oversight during the next Congress.</p><p>“If SSA has not resumed publishing data by December 2026, Congressional Democrats will consider elevating this issue for future congressional oversight and enforcement actions,” the report states.</p><p>“Oversight Democrats will continue pursuing comprehensive data and metrics on each mode of service provided by SSA to more meaningfully assess customer service and how it has changed, particularly following the Trump Administration’s unprecedented SSA staffing cuts,” it continues.</p><p>The report calls for the incoming Congress to pass the <a href="https://oversightdemocrats.house.gov/imo/media/doc/garcca_065_xml.pdf" target="_blank">Good Government Service Act</a>, a bill Garcia introduced Friday. </p><p>The legislation would require federally designated <a href="https://www.performance.gov/cx/hisps/" target="_blank">High Impact Service Providers</a> — including SSA — to establish customer service metrics “that tell the real story of Americans’ experiences, including measurable performance goals and annual assessments,” the report states. </p><p>Organizations such as the Niskanen Center, Data Foundation and the Federation of American Scientists support the legislation.</p><p>“We hope that government service delivery will be a bipartisan area of focus for the Oversight and Government Reform Committee in the 120th Congress,” Niskanen Center State Capacity Director Gabe Menchaca told <em>Nextgov/FCW</em>.<svg class="content-tombstone"> <use xlink:href="/static/base/svg/spritesheet.svg#icon-ng-logo-tiny"></use> </svg></p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://cdn.nextgov.com/nextgov/images/logo.png" rel="noopener noreferrer nofollow">
-                                    logo.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Digital Government</li>
-                                            </div>
                             </section>
         
     </div>
