@@ -19,7 +19,7 @@
 | Codeberg | [5 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Codeberg_5_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
 | Codeberg | [6 Tags (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Codeberg_6_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
 | Codeberg | [6 Tags (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Codeberg_6_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
-| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/DeveloppezDotCom_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.developpez.com/index/rss` |
+| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/DeveloppezDotCom_1_current.html) | ✔️ |
 | DeveloppezDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/DeveloppezDotCom_1_pr.html) | ✔️ |
 | ElektroARGOS | [1 News and articles (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/ElektroARGOS_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
 | ElektroARGOS | [1 News and articles (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/ElektroARGOS_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
@@ -53,7 +53,7 @@
 | Gogs | [3 Single issue (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Gogs_3_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/issues/100 resulted in 404 Not Found` |
 | Gogs | [4 Releases (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Gogs_4_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/releases/ resulted in 404 Not Found` |
 | Gogs | [4 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Gogs_4_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/releases/ resulted in 404 Not Found` |
-| I4wifi | [1 Product news (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/I4wifi_1_current.html) | ✔️ |
+| I4wifi | [1 Product news (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/I4wifi_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.i4wifi.cz/` |
 | I4wifi | [1 Product news (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/I4wifi_1_pr.html) | ✔️ |
 | IPB | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/IPB_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
 | IPB | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/IPB_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
@@ -79,11 +79,11 @@
 | UsbekEtRica | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/UsbekEtRica_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://usbeketrica.com resulted in 301 Moved Permanently` |
 | Wikipedia | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Wikipedia_1_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 429 Too Many Requests` |
 | Wikipedia | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/Wikipedia_1_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 429 Too Many Requests` |
-| WordPressMadara | [1 Manga Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/WordPressMadara_1_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://live.mangabooth.com/manga/manga-text-chapter/ resulted in 502 Bad Gateway` |
-| WordPressMadara | [1 Manga Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/WordPressMadara_1_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://live.mangabooth.com/manga/manga-text-chapter/ resulted in 502 Bad Gateway` |
+| WordPressMadara | [1 Manga Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/WordPressMadara_1_current.html) | ✔️ |
+| WordPressMadara | [1 Manga Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/WordPressMadara_1_pr.html) | ✔️ |
 | YouTubeCommunityTab | [1 By channel ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/YouTubeCommunityTab_1_current.html) | ✔️ |
 | YouTubeCommunityTab | [1 By channel ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/YouTubeCommunityTab_1_pr.html) | ✔️ |
 | YouTubeCommunityTab | [2 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/YouTubeCommunityTab_2_current.html) | ✔️ |
 | YouTubeCommunityTab | [2 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5287/YouTubeCommunityTab_2_pr.html) | ✔️ |
 
-*last change: Thursday 2026-12-17 13:55:30*
+*last change: Thursday 2026-12-17 14:54:11*
