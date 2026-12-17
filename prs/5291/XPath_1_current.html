@@ -86,6 +86,45 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/"
+                    >ESP32 SDR Breaks Into LTE — Just Beware The FCC</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    &lt;div class=&quot;entry-content&quot;&gt;
+        &lt;p&gt;Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This next one is as impressive as it is likely to get you in to trouble:&lt;a href=&quot;https://github.com/jonathanmuller/NoModem&quot; target=&quot;_blank&quot;&gt; a functional LTE cellular modem &lt;/a&gt;based on the ESP32-S3 which creator [jonathan muller] is careful to only test in a shielded lab to avoid regulatory hurdles.&lt;/p&gt;
+&lt;p&gt;In principle, it makes perfect sense; LTE is just another radio mode, and many of its bands are within the frequencies the ESP32’s radio is capable of modulating. In the&lt;a href=&quot;https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/&quot; target=&quot;_blank&quot;&gt; accompanying reddit post&lt;/a&gt;, [jonathan]’s tests, he claims the biggest pain is the precise millisecond timing required: when the standard says you need to reply in 4 ms, that means 4 ms, not 3.9 ms or 4.1 ms. Between the timing and the frequency lock, the onboard crystal isn’t steady enough so [jonathan] is syncing with the cell signal itself. Again, that signal is from test equipment, not a public cell tower, as the LTE bands are very carefully regulated. You might get away with &lt;a href=&quot;https://hackaday.com/2018/04/03/filter-your-pi-and-be-a-responsible-pirate/&quot;&gt;pirate radio&lt;/a&gt; on some bands, but this one is surely not one.&lt;/p&gt;
+&lt;p&gt;He’s also got a SoftSIM that does enable networking, via &lt;a href=&quot;https://github.com/onomondo/onomondo-uicc&quot; target=&quot;_blank&quot;&gt;onomondo-uicc, &lt;/a&gt;with DNS, UDP and TCP working in the lab– though not perfectly, as the uplink takes around two seconds per packet. If you want that LTE networking goodness without angering regulatory agencies, &lt;a href=&quot;https://hackaday.com/2024/08/19/portable-router-build-finding-an-lte-modem/&quot;&gt;there are options&lt;/a&gt;. If you’re specifically interested in pairing a cellular modem with an ESP32, you might &lt;a href=&quot;https://hackaday.com/2025/08/16/walter-is-a-tiny-cellular-modem-for-your-projects/&quot;&gt;take a look at walter&lt;/a&gt;. In case you missed it, yeah, &lt;a href=&quot;https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/&quot;&gt;the ESP32 is an SDR now.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;While this project is of only academic interest to the law-abiding, it &lt;em&gt;is&lt;/em&gt; very interesting– we got tips from [Oliver], [scott], [Solar Enthusiast] and [jonathan] and possibly more before this publishes. Thanks to all of you who wrote in!&lt;/p&gt;
+
+            &lt;/div&gt;                </div>
+
+                                    <div class="item-attachments">
+                        <p>Attachments:</p>
+                                                    <li class="enclosure">
+                                <a href="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" rel="noopener noreferrer nofollow">
+                                    ESP32-S3-LTE-antenna.jpg                                </a>
+                            </li>
+                                            </div>
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Radio Hacks</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/"
                     >Useful USB Knob Built In Old Industrial Housing</a>
                 </h2>
@@ -316,45 +355,6 @@
                         <p>Categories:</p>
                                                     <li class="category">chemistry hacks</li>
                                                     <li class="category">PCB Hacks</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/"
-                    >Ultrasound-Based Continuous Heart-Rate Monitoring On A Wrist-Worn Device</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    &lt;div class=&quot;entry-content&quot;&gt;
-        &lt;p&gt;Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe &lt;a href=&quot;https://ieeexplore.ieee.org/document/11050898&quot; target=&quot;_blank&quot;&gt;using ultrasound for this purpose instead&lt;/a&gt;. This was part of [Marco]’s PhD at ETH Zurich, who also &lt;a href=&quot;https://github.com/mgiordy/Ultrasound-Heart-Rate&quot; target=&quot;_blank&quot;&gt;linked&lt;/a&gt; to a GitHub repository that links to the &lt;a href=&quot;https://github.com/mgiordy/Ultrasound-Heart-Rate-MCU&quot; target=&quot;_blank&quot;&gt;MCU and DSP code&lt;/a&gt; among other assets just in case you should want to give it a shake yourself.&lt;/p&gt;
-&lt;p&gt;Whereas the optical sensors use photoplethysmography (PPG) involving reflected light, the ultrasound method penetrates some level into the tissues and can thus monitor heart rate even where blood vessels aren’t near the surface as is the case with e.g. our wrists.&lt;/p&gt;
-&lt;p&gt;Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the &lt;a href=&quot;https://www.st.com/en/switches-and-multiplexers/sthvup32.html&quot; target=&quot;_blank&quot;&gt;STHVUP32&lt;/a&gt; is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications.&lt;/p&gt;
-&lt;p&gt;Although the final system wasn’t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn’t care about skin color, just skin contact.&lt;/p&gt;
-
-            &lt;/div&gt;                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif" rel="noopener noreferrer nofollow">
-                                    leitn3ab-3581380-large.gif                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Medical Hacks</li>
                                             </div>
                             </section>
         
