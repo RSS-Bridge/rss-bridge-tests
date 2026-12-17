@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
     <meta name="description" content="RSS-Bridge" />
-    <title>Flux général Developpez.com</title>
+    <title>Developpez.com Actus (FR)</title>
     <link href="static/style.css?2023-03-24" rel="stylesheet">
     <link rel="icon" type="image/png" href="static/favicon.png">
 
@@ -51,7 +51,7 @@
     <div class="container">
 
         <h1 class="pagetitle">
-            <a href="https://www.developpez.com/index/rss" target="_blank">Flux général Developpez.com</a>
+            <a href="https://www.developpez.com/" target="_blank">Developpez.com Actus (FR)</a>
         </h1>
 
         <div class="buttons">
@@ -92,8 +92,8 @@
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 21:30:55">
-                                2026-12-17 21:30:55                            </time>
+                            <time datetime="2026-12-17 22:22:20">
+                                2026-12-17 22:22:20                            </time>
                         </p>
                     
                                     </div>
@@ -104,24 +104,37 @@
 <div class="error">
 
             
-            
+        
+        
+        
+        
+        
+                    <p>
+                See
+                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
+                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
+                </a>
+                for description of the curl error code.
+            </p>
+        
+    
     <h2>Details</h2>
 
     <div style="margin-bottom: 15px">
         <div class="error-type">
-            <strong>Type:</strong> ErrorException        </div>
+            <strong>Type:</strong> HttpException        </div>
 
         <div>
             <strong>Code:</strong> 0        </div>
 
         <div class="error-message">
-            <strong>Message:</strong> iconv(): Detected an illegal character in input string        </div>
+            <strong>Message:</strong> cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.developpez.com/index/rss        </div>
 
         <div>
-            <strong>File:</strong> bridges/DeveloppezDotComBridge.php        </div>
+            <strong>File:</strong> lib/http.php        </div>
 
         <div>
-            <strong>Line:</strong> 310        </div>
+            <strong>Line:</strong> 192        </div>
     </div>
 
     <h2>Trace</h2>
@@ -181,22 +194,13 @@
             #17 bridges/DeveloppezDotComBridge.php(172): FeedExpander-&gt;collectExpandableDatas()        </code>
         <br>
             <code>
-            #18 lib/FeedExpander.php(38): DeveloppezDotComBridge-&gt;parseItem()        </code>
+            #18 lib/FeedExpander.php(21): getContents()        </code>
         <br>
             <code>
-            #19 bridges/DeveloppezDotComBridge.php(193): DeveloppezDotComBridge-&gt;extractFullText()        </code>
+            #19 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
         <br>
             <code>
-            #20 bridges/DeveloppezDotComBridge.php(278): DeveloppezDotComBridge-&gt;decodeParagraph()        </code>
-        <br>
-            <code>
-            #21 bridges/DeveloppezDotComBridge.php(310): iconv()        </code>
-        <br>
-            <code>
-            #22 (): {closure}()        </code>
-        <br>
-            <code>
-            #23 bridges/DeveloppezDotComBridge.php(310)        </code>
+            #20 lib/http.php(192)        </code>
         <br>
     
     <br>
@@ -207,7 +211,7 @@
         <strong>Query:</strong> action=display&amp;bridge=DeveloppezDotComBridge&amp;domain=www&amp;format=Html    </div>
 
     <div>
-        <strong>Version:</strong> 2025-08-05 (git.master.34d31e7)    </div>
+        <strong>Version:</strong> 2025-08-05 (git.master.a460bc9)    </div>
 
     <div>
         <strong>OS:</strong> Linux    </div>
@@ -221,11 +225,11 @@
 </div>
 
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Flux+g%C3%A9n%C3%A9ral+Developpez.com" title="Opens GitHub to search for similar issues">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Developpez.com+Actus+%28FR%29" title="Opens GitHub to search for similar issues">
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Flux+g%C3%A9n%C3%A9ral+Developpez.com+failed+with%3A+iconv%28%29%3A+Detected+an+illegal+character+in+input+string&body=%60%60%60%0AErrorException%3A+iconv%28%29%3A+Detected+an+illegal+character+in+input+string+in+bridges%2FDeveloppezDotComBridge.php+line+310%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+DeveloppezDotComBridge-%3EcollectData%28%29%0Abridges%2FDeveloppezDotComBridge.php%28172%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2838%29%3A+DeveloppezDotComBridge-%3EparseItem%28%29%0Abridges%2FDeveloppezDotComBridge.php%28193%29%3A+DeveloppezDotComBridge-%3EextractFullText%28%29%0Abridges%2FDeveloppezDotComBridge.php%28278%29%3A+DeveloppezDotComBridge-%3EdecodeParagraph%28%29%0Abridges%2FDeveloppezDotComBridge.php%28310%29%3A+iconv%28%29%0A%28%29%3A+%7Bclosure%7D%28%29%0Abridges%2FDeveloppezDotComBridge.php%28310%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDeveloppezDotComBridge%26domain%3Dwww%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.34d31e7%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Binnette&labels=Bridge-Broken&assignee=B" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Developpez.com+Actus+%28FR%29+failed+with%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.developpez.com%2Findex%2Frss&body=%60%60%60%0AHttpException%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.developpez.com%2Findex%2Frss+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+DeveloppezDotComBridge-%3EcollectData%28%29%0Abridges%2FDeveloppezDotComBridge.php%28172%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2821%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDeveloppezDotComBridge%26domain%3Dwww%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.a460bc9%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Binnette&labels=Bridge-Broken&assignee=B" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 
