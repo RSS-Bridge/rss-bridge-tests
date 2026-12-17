@@ -86,621 +86,152 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/11"
-                    >Dragon Ball Super: Beerus: Episode 11</a>
+                        href="http://localhost:3001/?action=display&amp;bridge=KitsuBridge&amp;context=Episodes+from+all+shows&amp;format=Html"
+                    >Bridge returned error 0! (20804)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-09-28 09:58:14">
-                                2026-09-28 09:58:14                            </time>
+                            <time datetime="2026-12-17 20:06:54">
+                                2026-12-17 20:06:54                            </time>
                         </p>
                     
-                                            <p class="author">
-                            by: Climax &#039;F&#039;                        </p>
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    Climax 'F'<br/><br/>Airdate: 2026-12-20                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/10"
-                    >Dragon Ball Super: Beerus: Episode 10</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-09-28 09:58:14">
-                                2026-09-28 09:58:14                            </time>
-                        </p>
                     
-                                            <p class="author">
-                            by: Gold &#039;F&#039;                        </p>
-                                    </div>
+<div class="error">
+
+            
+        
+        
+        
+        
+        
+                    <p>
+                See
+                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
+                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
+                </a>
+                for description of the curl error code.
+            </p>
+        
+    
+    <h2>Details</h2>
+
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> HttpException        </div>
+
+        <div>
+            <strong>Code:</strong> 0        </div>
+
+        <div class="error-message">
+            <strong>Message:</strong> cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://kitsu.io/api/edge/episodes?filter[mediaType]=Anime&amp;sort=-airdate&amp;include=media&amp;page[limit]=20        </div>
+
+        <div>
+            <strong>File:</strong> lib/http.php        </div>
+
+        <div>
+            <strong>Line:</strong> 192        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(68): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(82): KitsuBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/KitsuBridge.php(75): getContents()        </code>
+        <br>
+            <code>
+            #18 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
+        <br>
+            <code>
+            #19 lib/http.php(192)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Gold 'F'<br/><br/>Thanks to his training, Goku transforms into "Super Saiyan God Super Saiyan." However, even when facing the power of a god, Frieza's eerie smile never fades as he transforms into his further evolved, ultimate form!
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=KitsuBridge&amp;context=Episodes from all shows&amp;format=Html    </div>
 
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-12-13                </div>
+    <div>
+        <strong>Version:</strong> 2025-08-05    </div>
 
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/409176/thumbnail/e09b06af50171d84b6f17ff5adbc8e85.jpg" rel="noopener noreferrer nofollow">
-                                    e09b06af50171d84b6f17ff5adbc8e85.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/9"
-                    >Dragon Ball Super: Beerus: Episode 9</a>
-                </h2>
+    <div>
+        <strong>OS:</strong> Linux    </div>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-09-28 09:58:14">
-                                2026-09-28 09:58:14                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Clash &#039;F&#039;                        </p>
-                                    </div>
+    <div>
+        <strong>PHP:</strong> 8.2.37    </div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Clash 'F'<br/><br/>Sensing Gohan's desperate burst of Ki, Goku and Vegeta return to Earth! Seeing his target for revenge, Frieza unleashes an overwhelming power that blows away even his own men. At last, the fated battle begins!
+    <br>
 
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-12-06                </div>
+    <a href="/">Go back</a>
+</div>
 
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/409175/thumbnail/2b455bd00b06c44c950f1d262cc24de2.jpg" rel="noopener noreferrer nofollow">
-                                    2b455bd00b06c44c950f1d262cc24de2.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/8"
-                    >Dragon Ball Super: Beerus: Episode 8</a>
-                </h2>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-09-28 09:58:14">
-                                2026-09-28 09:58:14                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Revenge &#039;F&#039;                        </p>
-                                    </div>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Kitsu+Episode+Updates" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Revenge 'F'<br/><br/>Frieza, once called the Emperor of the Universe, has been resurrected! He burns for revenge against Goku, while the warriors of Earth learn of Frieza's return and prepare to stand against this unparalleled threat.
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Kitsu+Episode+Updates+failed+with%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fkitsu.io%2Fapi%2Fedge%2Fepisodes%3Ffilter%5BmediaType%5D%3DAnime%26sort%3D-airdate%26include%3Dmedia%26page%5Blimit%5D%3D20&body=%60%60%60%0AHttpException%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fkitsu.io%2Fapi%2Fedge%2Fepisodes%3Ffilter%5BmediaType%5D%3DAnime%26sort%3D-airdate%26include%3Dmedia%26page%5Blimit%5D%3D20+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+KitsuBridge-%3EcollectData%28%29%0Abridges%2FKitsuBridge.php%2875%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DKitsuBridge%26context%3DEpisodes%2Bfrom%2Ball%2Bshows%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40No+maintainer&labels=Bridge-Broken&assignee=N" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
 
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-29                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/409174/thumbnail/7963111aee1e30def9fa3d9dc65649dd.jpg" rel="noopener noreferrer nofollow">
-                                    7963111aee1e30def9fa3d9dc65649dd.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/7"
-                    >Dragon Ball Super: Beerus: Episode 7</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-09-28 09:58:14">
-                                2026-09-28 09:58:14                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Resurrection &#039;F&#039;                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Resurrection 'F'<br/><br/>Though Earth was spared from Beerus's destruction thanks to Goku's efforts, a new threat approaches...! The remnants of the Frieza Force head to Earth in search of the Dragon Balls for one purpose... to resurrect Frieza!
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-22                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/409173/thumbnail/2d18a2ef4f6af947d01389da378133a9.jpg" rel="noopener noreferrer nofollow">
-                                    2d18a2ef4f6af947d01389da378133a9.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/kagurabachi/episodes/1"
-                    >Kagurabachi: Episode 1</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-27 12:27:42">
-                                2026-04-27 12:27:42                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: A Blade That Cuts Clean                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    A Blade That Cuts Clean<br/><br/>Airdate: 2027-04-30                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/steel-ball-run-jojo-no-kimyou-na-bouken/episodes/12"
-                    >Steel Ball Run: JoJo no Kimyou na Bouken: Episode 12</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-03-19 14:14:36">
-                                2026-03-19 14:14:36                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Third Stage Finish Line: Cañon City                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Third Stage Finish Line: Cañon City<br/><br/>With Cañon City ahead, the 3rd STAGE hits its climax. Gyro risks a lake crossing despite Johnny's warnings. Diego follows, and a fierce dead heat erupts.
-
-(Source: Netflix)<br/><br/>Airdate: 2026-12-04                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/396019/thumbnail/11aee74f9a21893ec048f23aec452da2.jpg" rel="noopener noreferrer nofollow">
-                                    11aee74f9a21893ec048f23aec452da2.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/steel-ball-run-jojo-no-kimyou-na-bouken/episodes/11"
-                    >Steel Ball Run: JoJo no Kimyou na Bouken: Episode 11</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-03-19 14:14:36">
-                                2026-03-19 14:14:36                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Frightening Monsters, Part 3                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Frightening Monsters, Part 3<br/><br/>Amid the battle, Dr. Ferdinand reveals himself as the true force behind the dinosaurs. Johnny and Gyro claim the eyes Corpse Part — but Diego seizes half.
-
-(Source: Netflix)<br/><br/>Airdate: 2026-11-27                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/396018/thumbnail/baef84caf68d9fece5282686afc45a0b.jpg" rel="noopener noreferrer nofollow">
-                                    baef84caf68d9fece5282686afc45a0b.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/6"
-                    >Dragon Ball Super: Beerus: Episode 6</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-01-25 15:31:42">
-                                2026-01-25 15:31:42                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Battle of Gods                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Battle of Gods<br/><br/>In the "Battle of Gods" between the Super Saiyan God and the God of Destruction, Goku loses his god powers. Against Beerus and his overwhelming strength, Goku faces absolute peril! How will this ultimate battle over Earth's fate end...?!
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-15                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/393374/thumbnail/7c8d835c80beec0610389dabb3539ca1.jpg" rel="noopener noreferrer nofollow">
-                                    7c8d835c80beec0610389dabb3539ca1.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/dragon-ball-super-beerus/episodes/5"
-                    >Dragon Ball Super: Beerus: Episode 5</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-01-25 15:31:42">
-                                2026-01-25 15:31:42                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: The God of Destruction and Son Goku                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    The God of Destruction and Son Goku<br/><br/>With everyone's help, Goku transforms into a "Super Saiyan God"! With Earth's fate on the line, the fierce battle between Goku, with his unknown god powers, and the God of Destruction Beerus begins!
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-08                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/393373/thumbnail/ca125efbe6e4b8226a3a0366090c7272.jpg" rel="noopener noreferrer nofollow">
-                                    ca125efbe6e4b8226a3a0366090c7272.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/13"
-                    >Black Clover 2nd Season: Episode 13</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Final Declaration                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Final Declaration<br/><br/>Airdate: 2026-12-26                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/12"
-                    >Black Clover 2nd Season: Episode 12</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: The King of the Devils and the Boys with No Magic                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    The King of the Devils and the Boys with No Magic<br/><br/>Airdate: 2026-12-19                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384955/thumbnail/a57ab5a28e7a6a6ee921dbdfc0fecd22.jpg" rel="noopener noreferrer nofollow">
-                                    a57ab5a28e7a6a6ee921dbdfc0fecd22.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/11"
-                    >Black Clover 2nd Season: Episode 11</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Partner                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Partner<br/><br/>Asta and Magic Knights Squad captains battle against Lucifero.
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-12-12                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384954/thumbnail/f25530990de74cdfc6934d4df7f4e92d.jpg" rel="noopener noreferrer nofollow">
-                                    f25530990de74cdfc6934d4df7f4e92d.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/10"
-                    >Black Clover 2nd Season: Episode 10</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Slash of the Unchosen                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Slash of the Unchosen<br/><br/>The gate to the second level of the underworld opens.
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-12-05                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384953/thumbnail/4afcdbb9d9a27b81b54a55947d857d79.jpg" rel="noopener noreferrer nofollow">
-                                    4afcdbb9d9a27b81b54a55947d857d79.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/9"
-                    >Black Clover 2nd Season: Episode 9</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Yuno Grinberryall                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Yuno Grinberryall<br/><br/>Yuno finishes his battle with Zenon.
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-28                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384952/thumbnail/2d3d414afae95df75da2c8e04b1e1150.jpg" rel="noopener noreferrer nofollow">
-                                    2d3d414afae95df75da2c8e04b1e1150.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/8"
-                    >Black Clover 2nd Season: Episode 8</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: The Devil&#039;s Heart                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    The Devil's Heart<br/><br/>Yuno and Langris face off against Zenon, and Zenon recalls his past.
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-21                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384951/thumbnail/2a4aa89363775bd861ff2a3bc80420dc.jpg" rel="noopener noreferrer nofollow">
-                                    2a4aa89363775bd861ff2a3bc80420dc.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/Black-Clover-Season-2/episodes/7"
-                    >Black Clover 2nd Season: Episode 7</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-07-06 10:02:19">
-                                2025-07-06 10:02:19                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Beyond Tenacity                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Beyond Tenacity<br/><br/>Noelle and Nozel finally face off against Megicula and try to avenge their mother.
-
-(Source: Crunchyroll)<br/><br/>Airdate: 2026-11-14                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/384950/thumbnail/3f3b4b8132824b50654078fdcf1a3e2c.jpg" rel="noopener noreferrer nofollow">
-                                    3f3b4b8132824b50654078fdcf1a3e2c.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/steel-ball-run-jojo-no-kimyou-na-bouken/episodes/10"
-                    >Steel Ball Run: JoJo no Kimyou na Bouken: Episode 10</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-04-18 13:04:37">
-                                2025-04-18 13:04:37                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Frightening Monsters, Part 2                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Frightening Monsters, Part 2<br/><br/>Pursued by dinosaur beasts, Johnny and Gyro uncover clues to the next Corpse Part. Meanwhile, Diego's harsh past and fierce ambition come to light.
-
-(Source: Netflix)<br/><br/>Airdate: 2026-11-20                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/381867/thumbnail/e77e0e3bd3760fb70a256f6b230a5eaf.jpg" rel="noopener noreferrer nofollow">
-                                    e77e0e3bd3760fb70a256f6b230a5eaf.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/steel-ball-run-jojo-no-kimyou-na-bouken/episodes/9"
-                    >Steel Ball Run: JoJo no Kimyou na Bouken: Episode 9</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-04-18 13:04:37">
-                                2025-04-18 13:04:37                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Frightening Monsters, Part 1                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Frightening Monsters, Part 1<br/><br/>In the Rocky Mountains, Johnny and Gyro find an injured Diego — and odd changes in his body. When they shelter in a village, a terrifying threat emerges.
-
-(Source: Netflix)<br/><br/>Airdate: 2026-11-14                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://media.kitsu.app/episode/381866/thumbnail/227546bbaab0b842284490a733d2ea47.jpg" rel="noopener noreferrer nofollow">
-                                    227546bbaab0b842284490a733d2ea47.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://kitsu.io/anime/kero-kero-chime/episodes/14"
-                    >Kero Kero Chime: Episode 14</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2013-02-20 18:23:17">
-                                2013-02-20 18:23:17                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: Great Commotion in the Mushroom Forest!                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Great Commotion in the Mushroom Forest!<br/><br/>Airdate: 2029-06-05                </div>
+<p class="maintainer">
+    No maintainer</p>                </div>
 
                 
                             </section>
