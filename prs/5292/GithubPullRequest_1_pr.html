@@ -86,69 +86,8 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5299"
-                    >[cs] Use @see over @link in docblocks</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 15:42:08">
-                                2026-12-17 15:42:08                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Two docblocks in `lib/html.php`, the only file with such `@link` tags. Only comments change.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `PhpdocNoAliasTagFixer`. ECS is not added to the project.
-                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5298"
-                    >[cs] Add space after ! operator, bridges J-Z and lib</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 15:42:05">
-                                2026-12-17 15:42:05                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    171 files: bridges J-Z, `lib`, `actions`, `formats`, `middlewares`, `tests` and `index.php`. Adds a space after the `!` operator, so the negation is easier to spot:
-
-```diff
--if (!$url) {
-+if (! $url) {
-```
-
-The first half is in a standalone pull-request. The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `NotOperatorWithSuccessorSpaceFixer`.
-                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5297"
-                    >[cs] Add space after ! operator, bridges A-I</a>
+                    >[cs] Add space after ! operator</a>
                 </h2>
 
                 <div class="item-meta">
@@ -163,53 +102,17 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    131 files. Adds a space after the `!` operator, so the negation is easier to spot:
+                    302 files. Adds a space after the `!` operator, so the negation is easier to spot:
 
 ```diff
 -if (!$url) {
 +if (! $url) {
 ```
 
-The second half is in a standalone pull-request. The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
+The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
 
 Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `NotOperatorWithSuccessorSpaceFixer`.
-                </div>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5296"
-                    >[cs] Separate class members by an empty line, bridges J-Z and lib</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 15:41:59">
-                                2026-12-17 15:41:59                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    306 files: bridges J-Z, `formats`, `lib` and `tests`. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
-
-```diff
- const NAME = 'ABC News';
-+
- const URI = 'https://www.abc.net.au';
-+
- const DESCRIPTION = 'Topics of the Australian Broadcasting Corporation';
-```
-
-The first half is in a standalone pull-request. The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `ClassAttributesSeparationFixer`.
                 </div>
 
                 
@@ -219,7 +122,7 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
                     <a
                         class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5295"
-                    >[cs] Separate class members by an empty line, bridges A-I</a>
+                    >[cs] Separate class members by an empty line</a>
                 </h2>
 
                 <div class="item-meta">
@@ -234,7 +137,7 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    260 files. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
+                    566 files. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
 
 ```diff
  const NAME = 'ABC News';
@@ -244,9 +147,10 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
  const DESCRIPTION = 'Topics of the Australian Broadcasting Corporation';
 ```
 
-The second half is in a standalone pull-request. The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
+The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
 
 Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `ClassAttributesSeparationFixer`.
+
                 </div>
 
                 
@@ -356,79 +260,6 @@ Trailing commas are in a standalone pull-request. The code stays the same: I com
 
 Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `arrays` set. `phpcs` and PHPUnit pass. ECS is not added to the project.
                 </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5290"
-                    >[cs] Use === null over is_null() and explicit variables in strings</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:55:01">
-                                2026-12-17 13:55:01                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    176 files, one commit per rule, so the review can go commit by commit:
-
-```diff
--if (!is_null($this->getInput('category'))) {
-+if ($this->getInput('category') !== null) {
-
--if ('all' === $category) {
-+if ($category === 'all') {
-
--$item['uid'] = $item['uri'] . "/$strdate/$chapters";
-+$item['uid'] = $item['uri'] . "/{$strdate}/{$chapters}";
-
--$this -> collectDataBySeries();
-+$this->collectDataBySeries();
-```
-
-Also `$count += 1` to `++$count` and `phpversion()` to `PHP_VERSION`. The behavior stays the same.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `controlStructures` set. `phpcs` and PHPUnit pass. ECS is not added to the project.                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5289"
-                    >[cs] Unify spaces around casts and extra empty lines</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:54:54">
-                                2026-12-17 13:54:54                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    69 files:
-
-- one space after a cast, `(int)$value` to `(int) $value`
-- removes doubled empty lines
-
-Left out, as they go against the style used in the project: `! $value` with a space, and an empty line between all constants. The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `spaces` set, one commit per rule. `phpcs` and PHPUnit pass. ECS is not added to the project.                </div>
 
                 
                             </section>
