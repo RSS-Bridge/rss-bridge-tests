@@ -619,6 +619,166 @@ Maintainer: @sysadminstory                </div>
 
                 
                             </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5098"
+                    >BooruprojectBridge: SSRF via unvalidated 'i' parameter, bypasses intended booru.org-only host restriction</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-20 15:35:12">
+                                2026-09-20 15:35:12                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: router0mail                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    ## Summary
+`BooruprojectBridge` is designed to fetch content only from `*.booru.org` subdomains -- the UI explicitly labels its `i` parameter as "Booru subdomain (subdomain.booru.org)". However, the bridge builds the fetch URL by naive string concatenation of the raw, unvalidated `i` input into the host position, and RSS-Bridge's parameter validator applies **no format restriction** to this field (no `type`, no `pattern`). An attacker can supply a value containing a `/` character to break out of the intended subdomain position and redirect the bridge's server-side HTTP fetch to an arbitrary host of their choosing -- completely bypassing the bridge author's intended `booru.org`-only restriction.
+
+This is not the generic "RSS-Bridge fetches arbitrary sites by design" risk (that applies to bridges that intentionally accept a full URL, e.g. `XPathBridge`, `MoinMoinBridge`); `BooruprojectBridge` explicitly does **not** intend to accept an arbitrary host, only a subdomain label, and that restriction is what's broken.
+
+## Affected Component
+`bridges/BooruprojectBridge.php` (extends `bridges/DanbooruBridge.php`), current `main` branch.
+
+## Root Cause
+```php
+// bridges/BooruprojectBridge.php
+const PARAMETERS = [
+    'global' => [
+        'p' => [ 'name' => 'page', 'defaultValue' => 0, 'type' => 'number' ],
+        't' => [ 'name' => 'tags', 'required' => true, 'exampleValue' => 'tagme', ... ]
+    ],
+    'Booru subdomain (subdomain.booru.org)' => [
+        'i' => [
+            'name' => 'Subdomain',
+            'required' => true,
+            'exampleValue'  => 'rm'
+            // no 'type' -> defaults to 'text'
+            // no 'pattern' -> no format restriction at all
+        ]
+    ]
+];
+...
+protected function getURI()
+{
+    if (!is_null($this->getInput('i'))) {
+        return 'https://' . $this->getInput('i') . '.booru.org/';   // line 63
+    }
+    ...
+}
+```
+
+```php
+// bridges/DanbooruBridge.php
+protected function getFullURI()
+{
+    return $this->getURI()
+    . 'posts?&page=' . $this->getInput('p')
+    . '&tags=' . urlencode($this->getInput('t'));
+}
+public function collectData()
+{
+    $html = getSimpleHTMLDOMCached($this->getFullURI());   // fetches the URL server-side
+    ...
+}
+```
+
+`lib/ParameterValidator.php`'s `validateTextValue()` falls back to bare `filter_var($value)` (no filter constant = no-op passthrough) when no `pattern` is set for a `text`-type parameter -- confirmed via standalone PHP: `filter_var("169.254.169.254/latest/meta-data/")` returns the string unmodified.
+
+Because `i` is concatenated directly before the fixed `.booru.org/` suffix, a `/` in the attacker's input terminates the intended hostname early. Everything after that `/` (including the literal `.booru.org/` suffix and the rest of the query string) becomes part of the **path** on the attacker-chosen host instead of the hostname.
+
+## Proof of Concept (isolated-algorithm-verified)
+```php
+<?php
+$value = "169.254.169.254/latest/meta-data/";
+var_dump(filter_var($value));
+// string(35) "169.254.169.254/latest/meta-data/"   <- passed through unmodified
+
+$uri = 'https://' . $value . '.booru.org/';
+echo $uri . "\n";
+// https://169.254.169.254/latest/meta-data/.booru.org/
+
+$full = $uri . 'index.php?page=post&s=list&pid=0&tags=tagme';
+echo $full . "\n";
+// https://169.254.169.254/latest/meta-data/.booru.org/index.php?page=post&s=list&pid=0&tags=tagme
+```
+
+Resulting live request against an RSS-Bridge instance:
+```
+GET /?action=display&format=Atom&bridge=Booruproject&t=tagme&i=169.254.169.254%2Flatest%2Fmeta-data%2F
+```
+causes the server to issue a GET request to `https://169.254.169.254/latest/meta-data/.booru.org/index.php?...` -- i.e. to the AWS instance-metadata IP, or any other internal/attacker host of the requester's choosing, not to any `*.booru.org` host as the bridge's own parameter label promises.
+
+## Areas checked, confirmed clean (same shape, correctly guarded)
+- `bridges/NewgroundsBridge.php` -- same host-concatenation shape, but `collectData()` runs `preg_match('/^\w+$/', $username)` before use, rejecting `/`. Not exploitable.
+- `GroupBundNaturschutzBridge.php`, `OnVaSortirBridge.php`, `NewOnNetflixBridge.php`, `WebfailBridge.php` -- same shape, but all use `type: list` parameters restricted server-side to a hardcoded `values` array. Not exploitable.
+
+## Possible sibling instance, not separately verified here
+`bridges/CraigslistBridge.php` -- `region` is free-text feeding `'https://' . region . '.craigslist.org/search/'`, structurally identical. Worth checking with the same fix.
+
+## Impact
+An RSS-Bridge operator who whitelists `BooruprojectBridge` -- believing (per the bridge's own UI label) that it can only reach `*.booru.org` -- can be made to issue arbitrary outbound HTTP requests to cloud metadata endpoints (credential theft on AWS/GCP/Azure-hosted instances), internal/private network services, or arbitrary external hosts as a proxy/redirector. Since RSS-Bridge caches and returns fetched content as a feed, response content may also be partially reflected back to the requester.
+
+## Suggested Fix
+Add a `pattern` (e.g. `'pattern' => '[\w-]+'`) to the `i` parameter in `BooruprojectBridge::PARAMETERS`, mirroring the `\w+` validation already used in `NewgroundsBridge`. More generally, any bridge parameter concatenated into a URL's authority/host component before validation should be restricted to `^[\w-]+$` at the parameter-definition level, since `type: text` performs no sanitization by default. Worth auditing all `PARAMETERS` entries used in host-position string concatenation (see `CraigslistBridge.php` noted above).
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/issues/5095"
+                    >403 on ArsTechnica bridge</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-09-17 21:56:45">
+                                2026-09-17 21:56:45                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Zlewness                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    **Describe the bug**
+Details
+Type: HttpException
+Code: 403
+Message: https://arstechnica.com/ai/2026/09/apple-reportedly-building-server-packed-with-m-series-ultra-chips-for-ai/ resulted in 403 Forbidden
+File: lib/http.php
+Line: 34
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to 'https://rss-bridge.org/bridge01/?action=display&bridge=ArsTechnicaBridge&section=index&format=Html'
+2. See error
+
+**Additional context**
+If you change the scraper to impersonate a browser better, with browser headers like a `User-Agent`, and `Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Sec-Fetch-User: ?1` 
+then ArsTechnica allows readers to scrape it without 403.
+                </div>
+
+                
+                            </section>
         
     </div>
  </body>
