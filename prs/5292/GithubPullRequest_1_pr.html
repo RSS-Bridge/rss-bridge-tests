@@ -86,6 +86,43 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5294"
+                    >[cs] Add trailing commas to multiline arrays</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 14:19:02">
+                                2026-12-17 14:19:02                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: TomasVotruba                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    Adds a trailing comma after the last item of multiline arrays in 388 files, nothing else. Adding an item later then changes one line only:
+
+```diff
+ $query = [
+     'website' => 'reuters',
+-    'size' => 30
++    'size' => 30,
+ ];
+```
+
+Split from #5291. The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
+
+Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `TrailingCommaInMultilineFixer`. `phpcs` and PHPUnit pass. ECS is not added to the project.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5293"
                     >[cs] Add space after // in comments</a>
                 </h2>
@@ -138,13 +175,14 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
                     221 files, one commit per rule, so the review can go commit by commit:
 
 - one space around `=>` and `=`, no manual alignment (110 files)
-- `function ()` with a space in closures (70 files)
+- `function ()` and `fn ()` with a space in closures (70 files)
 - `else if` to `elseif`, `<?PHP` to `<?php`
 - indent of comments and nested conditions, one empty line at the end of file
 
 Constants stay without visibility, as `phpcs.xml` excludes that rule. The behavior stays the same.
 
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `psr12` set. `phpcs` and PHPUnit pass. ECS is not added to the project.                </div>
+Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `psr12` set. `phpcs` and PHPUnit pass. ECS is not added to the project.
+                </div>
 
                 
                             </section>
@@ -153,7 +191,7 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
                     <a
                         class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5291"
-                    >[cs] Unify arrays, add trailing commas</a>
+                    >[cs] Unify multiline arrays</a>
                 </h2>
 
                 <div class="item-meta">
@@ -168,22 +206,23 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    422 files, one commit per rule, so the review can go commit by commit:
+                    193 files, one commit per rule, so the review can go commit by commit:
 
-- trailing comma in multiline arrays, so adding an item later changes one line only (388 files)
 - multiline arrays have one item per line with the same indent
 - no spaces inside `[ 'item' ]`
+- no line break around `=>`
 
 ```diff
 -'context' => 'Issues', 'username' => 'Codeberg', 'repo' => 'Community'
 +'context' => 'Issues',
 +'username' => 'Codeberg',
-+'repo' => 'Community',
++'repo' => 'Community'
 ```
 
-The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
+Trailing commas are in a standalone pull-request. The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
 
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `arrays` set. `phpcs` and PHPUnit pass. ECS is not added to the project.                </div>
+Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `arrays` set. `phpcs` and PHPUnit pass. ECS is not added to the project.
+                </div>
 
                 
                             </section>
@@ -358,36 +397,6 @@ I compared both versions on 2275 texts of the kind the bridges read: GitHub rele
 Lists with different markers (`*`, `-`) are now separate lists, and blockquotes split by an empty line are no longer merged. Both match CommonMark.
 
 No warnings or deprecations on PHP 8.2 - 8.5. Parsing takes about twice as long, still under 1 ms per text on average.                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5285"
-                    >[rector] Remove outdated skips</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:28:26">
-                                2026-12-17 13:28:26                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    These skips in `rector.php` are no longer needed, the rules do not change the files anymore:
-
-- `InlineArrayReturnAssignRector` in `InternetArchiveBridge` - fixed in Rector, an array that reads itself is left as it is
-- `RemoveUnusedVariableAssignRector` in `AuctionetBridge` and `TwitterV2Bridge` - no unused assigns left there
-- `RemoveUnusedPrivateMethodParameterRector` in `ReutersBridge` - the parameters are used in the temporarily disabled code, which stays skipped
-
-No bridge code is changed.                </div>
 
                 
                             </section>

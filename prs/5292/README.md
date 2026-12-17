@@ -108,7 +108,7 @@
 | EBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EBay_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ebay.com/sch/i.html?_nkw=atom+rss&_sop=10&_dmd=1 resulted in 403 Forbidden` |
 | EBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EBay_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ebay.com/sch/i.html?_nkw=atom+rss&_sop=10&_dmd=1 resulted in 403 Forbidden` |
 | EZTV | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EZTV_1_current.html) | ✔️ |
-| EZTV | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EZTV_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: No valid EZTV URI available` |
+| EZTV | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EZTV_1_pr.html) | ✔️ |
 | EdfPrices | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EdfPrices_1_current.html) | ✔️ |
 | EdfPrices | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/EdfPrices_1_pr.html) | ✔️ |
 | ElektroARGOS | [1 News and articles (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/ElektroARGOS_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
@@ -367,8 +367,8 @@
 | Spotify | [1 By Spotify URIs (pr)](about:blank) | ❌ `Missing example or default value for parameter "clientid"`<br>❌ `Missing example or default value for parameter "clientsecret"` |
 | Spotify | [2 By Spotify Search (current)](about:blank) | ❌ `Missing example or default value for parameter "clientid"`<br>❌ `Missing example or default value for parameter "clientsecret"` |
 | Spotify | [2 By Spotify Search (pr)](about:blank) | ❌ `Missing example or default value for parameter "clientid"`<br>❌ `Missing example or default value for parameter "clientsecret"` |
-| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/StockFilings_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to parse xml from https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000002488&amp;type=&amp;dateb=&amp;owner=exclude&amp;start=0&amp;count=40&amp;output=atom: Exception: Unable to parse xml: Specification mandates va...` |
-| StockFilings | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/StockFilings_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.sec.gov/cgi-bin/browse-edgar?owner=exclude&action=getcompany&CIK=AMD` |
+| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/StockFilings_1_current.html) | ✔️ |
+| StockFilings | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/StockFilings_1_pr.html) | ✔️ |
 | SubstackProfile | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/SubstackProfile_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | SubstackProfile | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/SubstackProfile_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | TCBScans | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TCBScans_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error SSL certificate problem: unable to get local issuer certificate: 60 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tcbscans.me/mangas/1/ace-novel-manga-adaptation` |
@@ -390,7 +390,7 @@
 | Ticketio | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Ticketio_1_current.html) | ❌ `Bridge returned error 302! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://LOCATION.ticket.io resulted in 302 Found` |
 | Ticketio | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Ticketio_1_pr.html) | ❌ `Bridge returned error 302! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://LOCATION.ticket.io resulted in 302 Found` |
 | TikTok | [1 By user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TikTok_1_current.html) | ✔️ |
-| TikTok | [1 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TikTok_1_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.tiktok.com/embed/@tiktok resulted in 429 Too Many Requests` |
+| TikTok | [1 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TikTok_1_pr.html) | ✔️ |
 | TldrTech | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TldrTech_1_current.html) | ✔️ |
 | TldrTech | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TldrTech_1_pr.html) | ✔️ |
 | TriabolosNews | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/TriabolosNews_1_current.html) | ✔️ |
@@ -422,9 +422,9 @@
 | Vk2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Vk2_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: access_token` |
 | Vk2 | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Vk2_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: access_token` |
 | VkVideo | [1 Channel (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: TypeError`<br>❌ `Message: str_ends_with(): Argument #1 ($haystack) must be of type string, array given` |
-| VkVideo | [1 Channel (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://vkvideo.ru/@thoisoi` |
+| VkVideo | [1 Channel (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: TypeError`<br>❌ `Message: str_ends_with(): Argument #1 ($haystack) must be of type string, array given` |
 | VkVideo | [2 Playlist (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_2_current.html) | ✔️ |
-| VkVideo | [2 Playlist (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_2_pr.html) | ✔️ |
+| VkVideo | [2 Playlist (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/VkVideo_2_pr.html) | ❌ `Bridge returned error 500! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find video data on the page` |
 | WhatsAppBlog | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/WhatsAppBlog_1_current.html) | ✔️ |
 | WhatsAppBlog | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/WhatsAppBlog_1_pr.html) | ✔️ |
 | WordPressPluginUpdate | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/WordPressPluginUpdate_1_current.html) | ✔️ |
@@ -449,9 +449,9 @@
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Youtube_5_pr.html) | ✔️ |
 | ZDFMediathek | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/ZDFMediathek_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
 | ZDFMediathek | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/ZDFMediathek_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
-| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/news/2026-12/17/polizeischuesse-in-waiblingen-identitaet-des-opfers-bekannt resulted in 403 Forbidden` |
-| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/news/2026-12/17/polizeischuesse-in-waiblingen-identitaet-des-opfers-bekannt resulted in 403 Forbidden` |
+| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/news/2026-12/17/toter-wolf-belegt-erneuten-nachwuchs-im-greifensteiner-rudel resulted in 403 Forbidden` |
+| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/video/2026-12/hope-for-britain-premier-burnham-plant-neustart-mit-zehnjahresplan resulted in 403 Forbidden` |
 | Zonebourse | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zonebourse_1_current.html) | ❌ `Bridge returned error 500! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to retrieve news content` |
 | Zonebourse | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5292/Zonebourse_1_pr.html) | ❌ `Bridge returned error 500! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to retrieve news content` |
 
-*last change: Thursday 2026-12-17 13:56:05*
+*last change: Thursday 2026-12-17 14:54:35*

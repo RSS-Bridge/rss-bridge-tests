@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
     <meta name="description" content="RSS-Bridge" />
-    <title>Видео на стене</title>
+    <title>VK Video</title>
     <link href="static/style.css?2023-03-24" rel="stylesheet">
     <link rel="icon" type="image/png" href="static/favicon.png">
 
@@ -51,7 +51,7 @@
     <div class="container">
 
         <h1 class="pagetitle">
-            <a href="https://vkvideo.ru/playlist/-142758151_-4" target="_blank">Видео на стене</a>
+            <a href="https://vkvideo.ru/playlist/-142758151_-4" target="_blank">VK Video</a>
         </h1>
 
         <div class="buttons">
@@ -86,725 +86,137 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241261"
-                    >Видео от Космос просто</a>
+                        href="http://localhost:3001/?action=display&amp;bridge=VkVideoBridge&amp;context=Playlist&amp;p=-142758151_-4&amp;format=Html"
+                    >Bridge returned error 500! (20804)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-01 07:11:56">
-                                2026-12-01 07:11:56                            </time>
+                            <time datetime="2026-12-17 15:00:47">
+                                2026-12-17 15:00:47                            </time>
                         </p>
                     
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241261"><img src="https://iv.okcdn.ru/getVideoPreview?id=21416178354813&amp;idx=3&amp;type=39&amp;tkn=Dm2r2gYyKDjJxdn14zNcfB1SStQ&amp;fn=vid_u&amp;scl=4"></a></p><p>Duration: 0:02</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=21416178354813&amp;idx=3&amp;type=39&amp;tkn=Dm2r2gYyKDjJxdn14zNcfB1SStQ&amp;fn=vid_u&amp;scl=4" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=21416178354813&amp;idx=3&amp;type=39&amp;tkn=Dm2r2gYyKDjJxdn14zNcfB1SStQ&amp;fn=vid_u&amp;scl=4                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241246"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-11-13 07:57:23">
-                                2026-11-13 07:57:23                            </time>
-                        </p>
                     
-                                    </div>
+<div class="error">
+
+            
+            
+    <h2>Details</h2>
+
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> Exception        </div>
+
+        <div>
+            <strong>Code:</strong> 500        </div>
+
+        <div class="error-message">
+            <strong>Message:</strong> Could not find video data on the page        </div>
+
+        <div>
+            <strong>File:</strong> lib/utils.php        </div>
+
+        <div>
+            <strong>Line:</strong> 270        </div>
+    </div>
+
+    <h2>Trace</h2>
+
+            <code>
+            #0 index.php(68): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(82): VkVideoBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/VkVideoBridge.php(76): throwServerException()        </code>
+        <br>
+            <code>
+            #18 lib/utils.php(270)        </code>
+        <br>
+    
+    <br>
+
+    <h2>Context</h2>
+
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=VkVideoBridge&amp;context=Playlist&amp;p=-142758151_-4&amp;format=Html    </div>
+
+    <div>
+        <strong>Version:</strong> 2025-08-05    </div>
+
+    <div>
+        <strong>OS:</strong> Linux    </div>
+
+    <div>
+        <strong>PHP:</strong> 8.2.36    </div>
+
+    <br>
+
+    <a href="/">Go back</a>
+</div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241246"><img src="https://iv.okcdn.ru/getVideoPreview?id=21372321860158&amp;idx=0&amp;type=39&amp;tkn=lpGFMD2qBNJDNDnhOVKerqrJDdk&amp;fn=vid_u&amp;scl=4"></a></p><p>Duration: 0:23</p>                </div>
 
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=21372321860158&amp;idx=0&amp;type=39&amp;tkn=lpGFMD2qBNJDNDnhOVKerqrJDdk&amp;fn=vid_u&amp;scl=4" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=21372321860158&amp;idx=0&amp;type=39&amp;tkn=lpGFMD2qBNJDNDnhOVKerqrJDdk&amp;fn=vid_u&amp;scl=4                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241203"
-                    >Видео от Космос просто</a>
-                </h2>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+VK+Video" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-09-14 08:51:39">
-                                2026-09-14 08:51:39                            </time>
-                        </p>
-                    
-                                    </div>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=VK+Video+failed+with%3A+Could+not+find+video+data+on+the+page&body=%60%60%60%0AException%3A+Could+not+find+video+data+on+the+page+in+lib%2Futils.php+line+270%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+VkVideoBridge-%3EcollectData%28%29%0Abridges%2FVkVideoBridge.php%2876%29%3A+throwServerException%28%29%0Alib%2Futils.php%28270%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DVkVideoBridge%26context%3DPlaylist%26p%3D-142758151_-4%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40anlar&labels=Bridge-Broken&assignee=a" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241203"><img src="https://iv.okcdn.ru/getVideoPreview?id=18481027156727&amp;idx=1&amp;type=39&amp;tkn=IOMMclA1WXbVDwRluAHVfSeEKCU&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 4:15</p>                </div>
+<p class="maintainer">
+    anlar</p>                </div>
 
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=18481027156727&amp;idx=1&amp;type=39&amp;tkn=IOMMclA1WXbVDwRluAHVfSeEKCU&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=18481027156727&amp;idx=1&amp;type=39&amp;tkn=IOMMclA1WXbVDwRluAHVfSeEKCU&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241194"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-08-18 07:55:28">
-                                2026-08-18 07:55:28                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241194"><img src="https://iv.okcdn.ru/getVideoPreview?id=18778715458299&amp;idx=2&amp;type=39&amp;tkn=Jb5CFz1lPdgqjf2RmlUNNAxZYPE&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 0:05</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=18778715458299&amp;idx=2&amp;type=39&amp;tkn=Jb5CFz1lPdgqjf2RmlUNNAxZYPE&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=18778715458299&amp;idx=2&amp;type=39&amp;tkn=Jb5CFz1lPdgqjf2RmlUNNAxZYPE&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241193"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-08-17 10:31:09">
-                                2026-08-17 10:31:09                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241193"><img src="https://iv.okcdn.ru/getVideoPreview?id=17176317856496&amp;idx=1&amp;type=39&amp;tkn=5m5zXjs9lF372S1378pP4WF_mOs&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 0:46</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=17176317856496&amp;idx=1&amp;type=39&amp;tkn=5m5zXjs9lF372S1378pP4WF_mOs&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=17176317856496&amp;idx=1&amp;type=39&amp;tkn=5m5zXjs9lF372S1378pP4WF_mOs&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241188"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-08-11 08:08:34">
-                                2026-08-11 08:08:34                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241188"><img src="https://iv.okcdn.ru/getVideoPreview?id=18015716838008&amp;idx=3&amp;type=39&amp;tkn=OsRpJnCAzNkjOCjfIdmPKg3sJqU&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 0:37</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=18015716838008&amp;idx=3&amp;type=39&amp;tkn=OsRpJnCAzNkjOCjfIdmPKg3sJqU&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=18015716838008&amp;idx=3&amp;type=39&amp;tkn=OsRpJnCAzNkjOCjfIdmPKg3sJqU&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241182"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-08-05 07:21:59">
-                                2026-08-05 07:21:59                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241182"><img src="https://iv.okcdn.ru/getVideoPreview?id=17050033981997&amp;idx=1&amp;type=39&amp;tkn=tuXfVg3OaKYfUe2CRhsRoOREa0Q&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 0:51</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=17050033981997&amp;idx=1&amp;type=39&amp;tkn=tuXfVg3OaKYfUe2CRhsRoOREa0Q&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=17050033981997&amp;idx=1&amp;type=39&amp;tkn=tuXfVg3OaKYfUe2CRhsRoOREa0Q&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241180"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-07-25 08:53:16">
-                                2026-07-25 08:53:16                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241180"><img src="https://iv.okcdn.ru/getVideoPreview?id=18005865597440&amp;idx=1&amp;type=39&amp;tkn=44j7kbcpghzzmhA6-t6i0ZfnHEA&amp;fn=vid_u&amp;scl=0"></a></p><p>Duration: 3:23</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=18005865597440&amp;idx=1&amp;type=39&amp;tkn=44j7kbcpghzzmhA6-t6i0ZfnHEA&amp;fn=vid_u&amp;scl=0" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=18005865597440&amp;idx=1&amp;type=39&amp;tkn=44j7kbcpghzzmhA6-t6i0ZfnHEA&amp;fn=vid_u&amp;scl=0                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241081"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-15 06:17:13">
-                                2026-04-15 06:17:13                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241081"><img src="https://iv.okcdn.ru/getVideoPreview?id=14592573049349&amp;idx=2&amp;type=39&amp;tkn=eJzPbEQ-6kUVCSpm3mgTxqGVxGc&amp;fn=vid_u"></a></p><p>Duration: 0:26</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=14592573049349&amp;idx=2&amp;type=39&amp;tkn=eJzPbEQ-6kUVCSpm3mgTxqGVxGc&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=14592573049349&amp;idx=2&amp;type=39&amp;tkn=eJzPbEQ-6kUVCSpm3mgTxqGVxGc&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241079"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-14 07:30:04">
-                                2026-04-14 07:30:04                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241079"><img src="https://iv.okcdn.ru/getVideoPreview?id=14179961539289&amp;idx=0&amp;type=39&amp;tkn=2osaW_fEgQ2md2mOr6lQtXrkhTw&amp;fn=vid_u"></a></p><p>Duration: 1:09</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=14179961539289&amp;idx=0&amp;type=39&amp;tkn=2osaW_fEgQ2md2mOr6lQtXrkhTw&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=14179961539289&amp;idx=0&amp;type=39&amp;tkn=2osaW_fEgQ2md2mOr6lQtXrkhTw&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241052"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-07 06:48:54">
-                                2026-04-07 06:48:54                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241052"><img src="https://iv.okcdn.ru/getVideoPreview?id=14089471265375&amp;idx=1&amp;type=39&amp;tkn=dM6YJgxMv10ZLG0lAry1XvtgQnw&amp;fn=vid_u"></a></p><p>Duration: 1:07</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=14089471265375&amp;idx=1&amp;type=39&amp;tkn=dM6YJgxMv10ZLG0lAry1XvtgQnw&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=14089471265375&amp;idx=1&amp;type=39&amp;tkn=dM6YJgxMv10ZLG0lAry1XvtgQnw&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241047"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-06 08:04:16">
-                                2026-04-06 08:04:16                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241047"><img src="https://iv.okcdn.ru/getVideoPreview?id=13466992904938&amp;idx=2&amp;type=39&amp;tkn=BPuCx9D8e8-cKUFWhWrXA3rKAFw&amp;fn=vid_u"></a></p><p>Duration: 0:13</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=13466992904938&amp;idx=2&amp;type=39&amp;tkn=BPuCx9D8e8-cKUFWhWrXA3rKAFw&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=13466992904938&amp;idx=2&amp;type=39&amp;tkn=BPuCx9D8e8-cKUFWhWrXA3rKAFw&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241046"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-06 06:51:26">
-                                2026-04-06 06:51:26                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241046"><img src="https://iv.okcdn.ru/getVideoPreview?id=13557859420889&amp;idx=3&amp;type=39&amp;tkn=jUXHA0LjIoGp1h-b1NLSgm9ziSM&amp;fn=vid_u"></a></p><p>Duration: 0:22</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=13557859420889&amp;idx=3&amp;type=39&amp;tkn=jUXHA0LjIoGp1h-b1NLSgm9ziSM&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=13557859420889&amp;idx=3&amp;type=39&amp;tkn=jUXHA0LjIoGp1h-b1NLSgm9ziSM&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241045"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-05 20:51:02">
-                                2026-04-05 20:51:02                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241045"><img src="https://iv.okcdn.ru/getVideoPreview?id=13758830414397&amp;idx=2&amp;type=39&amp;tkn=dHb9tJ0HtLLPxJCGvHFC-u9PlhI&amp;fn=vid_u"></a></p><p>Duration: 2:13</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=13758830414397&amp;idx=2&amp;type=39&amp;tkn=dHb9tJ0HtLLPxJCGvHFC-u9PlhI&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=13758830414397&amp;idx=2&amp;type=39&amp;tkn=dHb9tJ0HtLLPxJCGvHFC-u9PlhI&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241036"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-04-01 23:01:10">
-                                2026-04-01 23:01:10                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241036"><img src="https://iv.okcdn.ru/getVideoPreview?id=13641328560738&amp;idx=0&amp;type=39&amp;tkn=na2dKR7KtG_3m3Xu6DOoW1E5k_c&amp;fn=vid_u"></a></p><p>Duration: 4:23</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=13641328560738&amp;idx=0&amp;type=39&amp;tkn=na2dKR7KtG_3m3Xu6DOoW1E5k_c&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=13641328560738&amp;idx=0&amp;type=39&amp;tkn=na2dKR7KtG_3m3Xu6DOoW1E5k_c&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241028"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-03-25 19:02:35">
-                                2026-03-25 19:02:35                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241028"><img src="https://iv.okcdn.ru/getVideoPreview?id=12398421019340&amp;idx=2&amp;type=39&amp;tkn=caNt6qQrUxm1zaDVjPm7N4Kbmzg&amp;fn=vid_u"></a></p><p>Duration: 0:33</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=12398421019340&amp;idx=2&amp;type=39&amp;tkn=caNt6qQrUxm1zaDVjPm7N4Kbmzg&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=12398421019340&amp;idx=2&amp;type=39&amp;tkn=caNt6qQrUxm1zaDVjPm7N4Kbmzg&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241012"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-03-14 08:48:26">
-                                2026-03-14 08:48:26                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241012"><img src="https://iv.okcdn.ru/getVideoPreview?id=12123556219594&amp;idx=8&amp;type=39&amp;tkn=1XfCozVtAn7ufF0VtLoduEUiRAs&amp;fn=vid_u"></a></p><p>Duration: 0:20</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=12123556219594&amp;idx=8&amp;type=39&amp;tkn=1XfCozVtAn7ufF0VtLoduEUiRAs&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=12123556219594&amp;idx=8&amp;type=39&amp;tkn=1XfCozVtAn7ufF0VtLoduEUiRAs&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456241011"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-03-14 08:48:26">
-                                2026-03-14 08:48:26                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456241011"><img src="https://iv.okcdn.ru/getVideoPreview?id=11906826308239&amp;idx=9&amp;type=39&amp;tkn=-NWrg509-1JUmwQOvLQApSES2eQ&amp;fn=vid_u"></a></p><p>Duration: 0:10</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=11906826308239&amp;idx=9&amp;type=39&amp;tkn=-NWrg509-1JUmwQOvLQApSES2eQ&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=11906826308239&amp;idx=9&amp;type=39&amp;tkn=-NWrg509-1JUmwQOvLQApSES2eQ&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240997"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-02-20 10:50:46">
-                                2026-02-20 10:50:46                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240997"><img src="https://iv.okcdn.ru/getVideoPreview?id=11237994727956&amp;idx=14&amp;type=39&amp;tkn=SEtVpKDpW-mezeX4RfUw9sBlM5g&amp;fn=vid_u"></a></p><p>Duration: 0:22</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=11237994727956&amp;idx=14&amp;type=39&amp;tkn=SEtVpKDpW-mezeX4RfUw9sBlM5g&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=11237994727956&amp;idx=14&amp;type=39&amp;tkn=SEtVpKDpW-mezeX4RfUw9sBlM5g&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240992"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-02-18 12:14:48">
-                                2026-02-18 12:14:48                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240992"><img src="https://iv.okcdn.ru/getVideoPreview?id=11305606908541&amp;idx=11&amp;type=39&amp;tkn=Mlaw7QKtJCD7YsvXtO3iYIu8bPU&amp;fn=vid_u"></a></p><p>Duration: 0:52</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=11305606908541&amp;idx=11&amp;type=39&amp;tkn=Mlaw7QKtJCD7YsvXtO3iYIu8bPU&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=11305606908541&amp;idx=11&amp;type=39&amp;tkn=Mlaw7QKtJCD7YsvXtO3iYIu8bPU&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240987"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-02-10 08:43:19">
-                                2026-02-10 08:43:19                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240987"><img src="https://iv.okcdn.ru/getVideoPreview?id=10899290786510&amp;idx=12&amp;type=39&amp;tkn=Q1LTeoNQidFayZsd8h5gXmoBAps&amp;fn=vid_u"></a></p><p>Duration: 1:17</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=10899290786510&amp;idx=12&amp;type=39&amp;tkn=Q1LTeoNQidFayZsd8h5gXmoBAps&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=10899290786510&amp;idx=12&amp;type=39&amp;tkn=Q1LTeoNQidFayZsd8h5gXmoBAps&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240985"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-02-06 07:33:06">
-                                2026-02-06 07:33:06                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240985"><img src="https://iv.okcdn.ru/getVideoPreview?id=10787301362191&amp;idx=0&amp;type=39&amp;tkn=8Y-Lzr6ClR5NIQqLCYiIenP5Grc&amp;fn=vid_u"></a></p><p>Duration: 0:27</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=10787301362191&amp;idx=0&amp;type=39&amp;tkn=8Y-Lzr6ClR5NIQqLCYiIenP5Grc&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=10787301362191&amp;idx=0&amp;type=39&amp;tkn=8Y-Lzr6ClR5NIQqLCYiIenP5Grc&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240966"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-01-12 09:52:21">
-                                2026-01-12 09:52:21                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240966"><img src="https://iv.okcdn.ru/getVideoPreview?id=10311191431711&amp;idx=9&amp;type=39&amp;tkn=geHSqP6YatEn3tM-KO2ba-4J3C4&amp;fn=vid_u"></a></p><p>Duration: 0:11</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=10311191431711&amp;idx=9&amp;type=39&amp;tkn=geHSqP6YatEn3tM-KO2ba-4J3C4&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=10311191431711&amp;idx=9&amp;type=39&amp;tkn=geHSqP6YatEn3tM-KO2ba-4J3C4&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240965"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-01-09 13:28:56">
-                                2026-01-09 13:28:56                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240965"><img src="https://iv.okcdn.ru/getVideoPreview?id=10269541206690&amp;idx=0&amp;type=39&amp;tkn=LmpPuPtTPF4OQCELRUibGwQjSnc&amp;fn=vid_u"></a></p><p>Duration: 0:28</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=10269541206690&amp;idx=0&amp;type=39&amp;tkn=LmpPuPtTPF4OQCELRUibGwQjSnc&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=10269541206690&amp;idx=0&amp;type=39&amp;tkn=LmpPuPtTPF4OQCELRUibGwQjSnc&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://vkvideo.ru/video-142758151_456240961"
-                    >Видео от Космос просто</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2025-12-31 09:42:42">
-                                2025-12-31 09:42:42                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    <p><a href="https://vkvideo.ru/video-142758151_456240961"><img src="https://iv.okcdn.ru/getVideoPreview?id=7818333194773&amp;idx=0&amp;type=39&amp;tkn=0GEyiXDydpVHFEABBYecuUMJ2Lc&amp;fn=vid_u"></a></p><p>Duration: 0:12</p>                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://iv.okcdn.ru/getVideoPreview?id=7818333194773&amp;idx=0&amp;type=39&amp;tkn=0GEyiXDydpVHFEABBYecuUMJ2Lc&amp;fn=vid_u" rel="noopener noreferrer nofollow">
-                                    getVideoPreview?id=7818333194773&amp;idx=0&amp;type=39&amp;tkn=0GEyiXDydpVHFEABBYecuUMJ2Lc&amp;fn=vid_u                                </a>
-                            </li>
-                                            </div>
                 
                             </section>
         
