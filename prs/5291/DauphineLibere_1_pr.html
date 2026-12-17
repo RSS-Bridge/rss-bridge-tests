@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
     <meta name="description" content="RSS-Bridge" />
-    <title>Le Dauphiné Libéré : info et actu nationale et régionale - Isère, Haute-Savoie, Savoie, Drôme, Ardèche, Hautes-Alpes et Vaucluse | Le Dauphiné Libéré</title>
+    <title>Dauphine</title>
     <link href="static/style.css?2023-03-24" rel="stylesheet">
     <link rel="icon" type="image/png" href="static/favicon.png">
 
@@ -51,7 +51,7 @@
     <div class="container">
 
         <h1 class="pagetitle">
-            <a href="https://www.ledauphine.com/" target="_blank">Le Dauphiné Libéré : info et actu nationale et régionale - Isère, Haute-Savoie, Savoie, Drôme, Ardèche, Hautes-Alpes et Vaucluse | Le Dauphiné Libéré</a>
+            <a href="https://www.ledauphine.com/" target="_blank">Dauphine</a>
         </h1>
 
         <div class="buttons">
@@ -92,8 +92,8 @@
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 15:35:11">
-                                2026-12-17 15:35:11                            </time>
+                            <time datetime="2026-12-17 20:09:40">
+                                2026-12-17 20:09:40                            </time>
                         </p>
                     
                                     </div>
@@ -128,7 +128,7 @@
             <strong>Code:</strong> 0        </div>
 
         <div class="error-message">
-            <strong>Message:</strong> cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/faits-divers-justice/2026/12/17/manifestations-du-19-decembre-nombreux-appels-70-000-policiers-et-gendarmes-mobilises-a-quoi-faut-il-s-attendre        </div>
+            <strong>Message:</strong> cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/rss        </div>
 
         <div>
             <strong>File:</strong> lib/http.php        </div>
@@ -194,22 +194,13 @@
             #17 bridges/DauphineLibereBridge.php(43): FeedExpander-&gt;collectExpandableDatas()        </code>
         <br>
             <code>
-            #18 lib/FeedExpander.php(38): DauphineLibereBridge-&gt;parseItem()        </code>
+            #18 lib/FeedExpander.php(21): getContents()        </code>
         <br>
             <code>
-            #19 bridges/DauphineLibereBridge.php(48): DauphineLibereBridge-&gt;extractContent()        </code>
+            #19 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
         <br>
             <code>
-            #20 bridges/DauphineLibereBridge.php(54): getSimpleHTMLDOMCached()        </code>
-        <br>
-            <code>
-            #21 lib/contents.php(269): getContents()        </code>
-        <br>
-            <code>
-            #22 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
-        <br>
-            <code>
-            #23 lib/http.php(192)        </code>
+            #20 lib/http.php(192)        </code>
         <br>
     
     <br>
@@ -226,7 +217,7 @@
         <strong>OS:</strong> Linux    </div>
 
     <div>
-        <strong>PHP:</strong> 8.2.36    </div>
+        <strong>PHP:</strong> 8.2.37    </div>
 
     <br>
 
@@ -234,11 +225,11 @@
 </div>
 
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Le+Dauphin%C3%A9+Lib%C3%A9r%C3%A9+%3A+info+et+actu+nationale+et+r%C3%A9gionale+-+Is%C3%A8re%2C+Haute-Savoie%2C+Savoie%2C+Dr%C3%B4me%2C+Ard%C3%A8che%2C+Hautes-Alpes+et+Vaucluse+%7C+Le+Dauphin%C3%A9+Lib%C3%A9r%C3%A9" title="Opens GitHub to search for similar issues">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+Dauphine" title="Opens GitHub to search for similar issues">
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Le+Dauphin%C3%A9+Lib%C3%A9r%C3%A9+%3A+info+et+actu+nationale+et+r%C3%A9gionale+-+Is%C3%A8re%2C+Haute-Savoie%2C+Savoie%2C+Dr%C3%B4me%2C+Ard%C3%A8che%2C+Hautes-Alpes+et+Vaucluse+%7C+Le+Dauphin%C3%A9+Lib%C3%A9r%C3%A9+failed+with%3A+cURL+error+Connection+closed+abruptly%3A+56+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.ledauphine.com%2Ffaits-divers-justice%2F2026%2F12%2F17%2Fmanifestations-du-19-decembre-nombreux-appels-70-000-policiers-et-gendarmes-mobilises-a-quoi-faut-il-s-attendre&body=%60%60%60%0AHttpException%3A+cURL+error+Connection+closed+abruptly%3A+56+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.ledauphine.com%2Ffaits-divers-justice%2F2026%2F12%2F17%2Fmanifestations-du-19-decembre-nombreux-appels-70-000-policiers-et-gendarmes-mobilises-a-quoi-faut-il-s-attendre+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+DauphineLibereBridge-%3EcollectData%28%29%0Abridges%2FDauphineLibereBridge.php%2843%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2838%29%3A+DauphineLibereBridge-%3EparseItem%28%29%0Abridges%2FDauphineLibereBridge.php%2848%29%3A+DauphineLibereBridge-%3EextractContent%28%29%0Abridges%2FDauphineLibereBridge.php%2854%29%3A+getSimpleHTMLDOMCached%28%29%0Alib%2Fcontents.php%28269%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDauphineLibereBridge%26u%3DNone%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.36%0A%60%60%60%0AMaintainer%3A+%40qwertygc&labels=Bridge-Broken&assignee=q" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Dauphine+failed+with%3A+cURL+error+Connection+closed+abruptly%3A+56+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.ledauphine.com%2Frss&body=%60%60%60%0AHttpException%3A+cURL+error+Connection+closed+abruptly%3A+56+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fwww.ledauphine.com%2Frss+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+DauphineLibereBridge-%3EcollectData%28%29%0Abridges%2FDauphineLibereBridge.php%2843%29%3A+FeedExpander-%3EcollectExpandableDatas%28%29%0Alib%2FFeedExpander.php%2821%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDauphineLibereBridge%26u%3DNone%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40qwertygc&labels=Bridge-Broken&assignee=q" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 
