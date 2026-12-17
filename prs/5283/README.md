@@ -1,0 +1,109 @@
+## Pull request artifacts
+| Bridge | Context | Status |
+| - | - | - |
+| AO3 | [1 List (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: staging.archiveofourown.org` |
+| AO3 | [1 List (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: staging.archiveofourown.org` |
+| AO3 | [2 Bookmarks (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_2_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: staging.archiveofourown.org` |
+| AO3 | [2 Bookmarks (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_2_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: staging.archiveofourown.org` |
+| AO3 | [3 Work (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_3_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://archiveofourown.org//works/18181853/navigate resulted in 403 Forbidden` |
+| AO3 | [3 Work (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_3_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://archiveofourown.org//works/18181853/navigate resulted in 403 Forbidden` |
+| AppleMusic | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AppleMusic_1_current.html) | ✔️ |
+| AppleMusic | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AppleMusic_1_pr.html) | ✔️ |
+| BMDSystemhausBlog | [1 Blog (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/BMDSystemhausBlog_1_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.bmd.com/at/ueber-bmd/blog-ohne-filter.html resulted in 404 Not Found` |
+| BMDSystemhausBlog | [1 Blog (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/BMDSystemhausBlog_1_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.bmd.com/at/ueber-bmd/blog-ohne-filter.html resulted in 404 Not Found` |
+| Bandcamp | [1 By tag (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$item_url` |
+| Bandcamp | [1 By tag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$item_url` |
+| Bandcamp | [2 By band (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_2_current.html) | ✔️ |
+| Bandcamp | [2 By band (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_2_pr.html) | ✔️ |
+| Bandcamp | [3 By label (current)](about:blank) | ❌ `Missing example or default value for parameter "label"` |
+| Bandcamp | [3 By label (pr)](about:blank) | ❌ `Missing example or default value for parameter "label"` |
+| Bandcamp | [4 By album (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_4_current.html) | ✔️ |
+| Bandcamp | [4 By album (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bandcamp_4_pr.html) | ✔️ |
+| BookMyShow | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/BookMyShow_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://in.bookmyshow.com/serv/getData?cmd=QUICKBOOK&type=MT resulted in 403 Forbidden` |
+| BookMyShow | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/BookMyShow_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://in.bookmyshow.com/serv/getData?cmd=QUICKBOOK&type=MT resulted in 403 Forbidden` |
+| Bugzilla | [1 Bug comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bugzilla_1_current.html) | ✔️ |
+| Bugzilla | [1 Bug comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Bugzilla_1_pr.html) | ✔️ |
+| Dribbble | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Dribbble_1_current.html) | ⚠️ `The feed has no items` |
+| Dribbble | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Dribbble_1_pr.html) | ⚠️ `The feed has no items` |
+| DuvarOrg | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/DuvarOrg_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: duvar.orgMain` |
+| DuvarOrg | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/DuvarOrg_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: duvar.orgMain` |
+| EZTV | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/EZTV_1_current.html) | ✔️ |
+| EZTV | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/EZTV_1_pr.html) | ✔️ |
+| Flaschenpost | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Flaschenpost_1_current.html) | ⚠️ `The feed has no items` |
+| Flaschenpost | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Flaschenpost_1_pr.html) | ⚠️ `The feed has no items` |
+| GULPProjekte | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/GULPProjekte_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Error`<br>❌ `Message: Class "Facebook\WebDriver\Remote\RemoteWebDriver" not found` |
+| GULPProjekte | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/GULPProjekte_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Error`<br>❌ `Message: Class "Facebook\WebDriver\Remote\RemoteWebDriver" not found` |
+| GoogleSearch | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/GoogleSearch_1_current.html) | ⚠️ `The feed has no items` |
+| GoogleSearch | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/GoogleSearch_1_pr.html) | ⚠️ `The feed has no items` |
+| HarvardBusinessReview | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/HarvardBusinessReview_1_current.html) | ⚠️ `The feed has no items` |
+| HarvardBusinessReview | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/HarvardBusinessReview_1_pr.html) | ⚠️ `The feed has no items` |
+| IPB | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/IPB_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
+| IPB | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/IPB_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
+| Imgsed | [1 Username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Imgsed_1_current.html) | ❌ `Bridge returned error 400! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Unable to find user aesoprockwins` |
+| Imgsed | [1 Username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Imgsed_1_pr.html) | ❌ `Bridge returned error 400! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Unable to find user aesoprockwins` |
+| Instagram | [1 Username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_1_current.html) | ✔️ |
+| Instagram | [1 Username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_1_pr.html) | ✔️ |
+| Instagram | [2 Hashtag (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_2_current.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.instagram.com/graphql/query/?query_hash=9b498c08113f1e09617a1703c22b2f32&variables={"tag_name"%3A"beautifulday"%2C"first"%3A10} resulted in 401 Unauthorized` |
+| Instagram | [2 Hashtag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_2_pr.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.instagram.com/graphql/query/?query_hash=9b498c08113f1e09617a1703c22b2f32&variables={"tag_name"%3A"beautifulday"%2C"first"%3A10} resulted in 401 Unauthorized` |
+| Instagram | [3 Location (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_3_current.html) | ⚠️ `The feed has no items` |
+| Instagram | [3 Location (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Instagram_3_pr.html) | ⚠️ `The feed has no items` |
+| InternetArchive | [1 Account (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/InternetArchive_1_current.html) | ⚠️ `The feed has no items` |
+| InternetArchive | [1 Account (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/InternetArchive_1_pr.html) | ⚠️ `The feed has no items` |
+| LeBonCoin | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LeBonCoin_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.leboncoin.fr/api/adfinder/v1/search resulted in 403 Forbidden` |
+| LeBonCoin | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LeBonCoin_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.leboncoin.fr/api/adfinder/v1/search resulted in 403 Forbidden` |
+| LiveTennisApi | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LiveTennisApi_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: This bridge needs a Live Tennis API key. Put it in config.ini.php as [LiveTennisApiBridge] api_key = "yourkey", or set RSSBRIDGE_LiveTennisApiBridge_api_key. Keys are issued at https://livetennisapi.com/` |
+| LiveTennisApi | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LiveTennisApi_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: This bridge needs a Live Tennis API key. Put it in config.ini.php as [LiveTennisApiBridge] api_key = "yourkey", or set RSSBRIDGE_LiveTennisApiBridge_api_key. Keys are issued at https://livetennisapi.com/` |
+| Mastodon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Mastodon_1_current.html) | ✔️ |
+| Mastodon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Mastodon_1_pr.html) | ✔️ |
+| Reddit | [1 single (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_1_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [1 single (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_1_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [2 multi (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_2_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [2 multi (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_2_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [3 user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_3_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Reddit | [3 user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reddit_3_pr.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: RateLimitException`<br>❌ `Message:` |
+| Releases3DS | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Releases3DS_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Releases3DS | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Releases3DS_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Reuters | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reuters_1_current.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
+| Reuters | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Reuters_1_pr.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
+| Soundcloud | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Soundcloud_1_current.html) | ✔️ |
+| Soundcloud | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Soundcloud_1_pr.html) | ✔️ |
+| Tagesschau | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Tagesschau_1_current.html) | ✔️ |
+| Tagesschau | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Tagesschau_1_pr.html) | ✔️ |
+| TikTok | [1 By user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/TikTok_1_current.html) | ❌ `HTTP status 429 Too Many Requests`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.tiktok.com/embed/@tiktok resulted in 429 Too Many Requests` |
+| TikTok | [1 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/TikTok_1_pr.html) | ✔️ |
+| TldrTech | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/TldrTech_1_current.html) | ✔️ |
+| TldrTech | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/TldrTech_1_pr.html) | ✔️ |
+| Twitter | [1 By keyword or hashtag (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_1_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/1.1/search/tweets.json?q=rss-bridge%2BOR%2Brssbridge&tweet_mode=extended&tweet_search_mode=live resulted in 404 Not Found` |
+| Twitter | [1 By keyword or hashtag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_1_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/1.1/search/tweets.json?q=rss-bridge%2BOR%2Brssbridge&tweet_mode=extended&tweet_search_mode=live resulted in 404 Not Found` |
+| Twitter | [2 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_2_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/graphql/3JNH4e9dq1BifLxAa3UMWg/UserWithProfileTweetsQueryV2?variables=%7B%22autoplay_enabled%22%3Atrue%2C%22count%22%3A40%2C%22includeEditControl%22%3Atrue%2C%22includeEditPerspective%22%3Afalse%2C%22includeHasBirdwat...` |
+| Twitter | [2 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_2_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/graphql/3JNH4e9dq1BifLxAa3UMWg/UserWithProfileTweetsQueryV2?variables=%7B%22autoplay_enabled%22%3Atrue%2C%22count%22%3A40%2C%22includeEditControl%22%3Atrue%2C%22includeEditPerspective%22%3Afalse%2C%22includeHasBirdwat...` |
+| Twitter | [3 By list (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_3_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://twitter.com/i/api/graphql/-kmqNvm5Y-cVrfvBy6docg/ListBySlug?variables=%7B%22screenName%22%3A%22scobleizer%22%2C%22listSlug%22%3A%22tech-news%22%7D&features=%7B%22android_graphql_skip_api_media_color_palette%22%3Afalse%2C%22blue_busin...` |
+| Twitter | [3 By list (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_3_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://twitter.com/i/api/graphql/-kmqNvm5Y-cVrfvBy6docg/ListBySlug?variables=%7B%22screenName%22%3A%22scobleizer%22%2C%22listSlug%22%3A%22tech-news%22%7D&features=%7B%22android_graphql_skip_api_media_color_palette%22%3Afalse%2C%22blue_busin...` |
+| Twitter | [4 By list ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_4_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/graphql/BbGLL1ZfMibdFNWlk7a0Pw/ListTimeline?variables=%7B%22rest_id%22%3A%2231748%22%2C%22count%22%3A20%7D&features=%7B%22android_graphql_skip_api_media_color_palette%22%3Afalse%2C%22blue_business_profile_image_shape_...` |
+| Twitter | [4 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Twitter_4_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.twitter.com/graphql/BbGLL1ZfMibdFNWlk7a0Pw/ListTimeline?variables=%7B%22rest_id%22%3A%2231748%22%2C%22count%22%3A20%7D&features=%7B%22android_graphql_skip_api_media_color_palette%22%3Afalse%2C%22blue_business_profile_image_shape_...` |
+| UberEngineering | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/UberEngineering_1_current.html) | ✔️ |
+| UberEngineering | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/UberEngineering_1_pr.html) | ✔️ |
+| WarhammerCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/WarhammerCom_1_current.html) | ✔️ |
+| WarhammerCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/WarhammerCom_1_pr.html) | ✔️ |
+| Wawacity | [1 categorie (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Wawacity_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.wawacity.poker resulted in 301 Moved Permanently` |
+| Wawacity | [1 categorie (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Wawacity_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.wawacity.poker resulted in 301 Moved Permanently` |
+| Wikipedia | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Wikipedia_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
+| Wikipedia | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Wikipedia_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://en.wikipedia.org/wiki resulted in 301 Moved Permanently` |
+| WordPress | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/WordPress_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://wordpress.org//?feed=atom resulted in 301 Moved Permanently` |
+| WordPress | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/WordPress_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://wordpress.org//?feed=atom resulted in 301 Moved Permanently` |
+| YouTubeCommunityTab | [1 By channel ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/YouTubeCommunityTab_1_current.html) | ✔️ |
+| YouTubeCommunityTab | [1 By channel ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/YouTubeCommunityTab_1_pr.html) | ✔️ |
+| YouTubeCommunityTab | [2 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/YouTubeCommunityTab_2_current.html) | ✔️ |
+| YouTubeCommunityTab | [2 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/YouTubeCommunityTab_2_pr.html) | ✔️ |
+| Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_1_current.html) | ✔️ |
+| Youtube | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_1_pr.html) | ✔️ |
+| Youtube | [2 By channel id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_2_current.html) | ✔️ |
+| Youtube | [2 By channel id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_2_pr.html) | ✔️ |
+| Youtube | [3 By custom name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_3_current.html) | ✔️ |
+| Youtube | [3 By custom name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_3_pr.html) | ✔️ |
+| Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_4_current.html) | ✔️ |
+| Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_4_pr.html) | ✔️ |
+| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_5_current.html) | ✔️ |
+| Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_5_pr.html) | ✔️ |
+
+*last change: Thursday 2026-12-17 10:56:23*
