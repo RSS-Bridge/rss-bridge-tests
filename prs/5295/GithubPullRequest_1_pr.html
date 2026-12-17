@@ -102,7 +102,7 @@
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    302 files. Adds a space after the `!` operator, so the negation is easier to spot:
+                    270 files. Adds a space after the `!` operator, so the negation is easier to spot:
 
 ```diff
 -if (!$url) {
@@ -111,9 +111,7 @@
 
 The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
 
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `NotOperatorWithSuccessorSpaceFixer`.
-
-                </div>
+Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `NotOperatorWithSuccessorSpaceFixer`.                </div>
 
                 
                             </section>
@@ -137,7 +135,7 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    566 files. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
+                    564 files. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
 
 ```diff
  const NAME = 'ABC News';
@@ -149,42 +147,7 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
 
 The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
 
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `ClassAttributesSeparationFixer`.
-
-                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5293"
-                    >[cs] Add space after // in comments</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:55:26">
-                                2026-12-17 13:55:26                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Adds the missing space after `//` in 83 files, the rest of the project has it already:
-
-```diff
--//Get thumbnail
-+// Get thumbnail
-```
-
-The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `comments` set. `phpcs` and PHPUnit pass. ECS is not added to the project.                </div>
+Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `ClassAttributesSeparationFixer`.                </div>
 
                 
                             </section>
