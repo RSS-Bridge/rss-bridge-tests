@@ -84,4 +84,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5284/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5284/Youtube_5_pr.html) | ✔️ |
 
-*last change: Thursday 2026-12-17 11:25:04*
+*last change: Thursday 2026-12-17 11:28:53*
