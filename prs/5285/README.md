@@ -1,0 +1,21 @@
+## Pull request artifacts
+| Bridge | Context | Status |
+| - | - | - |
+| Auctionet | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Auctionet_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
+| Auctionet | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Auctionet_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.auctionet.com/en/search?page=1&order=bids_count_desc resulted in 301 Moved Permanently` |
+| InternetArchive | [1 Account (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/InternetArchive_1_current.html) | ⚠️ `The feed has no items` |
+| InternetArchive | [1 Account (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/InternetArchive_1_pr.html) | ⚠️ `The feed has no items` |
+| Releases3DS | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Releases3DS_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Releases3DS | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Releases3DS_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Reuters | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Reuters_1_current.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
+| Reuters | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Reuters_1_pr.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
+| TwitterV2 | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| TwitterV2 | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| TwitterV2 | [2 By keyword or hashtag (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_2_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| TwitterV2 | [2 By keyword or hashtag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_2_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| TwitterV2 | [3 By list ID (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_3_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| TwitterV2 | [3 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/TwitterV2_3_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
+| Vk | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Vk_1_current.html) | ⚠️ `The feed has no items` |
+| Vk | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5285/Vk_1_pr.html) | ⚠️ `The feed has no items` |
+
+*last change: Thursday 2026-12-17 13:29:08*
