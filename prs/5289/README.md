@@ -109,7 +109,7 @@
 | Kleinanzeigen | [1 By search (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Kleinanzeigen_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.kleinanzeigen.de/s-suchanfrage.html?locationId=&radius=10&sortingField=SORTING_DATE&categoryId=0&pageNum=1&buyNowEnabled=0 resulted in 301 Moved Permanently` |
 | Kleinanzeigen | [2 By profile (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Kleinanzeigen_2_current.html) | ⚠️ `The feed has no items` |
 | Kleinanzeigen | [2 By profile (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Kleinanzeigen_2_pr.html) | ⚠️ `The feed has no items` |
-| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
+| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | MangaReader | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/MangaReader_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | Modrinth | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Modrinth_1_current.html) | ✔️ |
 | Modrinth | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Modrinth_1_pr.html) | ✔️ |
@@ -180,4 +180,4 @@
 | Yorushika | [2 Only selected categories (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Yorushika_2_current.html) | ⚠️ `The feed has no items` |
 | Yorushika | [2 Only selected categories (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5289/Yorushika_2_pr.html) | ⚠️ `The feed has no items` |
 
-*last change: Thursday 2026-12-17 14:54:25*
+*last change: Thursday 2026-12-17 15:28:22*
