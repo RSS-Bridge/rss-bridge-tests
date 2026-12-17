@@ -192,41 +192,6 @@ Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard)
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5292"
-                    >[cs] Apply PSR-12 rules missed by phpcs</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:55:15">
-                                2026-12-17 13:55:15                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    168 files, one commit per rule, so the review can go commit by commit:
-
-- one space around `=`, no manual alignment (40 files); aligned `=>` in arrays is kept
-- `function ()` and `fn ()` with a space in closures (70 files)
-- `else if` to `elseif`, `<?PHP` to `<?php`
-- indent of comments and nested conditions, one empty line at the end of file
-
-Constants stay without visibility, as `phpcs.xml` excludes that rule. The behavior stays the same.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `psr12` set. `phpcs` and PHPUnit pass. ECS is not added to the project.
-
-                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5291"
                     >[cs] Unify multiline arrays</a>
                 </h2>

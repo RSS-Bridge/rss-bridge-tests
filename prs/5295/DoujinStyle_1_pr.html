@@ -86,157 +86,594 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="http://localhost:3001/?action=display&amp;bridge=DoujinStyleBridge&amp;context=Most+recent+submissions&amp;format=Html"
-                    >Bridge returned error 0! (20804)</a>
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32963"
+                    >ねこねこカポタスト - なんとなくなくソロギター</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 20:21:55">
-                                2026-12-17 20:21:55                            </time>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
                         </p>
                     
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    
-<div class="error">
-
-            
-        
-        
-        
-        
-        
-                    <p>
-                See
-                <a href="https://curl.haxx.se/libcurl/c/libcurl-errors.html">
-                    https://curl.haxx.se/libcurl/c/libcurl-errors.html
-                </a>
-                for description of the curl error code.
-            </p>
-        
-    
-    <h2>Details</h2>
-
-    <div style="margin-bottom: 15px">
-        <div class="error-type">
-            <strong>Type:</strong> HttpException        </div>
-
-        <div>
-            <strong>Code:</strong> 0        </div>
-
-        <div class="error-message">
-            <strong>Message:</strong> cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://doujinstyle.com/        </div>
-
-        <div>
-            <strong>File:</strong> lib/http.php        </div>
-
-        <div>
-            <strong>Line:</strong> 192        </div>
-    </div>
-
-    <h2>Trace</h2>
-
-            <code>
-            #0 index.php(68): RssBridge-&gt;main()        </code>
-        <br>
-            <code>
-            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
-        <br>
-            <code>
-            #16 actions/DisplayAction.php(82): DoujinStyleBridge-&gt;collectData()        </code>
-        <br>
-            <code>
-            #17 bridges/DoujinStyleBridge.php(54): getSimpleHTMLDOM()        </code>
-        <br>
-            <code>
-            #18 lib/contents.php(206): getContents()        </code>
-        <br>
-            <code>
-            #19 lib/contents.php(135): CurlHttpClient-&gt;request()        </code>
-        <br>
-            <code>
-            #20 lib/http.php(192)        </code>
-        <br>
-    
-    <br>
-
-    <h2>Context</h2>
-
-    <div>
-        <strong>Query:</strong> action=display&amp;bridge=DoujinStyleBridge&amp;context=Most recent submissions&amp;format=Html    </div>
-
-    <div>
-        <strong>Version:</strong> 2025-08-05    </div>
-
-    <div>
-        <strong>OS:</strong> Linux    </div>
-
-    <div>
-        <strong>PHP:</strong> 8.2.37    </div>
-
-    <br>
-
-    <a href="/">Go back</a>
-</div>
-
-
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+DoujinStyle" title="Opens GitHub to search for similar issues">
-    <button>Find similar bugs</button>
-</a>
-
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=DoujinStyle+failed+with%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fdoujinstyle.com%2F&body=%60%60%60%0AHttpException%3A+cURL+error+Operation+timed+out+after+3002+milliseconds+with+0+bytes+received%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fdoujinstyle.com%2F+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+DoujinStyleBridge-%3EcollectData%28%29%0Abridges%2FDoujinStyleBridge.php%2854%29%3A+getSimpleHTMLDOM%28%29%0Alib%2Fcontents.php%28206%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDoujinStyleBridge%26context%3DMost%2Brecent%2Bsubmissions%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40mrtnvgr&labels=Bridge-Broken&assignee=m" title="After clicking this button you can review the issue before submitting it">
-    <button>Create GitHub Issue</button>
-</a>
-
-<p class="maintainer">
-    mrtnvgr</p>                </div>
+                    <img src='https://doujinstyle.com/covers/32963.jpg'/><br>Artist: ねこねこカポタスト<br>Tags: C77, Acoustic, Soundtrack<br>Format: FLAC                </div>
 
                 
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">C77</li>
+                                                    <li class="category">Acoustic</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32962"
+                    >K.M.E. - ETERNITY</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32962.jpg'/><br>Artist: K.M.E.<br>Tags: C59, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">C59</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32961"
+                    >K.M.E. - Leaf Arrange Album &#45;玲瓏&#45;</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32961.jpg'/><br>Artist: K.M.E.<br>Tags: C58, Piano, Electronic, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">C58</li>
+                                                    <li class="category">Piano</li>
+                                                    <li class="category">Electronic</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32960"
+                    >K.M.E. - 久遠の絆 Arrange Album &#45;玲瓏&#45;</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32960.jpg'/><br>Artist: K.M.E.<br>Tags: C56, Soundtrack, Rock, Piano<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">C56</li>
+                                                    <li class="category">Soundtrack</li>
+                                                    <li class="category">Rock</li>
+                                                    <li class="category">Piano</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32959"
+                    >ねこねこカポタスト - なくなくソロギター2.5</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32959.jpg'/><br>Artist: ねこねこカポタスト<br>Tags: Acoustic, Instrumental, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Acoustic</li>
+                                                    <li class="category">Instrumental</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32958"
+                    >ねこねこカポタスト - なくなくソロギター2</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32958.jpg'/><br>Artist: ねこねこカポタスト<br>Tags: Acoustic, Instrumental, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Acoustic</li>
+                                                    <li class="category">Instrumental</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32957"
+                    >ねこねこカポタスト - なくなくソロギター</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32957.jpg'/><br>Artist: ねこねこカポタスト<br>Tags: Acoustic, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Acoustic</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32956"
+                    >K.M.E. - HOPE &#45;AIR Arrange Album&#45;</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32956.jpg'/><br>Artist: K.M.E.<br>Tags: AIR, Electronic, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">AIR</li>
+                                                    <li class="category">Electronic</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32955"
+                    >Aoide - U &#40;&#58;1.0&#41;</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: gvwvn                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32955.jpg'/><br>Artist: Aoide<br>Tags: Vocaloid, Dubstep, DnB, J-pop, Electronic<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Vocaloid</li>
+                                                    <li class="category">Dubstep</li>
+                                                    <li class="category">DnB</li>
+                                                    <li class="category">J-pop</li>
+                                                    <li class="category">Electronic</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32954"
+                    >高城みよ - Works 邂逅の坩堝</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-16 00:00:00">
+                                2026-12-16 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32954.jpg'/><br>Artist: 高城みよ<br>Tags: M3-53, J-pop<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-53</li>
+                                                    <li class="category">J-pop</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32953"
+                    >高城みよ - Crepusculum</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-16 00:00:00">
+                                2026-12-16 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32953.jpg'/><br>Artist: 高城みよ<br>Tags: M3-58, J-pop<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-58</li>
+                                                    <li class="category">J-pop</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32952"
+                    >NEXTLIGHT &#40;Mi7s3&#41; - #luvfloor</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-16 00:00:00">
+                                2026-12-16 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32952.jpg'/><br>Artist: NEXTLIGHT &#40;Mi7s3&#41;<br>Tags: M3-58, Vocaloid, Electro pop<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-58</li>
+                                                    <li class="category">Vocaloid</li>
+                                                    <li class="category">Electro pop</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32951"
+                    >STELS806 - ETUDE Queen of Wand 「桜の森の満開の」</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-16 00:00:00">
+                                2026-12-16 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32951.png'/><br>Artist: STELS806<br>Tags: M3-19, Orchestral, Symphonic<br>Format: MP3                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-19</li>
+                                                    <li class="category">Orchestral</li>
+                                                    <li class="category">Symphonic</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32950"
+                    >memma & ななせにな - ANATHEMA</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32950.jpg'/><br>Artist: memma & ななせにな<br>Tags: Vocaloid, Rock<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Vocaloid</li>
+                                                    <li class="category">Rock</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32949"
+                    >Symthephic - Symthephic</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32949.jpg'/><br>Artist: Symthephic<br>Tags: M3-58, Vocal, Dubstep, Orchestral, Symphonic<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-58</li>
+                                                    <li class="category">Vocal</li>
+                                                    <li class="category">Dubstep</li>
+                                                    <li class="category">Orchestral</li>
+                                                    <li class="category">Symphonic</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32948"
+                    >UECDTM - Dream Stream</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32948.jpg'/><br>Artist: UECDTM<br>Tags: M3-53, Electronic, Hardcore, J-Core, Freeform, Rock<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-53</li>
+                                                    <li class="category">Electronic</li>
+                                                    <li class="category">Hardcore</li>
+                                                    <li class="category">J-Core</li>
+                                                    <li class="category">Freeform</li>
+                                                    <li class="category">Rock</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32947"
+                    >Sounds Cocktail - Bar Bijou Étoile</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32947.jpg'/><br>Artist: Sounds Cocktail<br>Tags: M3-53, J-pop, Soundtrack, Jazz, Lo-Fi<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-53</li>
+                                                    <li class="category">J-pop</li>
+                                                    <li class="category">Soundtrack</li>
+                                                    <li class="category">Jazz</li>
+                                                    <li class="category">Lo-Fi</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32946"
+                    >UECDTM - Desk Top Magic</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32946.jpg'/><br>Artist: UECDTM<br>Tags: M3-52, Electronic, Hardcore, J-Core, Orchestral, Symphonic, Soundtrack<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-52</li>
+                                                    <li class="category">Electronic</li>
+                                                    <li class="category">Hardcore</li>
+                                                    <li class="category">J-Core</li>
+                                                    <li class="category">Orchestral</li>
+                                                    <li class="category">Symphonic</li>
+                                                    <li class="category">Soundtrack</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32945"
+                    >インターネットやめないで - Back Alley Story</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32945.jpg'/><br>Artist: インターネットやめないで<br>Tags: M3-51, Electronic, Techno<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-51</li>
+                                                    <li class="category">Electronic</li>
+                                                    <li class="category">Techno</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://doujinstyle.com/?p=page&amp;type=1&amp;id=32944"
+                    >まきななりのさーくる - meze</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-15 00:00:00">
+                                2026-12-15 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: galaxy                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <img src='https://doujinstyle.com/covers/32944.jpg'/><br>Artist: まきななりのさーくる<br>Tags: M3-51, J-pop<br>Format: FLAC                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">M3-51</li>
+                                                    <li class="category">J-pop</li>
+                                            </div>
                             </section>
         
     </div>
