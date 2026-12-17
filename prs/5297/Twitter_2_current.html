@@ -87,13 +87,13 @@
                     <a
                         class="itemtitle"
                         href="http://localhost:3000/?action=display&amp;bridge=TwitterBridge&amp;context=By+username&amp;u=sebsauvage&amp;format=Html"
-                    >Bridge returned error 0! (20804)</a>
+                    >Bridge returned error 404! (20804)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 20:09:46">
-                                2026-12-17 20:09:46                            </time>
+                            <time datetime="2026-12-17 21:35:32">
+                                2026-12-17 21:35:32                            </time>
                         </p>
                     
                                     </div>
@@ -104,24 +104,39 @@
 <div class="error">
 
             
-            
+        
+        
+                    <h2>404 Page Not Found</h2>
+            <p>
+                RSS-Bridge tried to fetch a page on a website.
+                But it doesn't exists.
+            </p>
+        
+        
+        
+                    <p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404">
+                    https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404                </a>
+            </p>
+        
+    
     <h2>Details</h2>
 
     <div style="margin-bottom: 15px">
         <div class="error-type">
-            <strong>Type:</strong> Exception        </div>
+            <strong>Type:</strong> HttpException        </div>
 
         <div>
-            <strong>Code:</strong> 0        </div>
+            <strong>Code:</strong> 404        </div>
 
         <div class="error-message">
-            <strong>Message:</strong> Unable to find time line tweets in:         </div>
+            <strong>Message:</strong> https://api.twitter.com/graphql/3JNH4e9dq1BifLxAa3UMWg/UserWithProfileTweetsQueryV2?variables=%7B%22autoplay_enabled%22%3Atrue%2C%22count%22%3A40%2C%22includeEditControl%22%3Atrue%2C%22includeEditPerspective%22%3Afalse%2C%22includeHasBirdwatchNotes%22%3Afalse%2C%22includeTweetImpression%22%3Atrue%2C%22includeTweetVisibilityNudge%22%3Atrue%2C%22rest_id%22%3A%22210182522%22%7D&amp;features=%7B%22android_graphql_skip_api_media_color_palette%22%3Atrue%2C%22blue_business_profile_image_shape_enabled%22%3Atrue%2C%22creator_subscriptions_subscription_count_enabled%22%3Atrue%2C%22creator_subscriptions_tweet_preview_api_enabled%22%3Atrue%2C%22freedom_of_speech_not_reach_fetch_enabled%22%3Atrue%2C%22longform_notetweets_consumption_enabled%22%3Atrue%2C%22longform_notetweets_inline_media_enabled%22%3Atrue%2C%22longform_notetweets_rich_text_read_enabled%22%3Atrue%2C%22subscriptions_verification_info_enabled%22%3Atrue%2C%22super_follow_badge_privacy_enabled%22%3Atrue%2C%22super_follow_exclusive_tweet_notifications_enabled%22%3Atrue%2C%22super_follow_tweet_api_enabled%22%3Atrue%2C%22super_follow_user_api_enabled%22%3Atrue%2C%22tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled%22%3Atrue%2C%22tweetypie_unmention_optimization_enabled%22%3Atrue%2C%22unified_cards_ad_metadata_container_dynamic_card_content_query_enabled%22%3Atrue%7D resulted in 404 Not Found        </div>
 
         <div>
-            <strong>File:</strong> lib/TwitterClient.php        </div>
+            <strong>File:</strong> lib/http.php        </div>
 
         <div>
-            <strong>Line:</strong> 132        </div>
+            <strong>Line:</strong> 34        </div>
     </div>
 
     <h2>Trace</h2>
@@ -181,10 +196,16 @@
             #17 bridges/TwitterBridge.php(240): TwitterClient-&gt;fetchUserTweets()        </code>
         <br>
             <code>
-            #18 lib/TwitterClient.php(217): TwitterClient-&gt;extractTweetAndUsersFromGraphQL()        </code>
+            #18 lib/TwitterClient.php(202): TwitterClient-&gt;fetchTimeline()        </code>
         <br>
             <code>
-            #19 lib/TwitterClient.php(132)        </code>
+            #19 lib/TwitterClient.php(345): getContents()        </code>
+        <br>
+            <code>
+            #20 lib/contents.php(161): HttpException::fromResponse()        </code>
+        <br>
+            <code>
+            #21 lib/http.php(34)        </code>
         <br>
     
     <br>
@@ -195,7 +216,7 @@
         <strong>Query:</strong> action=display&amp;bridge=TwitterBridge&amp;context=By username&amp;u=sebsauvage&amp;format=Html    </div>
 
     <div>
-        <strong>Version:</strong> 2025-08-05 (git.master.f1ebe2c)    </div>
+        <strong>Version:</strong> 2025-08-05 (git.master.34d31e7)    </div>
 
     <div>
         <strong>OS:</strong> Linux    </div>
@@ -213,7 +234,7 @@
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Twitter+%40sebsauvage+failed+with%3A+Unable+to+find+time+line+tweets+in%3A+&body=%60%60%60%0AException%3A+Unable+to+find+time+line+tweets+in%3A++in+lib%2FTwitterClient.php+line+132%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+TwitterBridge-%3EcollectData%28%29%0Abridges%2FTwitterBridge.php%28240%29%3A+TwitterClient-%3EfetchUserTweets%28%29%0Alib%2FTwitterClient.php%28217%29%3A+TwitterClient-%3EextractTweetAndUsersFromGraphQL%28%29%0Alib%2FTwitterClient.php%28132%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DTwitterBridge%26context%3DBy%2Busername%26u%3Dsebsauvage%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.f1ebe2c%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40arnd-s&labels=Bridge-Broken&assignee=a" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Twitter+%40sebsauvage+failed+with%3A+https%3A%2F%2Fapi.twitter.com%2Fgraphql%2F3JNH4e9dq1BifLxAa3UMWg%2FUserWithProfileTweetsQueryV2%3Fvariables%3D%257B%2522autoplay_enabled%2522%253Atrue%252C%2522count%2522%253A40%252C%2522includeEditControl%2522%253Atrue%252C%2522includeEditPerspective%2522%253Afalse%252C%2522includeHasBirdwatchNotes%2522%253Afalse%252C%2522includeTweetImpression%2522%253Atrue%252C%2522includeTweetVisibilityNudge%2522%253Atrue%252C%2522rest_id%2522%253A%2522210182522%2522%257D%26features%3D%257B%2522android_graphql_skip_api_media_color_palette%2522%253Atrue%252C%2522blue_business_profile_image_shape_enabled%2522%253Atrue%252C%2522creator_subscriptions_subscription_count_enabled%2522%253Atrue%252C%2522creator_subscriptions_tweet_preview_api_enabled%2522%253Atrue%252C%2522freedom_of_speech_not_reach_fetch_enabled%2522%253Atrue%252C%2522longform_notetweets_consumption_enabled%2522%253Atrue%252C%2522longform_notetweets_inline_media_enabled%2522%253Atrue%252C%2522longform_notetweets_rich_text_read_enabled%2522%253Atrue%252C%2522subscriptions_verification_info_enabled%2522%253Atrue%252C%2522super_follow_badge_privacy_enabled%2522%253Atrue%252C%2522super_follow_exclusive_tweet_notifications_enabled%2522%253Atrue%252C%2522super_follow_tweet_api_enabled%2522%253Atrue%252C%2522super_follow_user_api_enabled%2522%253Atrue%252C%2522tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled%2522%253Atrue%252C%2522tweetypie_unmention_optimization_enabled%2522%253Atrue%252C%2522unified_cards_ad_metadata_container_dynamic_card_content_query_enabled%2522%253Atrue%257D+resulted+in+404+Not+Found&body=%60%60%60%0AHttpException%3A+https%3A%2F%2Fapi.twitter.com%2Fgraphql%2F3JNH4e9dq1BifLxAa3UMWg%2FUserWithProfileTweetsQueryV2%3Fvariables%3D%257B%2522autoplay_enabled%2522%253Atrue%252C%2522count%2522%253A40%252C%2522includeEditControl%2522%253Atrue%252C%2522includeEditPerspective%2522%253Afalse%252C%2522includeHasBirdwatchNotes%2522%253Afalse%252C%2522includeTweetImpression%2522%253Atrue%252C%2522includeTweetVisibilityNudge%2522%253Atrue%252C%2522rest_id%2522%253A%2522210182522%2522%257D%26features%3D%257B%2522android_graphql_skip_api_media_color_palette%2522%253Atrue%252C%2522blue_business_profile_image_shape_enabled%2522%253Atrue%252C%2522creator_subscriptions_subscription_count_enabled%2522%253Atrue%252C%2522creator_subscriptions_tweet_preview_api_enabled%2522%253Atrue%252C%2522freedom_of_speech_not_reach_fetch_enabled%2522%253Atrue%252C%2522longform_notetweets_consumption_enabled%2522%253Atrue%252C%2522longform_notetweets_inline_media_enabled%2522%253Atrue%252C%2522longform_notetweets_rich_text_read_enabled%2522%253Atrue%252C%2522subscriptions_verification_info_enabled%2522%253Atrue%252C%2522super_follow_badge_privacy_enabled%2522%253Atrue%252C%2522super_follow_exclusive_tweet_notifications_enabled%2522%253Atrue%252C%2522super_follow_tweet_api_enabled%2522%253Atrue%252C%2522super_follow_user_api_enabled%2522%253Atrue%252C%2522tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled%2522%253Atrue%252C%2522tweetypie_unmention_optimization_enabled%2522%253Atrue%252C%2522unified_cards_ad_metadata_container_dynamic_card_content_query_enabled%2522%253Atrue%257D+resulted+in+404+Not+Found+in+lib%2Fhttp.php+line+34%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+TwitterBridge-%3EcollectData%28%29%0Abridges%2FTwitterBridge.php%28240%29%3A+TwitterClient-%3EfetchUserTweets%28%29%0Alib%2FTwitterClient.php%28202%29%3A+TwitterClient-%3EfetchTimeline%28%29%0Alib%2FTwitterClient.php%28345%29%3A+getContents%28%29%0Alib%2Fcontents.php%28161%29%3A+HttpException%3A%3AfromResponse%28%29%0Alib%2Fhttp.php%2834%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DTwitterBridge%26context%3DBy%2Busername%26u%3Dsebsauvage%26format%3DHtml%0AVersion%3A+2025-08-05+%28git.master.34d31e7%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40arnd-s&labels=Bridge-Broken&assignee=a" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 
