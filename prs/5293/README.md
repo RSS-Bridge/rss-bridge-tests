@@ -9,8 +9,8 @@
 | AlbionOnline | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/AlbionOnline_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://albiononline.com/en/changelog/1/5 resulted in 403 Forbidden` |
 | AlternativesEconomiquesBlogs | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/AlternativesEconomiquesBlogs_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://blogs.alternatives-economiques.fr/eco-presidentielle resulted in 403 Forbidden` |
 | AlternativesEconomiquesBlogs | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/AlternativesEconomiquesBlogs_1_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://blogs.alternatives-economiques.fr/eco-presidentielle resulted in 403 Forbidden` |
-| Anidex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Anidex_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Failed to connect to anidex.moe port 443 after 22 ms: Could not connect to server: 7 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://anidex.moe/?s=upload_timestamp&o=desc` |
-| Anidex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Anidex_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Failed to connect to anidex.moe port 443 after 22 ms: Could not connect to server: 7 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://anidex.moe/?s=upload_timestamp&o=desc` |
+| Anidex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Anidex_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Failed to connect to anidex.moe port 443 after 25 ms: Could not connect to server: 7 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://anidex.moe/?s=upload_timestamp&o=desc` |
+| Anidex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Anidex_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Failed to connect to anidex.moe port 443 after 25 ms: Could not connect to server: 7 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://anidex.moe/?s=upload_timestamp&o=desc` |
 | AnimeUltime | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/AnimeUltime_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.anime-ultime.net/history-0-1/122026Everything resulted in 301 Moved Permanently` |
 | AnimeUltime | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/AnimeUltime_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.anime-ultime.net/history-0-1/122026Everything resulted in 301 Moved Permanently` |
 | Anisearch | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Anisearch_1_current.html) | ✔️ |
@@ -41,8 +41,8 @@
 | Codeberg | [5 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Codeberg_5_pr.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
 | Codeberg | [6 Tags (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Codeberg_6_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
 | Codeberg | [6 Tags (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Codeberg_6_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
-| CorreioDaFeira | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/CorreioDaFeira_1_current.html) | ❌ `Bridge returned error 404! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.correiodafeira.pt/categoria/cultura resulted in 404 Not Found` |
-| CorreioDaFeira | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/CorreioDaFeira_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.correiodafeira.pt/categoria/cultura` |
+| CorreioDaFeira | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/CorreioDaFeira_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.correiodafeira.pt/categoria/cultura` |
+| CorreioDaFeira | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/CorreioDaFeira_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.correiodafeira.pt/categoria/cultura` |
 | DarkReading | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/DarkReading_1_current.html) | ✔️ |
 | DarkReading | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/DarkReading_1_pr.html) | ✔️ |
 | DeutscherAeroClub | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/DeutscherAeroClub_1_current.html) | ✔️ |
@@ -133,7 +133,7 @@
 | Kitsu | [1 Episodes from all shows (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_1_pr.html) | ✔️ |
 | Kitsu | [2 By show id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_2_current.html) | ✔️ |
 | Kitsu | [2 By show id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_2_pr.html) | ✔️ |
-| Kitsu | [3 By show name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_3_current.html) | ✔️ |
+| Kitsu | [3 By show name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_3_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://kitsu.io/api/edge/anime?filter[text]=Chainsaw+Man` |
 | Kitsu | [3 By show name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_3_pr.html) | ✔️ |
 | Kitsu | [4 By show url path (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_4_current.html) | ✔️ |
 | Kitsu | [4 By show url path (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Kitsu_4_pr.html) | ✔️ |
@@ -149,7 +149,7 @@
 | LogicMasters | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LogicMasters_1_pr.html) | ✔️ |
 | LuftfahrtBundesAmt | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LuftfahrtBundesAmt_1_current.html) | ✔️ |
 | LuftfahrtBundesAmt | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LuftfahrtBundesAmt_1_pr.html) | ✔️ |
-| LuftsportSH | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LuftsportSH_1_current.html) | ✔️ |
+| LuftsportSH | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LuftsportSH_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.luftsport-sh.de/start.html` |
 | LuftsportSH | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/LuftsportSH_1_pr.html) | ✔️ |
 | MondeDiplo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/MondeDiplo_1_current.html) | ⚠️ `The feed has no items` |
 | MondeDiplo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/MondeDiplo_1_pr.html) | ⚠️ `The feed has no items` |
@@ -191,7 +191,7 @@
 | Reporterre | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Reporterre_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reporterre.net/spip.php?page=backend-simple resulted in 301 Moved Permanently` |
 | Reuters | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Reuters_1_current.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
 | Reuters | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Reuters_1_pr.html) | ❌ `Bridge returned error 401! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.reuters.com/pf/api/v3/content/fetch/articles-by-section-alias-or-id-v1?query={"section_id":"\/home","size":30,"website":"reuters"} resulted in 401 Unauthorized` |
-| ScribbleHub | [1 Author (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ScribbleHub_1_current.html) | ✔️ |
+| ScribbleHub | [1 Author (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ScribbleHub_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.scribblehub.com/read/965322-tall-pines-underground/chapter/1446683/` |
 | ScribbleHub | [1 Author (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ScribbleHub_1_pr.html) | ✔️ |
 | ScribbleHub | [2 List (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ScribbleHub_2_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.scribblehub.com/series-finder/?sf=1&gi=6&tgi=1088&sort=dateadded resulted in 403 Forbidden` |
 | ScribbleHub | [2 List (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ScribbleHub_2_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.scribblehub.com/series-finder/?sf=1&gi=6&tgi=1088&sort=dateadded resulted in 403 Forbidden` |
@@ -207,8 +207,8 @@
 | SteamAppNews | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/SteamAppNews_1_pr.html) | ✔️ |
 | Substack | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Substack_1_current.html) | ✔️ |
 | Substack | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Substack_1_pr.html) | ✔️ |
-| Tebeo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Tebeo_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error nghttp2 shuts down connection with error 9: COMPRESSION_ERROR: 16 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for http://www.tebeo.bzh/le-replay//` |
-| Tebeo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Tebeo_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error nghttp2 shuts down connection with error 9: COMPRESSION_ERROR: 16 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for http://www.tebeo.bzh/le-replay//` |
+| Tebeo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Tebeo_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.tebeo.bzh//le-replay// resulted in 301 Moved Permanently` |
+| Tebeo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Tebeo_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.tebeo.bzh//le-replay// resulted in 301 Moved Permanently` |
 | TheDrive | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/TheDrive_1_current.html) | ✔️ |
 | TheDrive | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/TheDrive_1_pr.html) | ✔️ |
 | TwitterV2 | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/TwitterV2_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
@@ -230,10 +230,10 @@
 | Youtube | [3 By custom name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_3_current.html) | ✔️ |
 | Youtube | [3 By custom name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_3_pr.html) | ✔️ |
 | Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_4_current.html) | ✔️ |
-| Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_4_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Unable to find playlist: https://www.youtube.com/playlist?list=PL8mG-RkN2uTzJc8N0EoyhdC54prvBBLpj` |
+| Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_4_pr.html) | ✔️ |
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/Youtube_5_pr.html) | ✔️ |
 | ZDNet | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ZDNet_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zdnet.com/blog/rss.xml resulted in 301 Moved Permanently` |
 | ZDNet | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5293/ZDNet_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zdnet.com/blog/rss.xml resulted in 301 Moved Permanently` |
 
-*last change: Thursday 2026-12-17 13:56:35*
+*last change: Thursday 2026-12-17 14:54:47*
