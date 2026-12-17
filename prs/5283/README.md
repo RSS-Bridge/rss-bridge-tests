@@ -8,7 +8,7 @@
 | AO3 | [3 Work (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_3_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://archiveofourown.org//works/18181853/navigate resulted in 403 Forbidden` |
 | AO3 | [3 Work (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AO3_3_pr.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://archiveofourown.org//works/18181853/navigate resulted in 403 Forbidden` |
 | ARDAudiothek | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/ARDAudiothek_1_current.html) | ✔️ |
-| ARDAudiothek | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/ARDAudiothek_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://api.ardaudiothek.de/programsets/10777871/?offset=36` |
+| ARDAudiothek | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/ARDAudiothek_1_pr.html) | ✔️ |
 | AlfaBankBy | [1 News (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AlfaBankBy_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function getTimestamp() on bool` |
 | AlfaBankBy | [1 News (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AlfaBankBy_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function getTimestamp() on bool` |
 | AllocineFRSorties | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/AllocineFRSorties_1_current.html) | ✔️ |
@@ -51,7 +51,7 @@
 | CeskaTelevize | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/CeskaTelevize_1_pr.html) | ✔️ |
 | Comick | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Comick_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: api.comick.fun` |
 | Comick | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Comick_1_pr.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: api.comick.fun` |
-| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/DeveloppezDotCom_1_current.html) | ❌ `Bridge returned error 0! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.developpez.com/index/rss` |
+| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/DeveloppezDotCom_1_current.html) | ✔️ |
 | DeveloppezDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/DeveloppezDotCom_1_pr.html) | ✔️ |
 | Dribbble | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Dribbble_1_current.html) | ⚠️ `The feed has no items` |
 | Dribbble | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Dribbble_1_pr.html) | ⚠️ `The feed has no items` |
@@ -127,6 +127,8 @@
 | Ivoox | [1 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Ivoox_1_pr.html) | ❌ `Bridge returned error 302! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.ivoox.com/car_sb_f_1.html?o=uploaddate resulted in 302 Found` |
 | JapanExpo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/JapanExpo_1_current.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.japan-expo-paris.com/fr/actualites resulted in 301 Moved Permanently` |
 | JapanExpo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/JapanExpo_1_pr.html) | ❌ `Bridge returned error 301! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.japan-expo-paris.com/fr/actualites resulted in 301 Moved Permanently` |
+| Kemono | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Kemono_1_current.html) | ✔️ |
+| Kemono | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Kemono_1_pr.html) | ✔️ |
 | LWNprev | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LWNprev_1_current.html) | ✔️ |
 | LWNprev | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LWNprev_1_pr.html) | ✔️ |
 | LeBonCoin | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/LeBonCoin_1_current.html) | ❌ `Bridge returned error 403! (20804)`<br>❌ `Type: HttpException`<br>❌ `Message: https://api.leboncoin.fr/api/adfinder/v1/search resulted in 403 Forbidden` |
@@ -268,4 +270,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5283/Youtube_5_pr.html) | ✔️ |
 
-*last change: Thursday 2026-12-17 10:59:27*
+*last change: Thursday 2026-12-17 11:00:40*
