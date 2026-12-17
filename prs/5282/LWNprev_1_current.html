@@ -1,0 +1,2579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>LWN Free Weekly Edition</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=LWNprevBridge&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://lwn.net/free/bigpage" target="_blank">LWN Free Weekly Edition</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-LWNprevBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=LWNprevBridge&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1107815/"
+                    >A native API for Linux configuration: varlink + systemd</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 00:00:00">
+                                2026-12-10 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jake Edge                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jake Edge</b><br></br>December 7, 2026
+           <hr></hr>
+<a href="/Archives/ConferenceByYear/#2026-Open_Source_Summit_Europe">OSS EU</a>
+</div>
+<p>
+At <a href="https://events.linuxfoundation.org/open-source-summit-europe/">Open
+Source Summit Europe</a> 2026, held in Prague, Czechia in October, Lennart
+Poettering gave a presentation on the <a href="https://varlink.org/">varlink</a> interprocess-communication
+mechanism and how systemd is using it to provide remote-access APIs for
+controlling Linux systems.  Varlink is fairly minimal, unlike <a href="https://en.wikipedia.org/wiki/D-Bus">D-Bus</a>, which
+is effectively being replaced in systemd; existing D-Bus functionality is
+being maintained, but new features are likely to be varlink-only.  Overall,
+he believes that more projects should be considering a move to varlink.
+</p>
+
+<p>
+He began with the premise that "<q>everybody drives Linux nodes via
+APIs</q>".  For people's laptops and desktops, that may not be true, but
+for servers and embedded systems, it generally is, he said.  One of the
+goals of the systemd project is to streamline this, "<q>so that these APIs
+are not bolted on as they currently are</q>".
+</p>
+
+<p>
+For example, cloud companies generally have an agent that can optionally be run on the
+cloud hosts to provide extra services on those nodes.  There are also
+<a href="https://en.wikipedia.org/wiki/Hypervisor">virtual-machine
+monitor</a> (VMM) agents, which are similar to the cloud agents but provide
+slightly different services.  <a href="https://www.qemu.org/">QEMU</a> has a VMM agent that helps manage <a href="https://en.wikipedia.org/wiki/Memory_ballooning">memory
+ballooning</a> via an API, for example.  The <a href="https://linuxcontainers.org/incus/">Incus</a> container manager has
+an agent as well.  All of them provide "<q>a largely similar set of
+operations</q>", some of which are implementation-specific and others that
+are more generic.
+</p>
+
+<p>
+There are also telemetry exporters that provide a means to extract
+information about the system: "<q>like how busy is the machine or how much
+disk space is still free</q>".  <a href="https://prometheus.io/docs/guides/node-exporter/">Prometheus Node
+Exporter</a> is the most prominent example, but there are others, he said.
+Cloud agents, VMM agents, and telemetry exporters were the three agent
+types that he
+wanted to focus on in the talk, though there are other types.  One that
+particularly interests him is the <a href="https://code.visualstudio.com/docs/remote/remote-overview">VS Code
+remote-development feature</a> that allows developers to specify a node to
+run the code that is built by the tool.  VS Code implements it by
+connecting to the node over SSH and injecting an executable agent to run on the remote
+node that it then interfaces with; "<q>I personally find this concept
+really really horrible, but this is how this all works.</q>".   Many of the services that the VS Code agent provides
+are similar to those of the other types
+</p>
+
+<a href="/Articles/1111139/">
+<img align="right" alt="[Lennart Poettering]" border="0" height="280" hspace="5" src="https://static.lwn.net/images/2026/osse-poettering-sm.png" title="Lennart Poettering" width="206"></img>
+</a>
+
+<p>
+He looked more closely at the QEMU and Incus agents, because they are both
+open source, and described the kinds of operations they provide.
+First up was filesystem access: allowing clients to see what was on a
+guest filesystem and to put files there.  They also provide the ability to mount
+filesystems into the virtual machine (VM) or container; "<q>hey, I have
+this share from the host that want to mount into the VM</q>".  Programs can
+be run on the targets via these APIs as well.
+</p>
+
+<p>
+Metrics and facts about the
+system can also be retrieved via the APIs, such as those he mentioned
+earlier.  There is support for syncing and freezing filesystems—useful to snapshot the disk for backups—system
+cloning, and live migration.  APIs for system shutdown, reboot, and suspend
+are available; suspend is particularly useful for migration.  In addition,
+there are configuration choices, such as date and time, time zone,
+hostname, and others, that can be set.  SSH keys are another item that can
+be managed via the APIs.  CPU reconfiguration, adding and removing CPUs
+from the VM, and user management rounded out his list. 
+</p>
+
+<p>
+There are more things that the QEMU and Incus agents provide, but his list
+covered the most important of those, he said.  The agents for the Azure and other clouds
+add a lot more cloud-specific APIs. "<q>I find that less interesting
+because I'm always interested in the generic case that we can abstract,
+that we can provide for everybody.</q>"
+</p>
+
+<h4>Varlink</h4>
+
+<p>
+Poettering then shifted gears to talk about varlink, which 
+has been adopted by systemd for its IPC needs.  It is "<q>relatively new,
+but not that new</q>", he said; LWN <a href="/Articles/742675/">covered
+varlink</a> shortly after it was <a href="https://harald.hoyer.xyz/2017/12/18/varlink/">announced</a> at the
+end of 2017.  In the context of systemd, varlink is meant to replace D-Bus; it has similar
+characteristics to D-Bus but "<q>has different semantics so it has
+different behavior</q>". 
+</p>
+
+<p>
+Varlink is not HTTP, but it is HTTP-friendly, he said; like HTTP, varlink has a
+request that is sent to an endpoint and then the requester awaits a
+response.  The <a href="https://uapi-group.org/specifications/specs/varlink/">UAPI varlink
+specification</a> defines two transports: an <tt>AF_UNIX</tt> (or <a href="https://man7.org/linux/man-pages/man7/unix.7.html">Unix-domain</a>) socket for
+local communication ("<q>how systemd talks to itself</q>") and an HTTP
+transport for remote communication that bridges the traffic to and from the
+<tt>AF_UNIX</tt> socket.  The <a href="https://github.com/systemd/varlink-http-bridge/#readme">varlink-httpd
+bridge</a> is a separate component that "<q>is completely generic, it has
+no understanding of the actual method calls or notifications that are
+actually sent over the wire</q>".
+</p>
+
+<p>
+For simple methods that are just a single request and response, the bridge
+uses an HTTP <tt>POST</tt> with JSON input and output.  For more complex
+methods, with a long-running connection where disconnect events need to be
+handled, the HTTP bridge uses <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API">WebSockets</a>.
+Something that varlink does not do, unlike D-Bus, is per-connection
+multiplexing; that means only a single method call can be running, whereas
+in D-Bus, any number of method calls can be queued.
+</p>
+
+<p>
+For the local case, <tt>AF_UNIX</tt> sockets are "<q>relatively cheap</q>", Poettering said, so
+it makes sense to have many connections serviced by worker threads, for
+example, rather than have a single thread that handles all of the requests.
+Over HTTP, though, HTTP/2 and HTTP/3 provide multiplexing directly in the
+protocol, which varlink takes advantage of.  The bridge has <a href="https://openapis.org/">OpenAPI</a> support as well, which means that
+the methods exposed are "<q>immediately available via OpenAPI
+metadata</q>".  There is a bit of an impedance mismatch between the
+concepts behind varlink and OpenAPI, but it is manageable.
+</p>
+
+<p>
+The <a href="https://man7.org/linux/man-pages/man1/varlinkctl.1.html"><tt>varlinkctl</tt></a>
+utility can be used to inspect and invoke varlink methods.  There is now a
+client-side plugin that allows it to switch to the HTTP transport; by
+default <tt>varlinkctl</tt> only uses <tt>AF_UNIX</tt> and SSH as
+transports.  With the plugin, methods can simply be invoked using a URL that
+represents the remote varlink endpoint.
+</p>
+
+<h4>Why?</h4>
+
+<p>
+Poettering noted that one of his projects, <a href="https://avahi.org/">Avahi</a>, was one of the first users of D-Bus,
+so he was "<q>involved in the inception of D-Bus</q>".  But now, "<q>I am
+telling you 'don't use D-Bus anymore, use varlink'</q>", which deserves an
+explanation.  One of the main reasons he was giving the talk was to
+communicate with the wider community about why "<q>D-Bus is not the best
+design in the world</q>"; it is not something that should only be discussed
+within the systemd community.
+</p>
+
+<p>
+At the outset, Poettering requested that he be interrupted with any
+questions, rather than holding them all to the end; it makes for a more
+interactive talk, which he prefers.  One attendee asked about a converter
+between D-Bus and varlink calls, but Poettering said that there was
+none. "<q>The semantics are too different</q>"; varlink and HTTP "<q>mix
+well</q>", varlink and D-Bus do not.  The systemd project is "<q>currently
+in the process of implementing basically everything that we already have as
+D-Bus also again in varlink, but, given that it's simpler, it's really
+nice</q>". 
+</p>
+
+<p>
+He can explain varlink easily because it is so simple, he said.  When using
+<tt>AF_UNIX</tt>, it is just a matter of opening the socket, sending some
+JSON and a null byte, and then reading a JSON response until the null byte
+is received.  That makes it "<q>drastically simpler</q>" than, say, <a href="https://grpc.io/">gRPC</a> or, especially, D-Bus, which has complex
+marshaling and semantics for global ordering, for example.  There are a
+myriad of other complexities as well; part of the reason there was
+resistance to D-Bus when it was introduced was due to the difficulty of
+learning it.
+</p>
+
+<p>
+Since varlink natively uses Unix-domain sockets, it can be used directly in
+systemd when it starts, "<q>which is lovely</q>".  It is also HTTP-friendly, as he noted, so
+that it will allow for remote access.  Using gRPC instead "<q>would be
+really really painful if we wanted to use it for local PID-1-level
+early-boot communication</q>" because there is no networking yet, which gRPC
+relies on.  Varlink also makes it easy to dispatch requests to
+socket-activated worker processes, which systemd uses extensively; with
+D-Bus, there needs to be a single daemon that answers all requests, which
+requires an event loop in order to be efficient.
+</p>
+
+<p>
+With varlink, each method call is a separate Unix-domain connection that
+systemd can activate a new process for.  That is actually less efficient,
+because a new process is started for every connection, "<q>but this is
+ideal for things that are almost never used</q>".  For example, an
+interface to a bootloader installer, which is only used when an operating
+system is being installed.  It is nice to have it available as a remote
+procedure call (RPC), but having to keep a daemon running for it at all
+times is wasteful.
+</p>
+
+<p>
+The round-trip efficiency of varlink is superior as well, he said.  For
+D-Bus, each call needs to go the D-Bus broker daemon and then to the service
+daemon, with the response returning over the same path.  But it is often
+more complicated than that because the service needs to authenticate the
+request, which means sending a message through the broker to <a href="https://github.com/polkit-org/polkit#readme">polkit</a> and getting a
+response back through the broker.  Varlink eliminates the broker, thus one
+hop of the traffic in both directions; the varlink service
+also talks to polkit directly to reduce those hops as well.
+</p>
+
+<p>
+Another advantage is in debuggability, Poettering said.  With varlink, <a href="https://man7.org/linux/man-pages/man1/strace.1.html"><tt>strace</tt></a>
+can be used to see the JSON traffic, which is "<q>the best thing ever</q>".
+Debugging D-Bus is painful, though there are tools that make it a bit
+better.  Being able to attach to a process with <tt>strace</tt> is easier,
+and the ability to do so "<q>has improved my life like very little
+else</q>".  There are a lot more reasons that varlink is better and he
+referred attendees to other talks he has given, such "Varlink Now!" (<a href="https://media.ccc.de/v/all-systems-go-2024-276-varlink-now-">video</a>)
+from the 2024 All Systems Go! conference, for more information on that.
+</p>
+
+<h4>APIs</h4>
+
+<p>
+Using systemd with its varlink APIs and the HTTP bridge now allows access
+to multiple API calls; "<q>can we actually do equivalent things to what the
+various agents provide?</q>" He went through some of the agent operations
+that he had mentioned earlier to show that the answer is largely "yes".
+</p>
+
+<p>
+The
+"<q>most generic</q>" operation, starting a process, can be done using the
+<tt>StartTransientUnit()</tt> method call.  It starts a systemd unit just
+as if <tt>systemd run</tt> was entered at the command line.
+Mounting filesystems can be done using the <tt>StartTransientUnit()</tt> call
+as well, with a mount unit instead of a service unit; unmounting is handled
+with the <tt>StopUnit()</tt> method.  The <tt>io.systemd.Hostname</tt>
+interface has a <tt>SetHostname()</tt> call to do what one might expect.
+It does that by talking to <a href="https://www.man7.org/linux/man-pages/man8/systemd-hostnamed.service.8.html">systemd-hostnamed</a>.
+There are also varlink APIs for shutdown, reboot, and suspend, which are
+accessed via the varlink API that talks to <a href="https://www.man7.org/linux/man-pages/man8/systemd-logind.service.8.html">systemd-logind</a>.
+</p>
+
+<p>
+Filesystem access is more interesting, he said.  There are various
+protocols that allow remote systems to read and write files, but one of the
+simplest is <a href="https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol">SFTP</a>, which is
+like the venerable <a href="https://en.wikipedia.org/wiki/File_Transfer_Protocol">FTP</a>
+file-transfer mechanism, but
+runs over <a href="https://en.wikipedia.org/wiki/SSH">SSH</a>.  An upgrade
+mechanism is used so that when a varlink filesystem-access request comes in, possibly via
+HTTP, it is transparently switched over to SFTP.  That is done without
+involving the SSH client or daemon at all, "<q>because the funnest part of
+SFTP is it's actually not 
+connected to SSH in any specific way</q>".  SFTP is a separate program that
+can be run and a pipe or a socket can be used to communicate with
+it. "<q>By using this we get filesystem access basically for free.</q>"
+Authenticated users who call the filesystem-access methods simply get
+handed off to SFTP, which allows the use of existing SFTP clients including the
+<a href="https://en.wikipedia.org/wiki/SSHFS">SSH Filesystem</a> (SSHFS). 
+</p>
+
+<p>
+For the telemetry realm, systemd has recently added <a href="https://www.man7.org/linux/man-pages/man1/systemd-report.1@@systemd.html">systemd-report</a>,
+which is a framework "<q>where all of the components in a system can
+provide metrics in a unified way</q>".  Components simply need to add a
+single varlink call to report their metrics and register an
+<tt>AF_UNIX</tt> socket in a specific <tt>/run</tt> subdirectory.  The
+framework coordinates calls to those sockets in order to request metrics
+from them.
+</p>
+
+<p>
+There are lots of bells and whistles in systemd-report, he said, because his company,
+Amutable, wants to be able to cryptographically sign data that is reported,
+but all of that is optional.  Backends for many services already exist to
+provide data from sources like the local hardware, systemd components, and
+third-party components.  It is not the same thing as Prometheus Node
+Exporter, but is "<q>conceptually very compatible</q>" with it.  The
+varlink interface was consciously designed so that it can be translated
+into the same form as used by Prometheus, but so far no one has implemented
+a bridge for it.
+</p>
+
+<p>
+He put up a slide with a long list of metrics that are provided, which can
+be seen in the <a href="https://www.youtube.com/watch?v=xSy6NLZRUTM">YouTube video of the
+talk</a> (specifically <a href="https://youtu.be/xSy6NLZRUTM?t=1584">at
+this point in that video</a>). It contained various kinds of information
+including facts about the system (such as architecture, kernel version,
+virtualization technologies), its current status (CPU, memory, and disk
+use, for example), journal messages, and more.
+</p>
+
+<p>
+He went back to his list of what agents can do and noted that the systemd
+varlink API covers nearly all of those items. It is missing the ability to
+sync and freeze filesystems.  It also lacks a way to set the time and time
+zone, but those are simply things that no one has gotten around to yet.  It
+has limited user and SSH-key management as well.  Most of the functionality exists
+because systemd already had it, not because someone "<q>actually sat down
+to implement all these things explicitly for the use case of remote
+access</q>".  Since "<q>we now have the bridge</q>", remote access comes
+for free.
+</p>
+
+<p>
+An audience member asked about the timeline for switching away from the
+D-Bus API.  Poettering said that new features being added to systemd are
+varlink-based, sometimes also with D-Bus support, but the project has not
+completed adding varlink support for all of the existing D-Bus calls.  "<q>We
+are quite far, but it's not complete.</q>" He estimated that by the end of
+2027, "<q>you should have everything that you can do via D-Bus also via
+varlink and a <i>lot</i> more</q>".
+</p>
+
+<h4>Design</h4>
+
+<p>
+D-Bus and other protocols rely on passing file descriptors between
+processes to provide access, but file descriptors are meaningless for
+remote access.  It is a useful technique for some use cases, but does not
+work with varlink HTTP bridge at all.
+Systemd tries to avoid passing file descriptors, he said.
+</p>
+
+<p>
+These days, a <a href="/Articles/794707/">process ID file descriptor</a> (pidfd) can be used locally as a
+handle for a particular process, but they are not meaningful remotely
+either.  But there is a way to produce a unique ID for a particular process
+on a
+system by combining three process-specific things: the process ID (PID) number, the inode
+number of the pidfd for it, and the boot ID.  Every pidfd in
+Linux has an inode associated with it and each of those has a 64-bit ID
+that is unique.  The boot ID is a <a href="https://en.wikipedia.org/wiki/Universally_unique_identifier">universally
+unique identifier</a>  (UUID) that is generated for each boot of the
+system.  "<q>This triplet identifies every process ever in a completely
+unique way.</q>"  Remote endpoints can use the triplet to pinpoint
+processes that they want to operate on "<q>in a completely race-free and
+non-ambiguous way</q>". 
+</p>
+
+<p>
+From a security perspective, <tt>AF_UNIX</tt> sockets provide information
+about the process ID and user that is writing to them, which can then be
+used for authentication.  But that does not work for HTTP; the Unix user of the
+remote client is not a useful concept.  The varlink HTTP bridge runs
+completely unprivileged and does not run as a real user; a transient user
+is created for each HTTP request and the user is removed once the request
+completes. 
+</p>
+
+<p>
+Polkit is used to authenticate the varlink calls.  A service hands off
+the authentication of a particular request to polkit, along with a bit of
+metadata.  Polkit makes a decision "<q>based on JavaScript stuff, which is
+a little bit weird, but whatever</q>" and gives a "yes" or "no" back to the
+service, which either performs the requested operation or denies it.  The
+plan is for polkit to be able to use the HTTP credentials directly in its
+JavaScript policy-handling code, so that specific <a href="https://en.wikipedia.org/wiki/OpenID#OpenID_Connect_(OIDC)">OpenID
+Connect</a> (OIDC) identifiers or TLS client certificates can be authorized.  The
+implementation for that is currently being worked on, he said.
+</p>
+
+<h4>VMs</h4>
+
+<p>
+Beyond the remote-access aspect, there is also a need to talk to an agent
+in a local VM.  That can be done via HTTP through a virtual network, but
+that requires a fair amount of setup; communication via an <a href="https://www.man7.org/linux/man-pages/man7/vsock.7.html"><tt>AF_VSOCK</tt></a> socket
+provides an easier path.   The varlink HTTP bridge can use
+<tt>AF_VSOCK</tt>, but there is still a problem: the local VM needs some
+time to come up, boot the kernel, and so on before it can be accessed from
+the host.  The usual way to deal with that is to retry, but "<q>it's slow
+and it's ugly</q>" to do so.
+</p>
+
+<p>
+For three years or more, systemd has provided the 
+<a href="https://man7.org/linux/man-pages/man3/sd_notify.3.html"><tt>sd_notify()</tt></a>
+mechanism that allows the VM to alert the host that it is up and running.
+The VMM sets a variable (SMBIOS type 11) that is passed into the VM to tell it to do that
+notification; the variable is directly settable from the QEMU command
+line.  There is also a notification when the VM exits, so an exit status
+from the VM can be returned.  It is analogous to the container use case, which
+was the original target for <tt>sd_notify()</tt>.  The
+notifications are particularly useful for testing scenarios, he said.
+</p>
+
+<p>
+He was over his allotted time, but since the next slot in the same room was
+his next talk, he continued through the "extra" time.  After that, there
+were some other questions including his overall vision of the scope and
+where things are headed.  The narrow topic was about what systemd provides,
+Poettering said, but varlink provides an easy to way to add services that
+are immediately available remotely if desired.  He would recommend that
+others stop looking at D-Bus and other IPC mechanisms to focus on varlink;
+"<q>it's very efficient locally and has really nice semantics</q>".  All of
+the work his company is doing is using varlink-based services; "<q>when our
+communication happens between our control plane and the virtual nodes, it's
+all varlink</q>".
+</p>
+
+<p>
+The final question was about service discovery for varlink, which is
+available in two flavors, Poettering said.  There is a low-level interface using
+<tt>varlinkctl list-sockets</tt> that shows all of the varlink endpoints
+on the system, which are not necessarily the ones of interest;
+<tt>varlinkctl list-registry</tt> shows the endpoints that are of more
+interest.  The HTTP bridge exposes both interfaces so there is now easy access
+to discover the varlink services.
+</p>
+
+<p>
+[Thanks to the Linux Foundation, LWN's travel sponsor, for assistance in
+attending Open Source Summit Europe in Prague.]
+</p><p><a href="/Articles/1107815/#Comments">Comments (58 posted)</a>
+</p><p>
+<a name="1108845"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1108845/"
+                    >Debian APT may obsolete some repository configurations in 2027</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 00:00:00">
+                                2026-12-10 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>December 8, 2026
+           </div>
+<p>A <a href="https://security-tracker.debian.org/tracker/CVE-2026-109518">critical
+security flaw</a> (CVE-2026-109518) was recently discovered in Debian's <a href="https://salsa.debian.org/apt-team/apt#apt">Advanced Package Tool</a>
+(APT) that could have allowed the installation of an attacker-controlled
+package, resulting in remote-code execution. While that was <a href="https://lwn.net/Articles/1105225/">quickly patched</a>, the
+vulnerability has prompted APT maintainer, Julian Andres Klode, to
+start removing some of APT's support for "<q>legacy repository
+formats</q>". He has <a href="https://lwn.net/ml/all/av7_w0YhAlMjzbjL%40jak-t14-g3/">sent a
+notice</a> to Debian's announcement list for developers stating that,
+beginning in 2027, support for some legacy formats may be removed from stable
+versions of Debian. As a result, Debian users—and owners of Debian package
+repositories—may need to make some changes to ensure that updates go
+smoothly.</p>
+
+<h4>Vulnerability</h4>
+
+<p>APT has seen few security problems in the last few years, at least according
+to the <a href="https://security-tracker.debian.org/tracker/source-package/apt">security
+tracker</a> for Debian's <tt>apt</tt> package. Prior to the recent
+vulnerability, the last CVE (<a href="https://security-tracker.debian.org/tracker/CVE-2020-27350">CVE-2020-27350</a>)
+issued for APT was in late 2020. In that case, APT's handling of ar and tar
+formats were missing input validation that <a href="https://lists.debian.org/debian-security-announce/2020/msg00215.html">could
+allow</a> an attacker to craft a malformed <tt>.deb</tt> file that would cause a
+denial-of-service attack. Since then, things have been quiet on the
+vulnerability front for APT until Max Justicz <a href="https://xitter.cf/just1cz/status/2118009777922228361">began poking
+around</a> for security problems with LLM assistance.</p>
+
+<p>This was not Justicz's first time finding a vulnerability in APT, though
+it was the first with the help of an LLM. In 2019, he discovered <a href="https://lists.debian.org/debian-security-announce/2019/msg00010.html">a
+flaw in APT that would allow a man-in-the-middle attack</a> (<a href="https://security-tracker.debian.org/tracker/CVE-2019-3462">CVE-2019-3462</a>) and
+let the attacker inject malicious content that would be treated as a valid package
+by APT. That, in turn, would allow the attacker to cause remote-code
+execution as root.</p>
+
+<p>Justicz's latest discovery is a flaw in APT's HTTP backend. If APT's
+<tt>Acquire::Retries</tt> option is turned on (which has been the default since
+the <a href="https://tracker.debian.org/media/packages/a/apt/changelog-2.6.1#:~:text=apt%20%282%2E3%2E2%29%20experimental">APT 2.3.2</a>
+release in April 2021) an attacker with the ability to manipulate HTTP
+traffic between a system and repository could cause APT to download and install
+a malicious payload in place of the desired package. Since APT installs packages
+as root, this would allow remote-code execution. Note that this only seems to
+affect downloads over HTTP; other APT backends, such as FTP, are not
+impacted.</p>
+
+<p>The difference between 2019 and now was the ease with which Justicz
+uncovered the flaw in APT. He <a href="https://xitter.cf/just1cz/status/2118009781390856665#m">said</a> that
+he was shocked by how easy it was to find the flaw, despite the fact that
+the LLM provider had "<q>nerfed</q>" its models to try to prevent them from
+exposing such flaws. "<q>I can only imagine what one could do with more
+time and access to less neutered models. We should expect some extremely
+crazy bugs to be found and exploited over the next few months.</q>"</p>
+
+<p>Klode seems to agree with Justicz's assessment. In his announcement, he
+said that "<q>ongoing advancements in AI have put a sharp eye on the
+incredible complexity of APT's downloading code</q>"; he blamed that
+complexity on the downloading code on efforts "<q>to maintain support for
+legacy repository formats that are not actually being used or can be
+trivially switched away from</q>".</p>
+
+<p>With the advancements in LLM-driven security research, Klode said that
+the benefits to users of maintaining the legacy downloading code were
+outweighed by the risks. Given that, he planned to begin removing support
+for some of the features from the version of APT in Debian unstable
+immediately. There is nothing abnormal about that; <a href="https://www.debian.org/releases/sid/">unstable is where Debian
+development happens</a>, after all, and Debian maintainers are not required or
+expected to maintain backward compatibility when uploading package changes
+to unstable.</p>
+
+<p>They are, however, expected to maintain backward compatibility in
+Debian's stable and oldstable releases. It is generally frowned upon when a
+user updates a package in a stable release to find that it has, for
+example, suddenly shed functionality. However, that is exactly what Klode
+has told Debian's development community to prepare for; he hopes to be able
+to provide security support in stable and oldstable for the APT features
+being removed in unstable, but said that may not be possible. "<q>Security
+updates in 2027 onward may remove features without prior warning.</q>"
+
+</p><h4>Removals</h4>
+
+<p>It helps to understand a bit about <a href="https://wiki.debian.org/DebianRepository">Debian repositories</a> to put
+the features Klode plans to remove in perspective. A repository is
+basically a directory that is reachable locally (e.g. <tt>file://</tt>) or
+over FTP, HTTP, HTTPS, SFTP, and so forth. In addition to one or more Debian
+packages, a <a href="https://wiki.debian.org/DebianRepository/Format">repository
+must include</a> a <a href="https://wiki.debian.org/DebianRepository/Format#A.22Release.22_files">release
+file</a>, named <tt>Release</tt> or <tt>InRelease</tt>, that provides metadata
+about the repository's contents, such as the architecture(s) supported, which
+Debian release the packages are for, and index files that list the contents of
+the directories under the main repository with hashes for each file.</p>
+
+<p>The <tt>Release</tt> file is the legacy format that has a detached PGP
+signature (<tt>Release.gpg</tt>), while the <tt>InRelease</tt> format contains
+an inline signature. While release files still provide MD5 hashes, the
+documentation specifies that only SHA256 or SHA512 hashes are to be used
+"<q>for security purposes</q>".</p>
+
+<p>APT, currently, supports repositories with MD5 or SHA1 hashes ("weak
+hashes"), the old <tt>Release</tt> format, and repositories that do not have a
+release file or hashes at all. Klode plans to remove support for the legacy
+format and for repositories that do not have a release file. He also plans to
+extend APT's hashes framework to treat repositories that only have weak hashes
+as unsigned. By default, APT treats unsigned repositories as untrusted and
+refuses to download data from them. Those changes, he said, will allow
+streamlining APT's downloading code going forward.</p>
+
+<p>In addition, Klode said there are other removals under consideration. For
+example, the options for allowing insecure repositories may be removed, as well
+as fallbacks to different <a href="https://wiki.debian.org/DebianRepository/Format#Compression_of_indices">compression
+types</a> for index files with the contents of a repository. Currently, servers
+are supposed to offer only xz-compressed files, but may also offer
+Gzip-compressed files for older APT clients. APT clients, currently, are
+expected to support xz, Gzip, and Bzip2. According to Klode, the fallback from
+one file format to another, such as xz to Gzip, "<q>introduces complex control
+flow and state management which could contain plenty of bugs</q>".</p>
+
+<p>APT does perform many of these operations in a sandbox as an unprivileged
+user ("_apt"), which may mitigate potential security problems. Klode's <a href="https://media.ccc.de/v/all-systems-go-2023-198-wip-sandboxing-apt">2023
+talk on his work toward sandboxing APT</a> provides information on how it
+works. However, he noted in his announcement that APT sandboxing is still
+incomplete, and attempts to add final verification steps outside of the sandbox
+(when files are handled as root) have failed.</p>
+
+<h4>Prepare</h4>
+
+<p>So far, while Klode has notified the Debian developer list of the possibility
+that some features may be removed from stable versions of APT in 2027, there has
+not been a notice to Debian users. No doubt some Debian administrators also pay
+close attention to the project's developer mailing lists, but others may be
+caught unaware if any of the features are removed from stable versions in an
+update.</p>
+
+<p>With one remote-code execution flaw found by LLMs in 2026, no doubt
+other actors are poking at APT with similar tools. The odds that code Klode
+called "<q>pretty bad</q>" contains no other security flaws are rather slim. It
+would probably be a good idea for any third parties providing Debian package
+repositories, or using them, to start planning for those features to be
+removed. Whether or not they actually are removed from stable releases, no harm
+could come from ensuring that repositories are compliant with the most recent
+recommendations from the project rather than depending on legacy format
+support.</p>
+
+<p></p>
+<p><a href="/Articles/1108845/#Comments">Comments (22 posted)</a>
+</p><p>
+<a name="1111121"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1111121/"
+                    >A step toward scatterlist removal</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 00:00:00">
+                                2026-12-10 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>December 4, 2026
+           </div>
+In order to obtain reasonable performance, devices on a system must be able
+to perform <span class="nobreak">I/O</span> directly to and from system
+memory, without involving the CPU.  Controlling these DMA transfers
+requires a fair amount of infrastructure within the kernel.  One of the
+oldest pieces of this infrastructure is the "scatterlist", which describes
+an <span class="nobreak">I/O</span> transfer in the address spaces seen by
+both the CPU and the device in question.  Scatterlists have been showing
+their age for some time, and various parts of the kernel have been moving
+away from them.  <a href="/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com">This
+patch series</a> from Alistair Popple is an attempt to move the <a href="https://docs.kernel.org/driver-api/dma-buf.html">dma-buf
+subsystem</a> away from scatterlists, but it is meant to have wider
+applicability.
+<p>
+</p><h4>Scatterlists</h4>
+<p>
+<span class="nobreak">I/O</span> buffers are usually set up in the kernel's
+virtual address space, but they can be created within a user-space process
+as well.  In either case, the device that is meant to perform <span class="nobreak">I/O</span> on that buffer is not part of the address space
+in question, and so cannot use the addresses seen by either the kernel or
+user space.  In simple cases, a device might have access to the system's
+physical address space.  On more complex systems, though, devices on a
+given bus may see an address space of their own.  The use of <span class="nobreak">I/O</span> memory-management units (IOMMUs) adds a further
+complication, essentially creating a new virtual address space for
+DMA-capable devices.  Obviously, having each device driver deal with this
+range of possibilities would lead to a lot of duplicated code and bugs, so
+the kernel provides <a href="https://docs.kernel.org/core-api/dma-api.html">a set of support
+functions</a> to hide those details.
+</p><p>
+At the core of many of these functions is <a href="https://elixir.bootlin.com/linux/v7.3.4/source/include/linux/scatterlist.h#L11"><tt>struct
+scatterlist</tt></a>:
+</p><p>
+</p><pre>
+    struct scatterlist {
+	unsigned long	page_link;
+	unsigned int	offset;
+	unsigned int	length;
+	dma_addr_t	dma_address;
+    #ifdef CONFIG_NEED_SG_DMA_LENGTH
+	unsigned int	dma_length;
+    #endif
+    #ifdef CONFIG_NEED_SG_DMA_FLAGS
+	unsigned int    dma_flags;
+    #endif
+    };
+</pre>
+<p>
+The first step in setting up a scatterlist is to turn the virtually
+addressed DMA buffer into a set of tuples, each of which contains a pointer
+to the <a href="https://elixir.bootlin.com/linux/v7.3.4/source/include/linux/mm_types.h#L43"><tt>page</tt>
+structure</a> referring to the underlying memory, an offset into that page,
+and the length of the data to be transferred to or from that page.  For a
+single such tuple, the address of the <tt>page</tt> structure is stored
+(using <a href="https://elixir.bootlin.com/linux/v7.3.4/source/include/linux/scatterlist.h#L119"><tt>sg_assign_page()</tt></a>)
+in the <tt>page_link</tt> field of the corresponding <tt>scatterlist</tt>
+structure; the <tt>offset</tt> and <tt>length</tt> fields contain the rest
+of the tuple.
+</p><p>
+Naturally, there are complications.  A typical transfer might involve a
+number of disjoint regions of memory, so scatterlists tend to be allocated
+as arrays.  There are also places in the kernel where these arrays are
+concatenated together; rather than allocate a new array and copy the data,
+the kernel sets a special flag in the <tt>page_link</tt> field of the last
+entry in the first array, and sets the rest of that field to point to the
+next set of <tt>scatterlist</tt> structures.  In other words,
+<tt>page_link</tt> might have better been defined as a union containing a
+pointer to either a <tt>page</tt> or <tt>scatterlist</tt> structure, but
+that is not how it evolved.
+</p><p>
+The DMA-mapping subsystem will ingest a scatterlist and fill in the
+information needed by the device to perform a DMA transfer; specifically,
+it sets <tt>dma_address</tt> to an address that the device can use.  That
+subsystem might also be able to coalesce some scatterlist entries into a
+smaller number; an IOMMU might be used, for example, to make a scattered
+range of physical memory look contiguous to the device.  So the number of
+entries programmed into the device may differ from what the scatterlist
+originally contained.
+</p><p>
+Scatterlists have been part of the kernel for decades (they were originally
+introduced as part of the SCSI subsystem in the 0.98.6 release in 1992),
+but they have been showing their age for some time.  The use of
+<tt>page</tt> structures is one example.  One of the many goals of the
+long-running folio conversion is to bring an end to widespread use of those
+structures, which should be an internal memory-management detail.  Passing
+a scatterlist to a device driver gives it access to the <tt>page</tt>
+structures from which it was created, exposing information that might be
+best hidden.  Scatterlists also do not work well for memory that has no
+<tt>page</tt> structure at all, as might be the case for device memory used
+for <a href="/Articles/767281/">P2PDMA</a> transfers.  So there has long
+been interest in moving away from them; the block subsystem, for example,
+makes relatively little use of scatterlists at this point.
+</p><p>
+</p><h4>Moving dma-buf past scatterlists</h4>
+<p>
+They are still used in the dma-buf subsystem, though, and that creates
+problems for the reasons described above.  Facilitating P2PDMA transfers,
+for example, is one thing that developers would like a dma-buf to do.
+Popple's patch set aims to replace scatterlists in this subsystem with a
+new infrastructure based around two structures, one for the CPU side of an
+operation and one for the device side.  On the CPU side, there is
+<tt>struct dma_shared_buf</tt>:
+</p><p>
+</p><pre>
+    struct dma_shared_buf {
+	struct p2pdma_provider *provider;
+	unsigned long attrs;
+	size_t size;
+	size_t nr_ranges;
+	struct phys_vec ranges[] __counted_by(nr_ranges);
+    };
+</pre>
+<p>
+The core of this structure is <tt>ranges</tt>, which uses the existing <a href="https://elixir.bootlin.com/linux/v7.3.4/source/include/linux/types.h#L175"><tt>phys_vec</tt>
+structure</a>:
+</p><p>
+</p><pre>
+    struct phys_vec {
+	phys_addr_t	paddr;
+	size_t		len;
+    };
+</pre>
+<p>
+Setting up a DMA transfer involves filling in one or more of these
+structures with the physical addresses of the memory to be transferred.
+Since physical addresses, rather than <tt>page</tt> structures, are used,
+memory that lacks <tt>page</tt> structures can be represented here as well.
+In the case of device memory, the <tt>provider</tt> pointer indicates the
+device hosting the memory in question; that information is needed to map
+the memory for the device performing the <span class="nobreak">I/O</span>.
+</p><p>
+Passing a <tt>dma_shared_buf</tt> pointer to this new function:
+</p><p>
+</p><pre>
+    struct dma_addr_list *
+    dma_shared_buf_map(struct device *dev, const struct dma_shared_buf *shared_buf,
+		       enum dma_data_direction dir);
+</pre>
+<p>
+Will return a pointer to a <tt>dma_addr_list</tt> structure:
+</p><p>
+</p><pre>
+    struct dma_addr_list {
+	size_t size;
+	unsigned int nr_ranges;
+	void *priv;
+	struct dma_iova_state state;
+	unsigned long attrs;
+	bool bus_addr;
+	struct dma_addr_range ranges[] __counted_by(nr_ranges);
+    };
+</pre>
+<p>
+Where <tt>ranges</tt> is an array of:
+</p><p>
+</p><pre>
+    struct dma_addr_range {
+	dma_addr_t addr;
+	size_t len;
+    };
+</pre>
+<p>
+The result is a set of addresses that are usable by the device performing
+the DMA transfer.  There is no remaining trace of the source of those
+addresses here, so the device driver will not have access to that memory.
+It also need not know whether it is transferring to system memory or
+directly to another device's memory.  The result is a cleaner, more
+flexible, scatterlist-free API.
+</p><p>
+Of course, there are a lot of drivers that currently expect scatterlists;
+converting them all to the new API would make for a challenging patch
+series.  So the series provides convenience functions like:
+</p><p>
+</p><pre>
+    int dma_addr_list_to_sgt(struct sg_table *sgt, const struct dma_addr_list *addrs);
+</pre>
+<p>
+This function will convert a <tt>dma_addr_list</tt> into an <a href="https://elixir.bootlin.com/linux/v7.3.4/source/include/linux/scatterlist.h#L39"><tt>sg_table</tt></a>
+(a container structure with a <tt>struct scatterlist</tt> pointer and
+length).  The resulting scatterlist will have its <tt>page_link</tt>
+entries set to zero, though, so it contains no CPU-side information.  Any
+drivers that were accessing the underlying <tt>page</tt> structures, thus,
+will not work well with these scatterlists.
+</p><p>
+This series is a new RFC, but it is a subset of <a href="/ml/dri-devel/20261120-dma_mapping_type_v4-v3-0-c0183a409bdf@nvidia.com/">a
+larger series</a> that Popple has been working on for some time.  He is
+mostly looking for feedback on the overall approach at this point.  To
+date, he has not received much of that, with most of the comments posted
+coming from the Sashiko review bot, which is not known for its focus on
+design details.  Chances are that this work will require some evolution
+still before it is considered ready; changes to the DMA infrastructure can
+have wide-ranging implications, and need careful consideration.  Even then,
+though, there will still be thousands of uses of <tt>struct
+scatterlist</tt> in the kernel; cleaning them up will be a long-term
+project, to say the least.
+</p><p><a href="/Articles/1111121/#Comments">Comments (none posted)</a>
+</p><p>
+<a name="1110599"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1110599/"
+                    >More debate around the hierarchical bandwidth server</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 00:00:00">
+                                2026-12-10 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>December 9, 2026
+           </div>
+<p>
+The Linux kernel has supported realtime process scheduling since 1995,
+but it has not been easy to configure realtime processes correctly. The existing
+settings, while functional, make it possible to destabilize a system and add
+undue complexity to the scheduler code. The
+<a href="/Articles/1024757/">
+hierarchical constant bandwidth server</a> is designed to address that problem.
+The patch series was posted by Yuri Andriaccio, although it contains work from
+Luca Abeni as well, and is now in its
+<a href="https://lwn.net/ml/all/20261109163616.195264-1-yurand2000@gmail.com/">
+seventh revision</a>. It has prompted a lengthy discussion about what the
+user-visible interface for the bandwidth server should look like. There is a
+tradeoff to make between precise control and intuitive clarity; the
+scheduling developers seem to have decided on the former.
+</p>
+
+<h4>Background</h4>
+
+<p>
+Currently, tasks in the realtime scheduling class
+are the second-highest-priority kind of process in the
+kernel, behind deadline tasks. That means that a single realtime task
+can use almost all of the CPU time on a system—only 5% is reserved for other
+tasks by the <a href="/Articles/934415/">deadline server</a>. A server, in this
+context, refers to a task that is scheduled with higher priority which lends its
+time to tasks in lower-priority scheduling classes. Administrators who
+want to assign specific amounts of CPU time to realtime tasks can put them in a
+control group and adjust the
+<a href="https://docs.kernel.org/scheduler/sched-rt-group.html">realtime group
+scheduling settings</a>. That interface is not suitable for everyone, though,
+because it deals poorly with nested control groups and can destabilize the
+system if misused. Several scheduling developers
+<a href="https://lwn.net/ml/all/20261105164724.yxONBd03@linutronix.de">
+would like to remove it</a>.
+</p>
+
+<p>
+The hierarchical constant bandwidth server is an attempt to provide a better
+interface that deals gracefully with nested control groups. Like the deadline
+server, it works by having a special scheduling task that runs at the highest
+priority, and gives a fixed, configurable amount of CPU time to every task
+associated with it. Each control group
+that contains realtime tasks can be assigned a "run time" and a "period", both
+denominated in microseconds. Together, they specify the bandwidth assigned to a
+task. The constant bandwidth server is responsible for ensuring that the
+tasks within that control group run for the specified time once per
+specified period, and enforces that hierarchically.
+A control group where the settings are not configured is
+allowed to use any remaining amount of CPU time.
+</p>
+
+<h4>Discussion</h4>
+
+<p>
+That picture is slightly complicated because realtime tasks are often
+pinned to particular CPUs, and so settings can be per-CPU as well as
+per-control-group. The interface presented in the seventh version of the
+patch set required one of two things: either that no processes within the
+control group are pinned to particular CPUs, or that they are pinned to
+particular CPUs before configuring the run time and period.
+Tejun Heo
+<a href="https://lwn.net/ml/all/212c244d534ee1fdb0538a980789e16c@kernel.org/">
+objected</a> to that choice, saying that he would prefer the assigned CPUs
+and configured run time and period to be orthogonal. If users choose to enable
+conflicting settings, that is their problem, he said. He would also prefer
+the way the configured settings are reported to be made more consistent; the
+current sysfs implementation makes it hard to see when a CPU has zero bandwidth
+assigned to it.
+</p>
+
+<p>
+Andriaccio
+<a href="https://lwn.net/ml/all/20261111175657.250354-1-yurand2000@gmail.com/">
+explained</a> that it had previously left out the connection between
+chosen CPU and the bandwidth settings, but that this caused problems with
+over-provisioning. If an administrator gave a task 10% of all CPUs, but then
+restricted the task to only running on a subset of CPUs, the reserved time on
+the other CPUs would go to waste. By making the CPU-pinning code and the
+bandwidth-server code aware of one another, that circumstance can be avoided. In
+turn, that would make it easier for administrators to configure their desired
+behavior.
+</p>
+
+<p>
+Scheduling maintainer Peter Zijlstra
+<a href="https://lwn.net/ml/all/20261127114828.GS49833@noisy.programming.kicks-ass.net/">
+didn't think</a> that over-provisioning of this kind was a problem. On the
+other hand, he didn't approve of the thought of limiting only a subset of CPUs
+to a given bandwidth, a problem that Abeni
+<a href="https://lwn.net/ml/all/20261119151416.33f90a64@linux.fritz.box/">
+also pointed out</a>. If a control group sets an overall run time and
+period, and sets some specific CPUs to be exempt from that limit, moving a task
+between CPUs changes how it is scheduled, which seriously complicates the
+analysis of how much CPU time a task should receive. 
+Abeni suggested that run time and period should be configured for all CPUs in a
+control group or none of them; mixed configurations would not be supported.
+</p>
+
+<p>
+Heo also
+<a href="https://lwn.net/ml/all/471bf8d446becabfca00041fb2a78067@kernel.org/">
+thought that</a> it would be simpler if the interface were always per-CPU, with
+no ability to set control-group-level overall run time at all.
+He wasn't sure if it would simplify the implementation, but it would be more
+easily explained to users. Abeni <a href="https://lwn.net/ml/all/20261120120659.2e902463@linux.fritz.box/">
+thought</a> that this was difficult because users often want tasks to be able
+to migrate between cores. If tasks can migrate between cores, then the
+scheduling code can only guarantee bandwidth on a per-control-group basis, not
+on a per-CPU basis, so control-group-level configuration results in
+a more straightforward mapping of settings onto guaranteed behavior.
+</p><p>
+
+</p><p>
+The constraint that control groups should either specify configurations for all
+cores and pin tasks to particular CPUs, or set a single bandwidth for the whole
+group, should just be documented, Heo
+<a href="https://lwn.net/ml/all/6fef47e08a37079c08806b3c57994778@kernel.org/">
+thought</a>, and not enforced by the kernel. Abeni acquiesced on that point, but
+had
+<a href="https://lwn.net/ml/all/20261120212418.10221f2e@linux.fritz.box/">
+another problem</a> with Heo's proposed interface. If realtime tasks are pinned
+to particular cores and given guaranteed bandwidth, it could invalidate one of
+the core assumptions of the deadline scheduler, which relies on the fact that
+tasks can be moved around if needed to assign tasks in a way that will respect
+their assigned deadlines. Heo had
+<a href="https://lwn.net/ml/all/06f4c157677f99fc5386dba4c9d68cd2@kernel.org/">
+a suggested fix</a>, but Juri Lelli had
+<a href="https://lwn.net/ml/all/awQTy09VbrDn9RpA@jlelli-thinkpadt14gen4.remote.csb/">
+a different idea</a>.
+</p>
+
+<p>
+He suggested that the problem could be solved the same way that it already was
+for the default scheduler class: by walking up the control-group hierarchy,
+keeping track of how much work has been pinned to each CPU, and using that
+information to make scheduling decisions. The downside is that the enforcement
+of parent groups' settings on their children requires walking the tree in the
+opposite direction, so there would need to be two passes. It also wouldn't solve
+the problem of asymmetric configurations, where some CPUs are limited and some
+are unlimited, but he was in favor of just documenting that as a thing that one
+shouldn't do.
+</p>
+
+<p>
+There are cases where it makes sense to have a control group that includes CPU
+cores scheduled with the bandwidth server, and cores that are not. Lelli
+<a href="https://lwn.net/ml/all/awfe_r5McCTzr84x@jlelli-thinkpadt14gen4.remote.csb/">
+provided an example</a>: if an application has some tasks that need a guaranteed
+budget, and others that need to be able to preempt normal tasks, but that don't
+use much CPU, it could make sense to schedule them all as realtime tasks. The
+former group would need the bandwidth server, and the latter group would not. In
+that situation, it could make sense to segregate the two groups into their own
+sets of CPU cores. Heo
+<a href="https://lwn.net/ml/all/c9eeab238a98617755772b8030109a31@kernel.org/">
+agreed</a>. That kind of situation was why he wanted CPU affinity to be
+separated from configured bandwidth, he said, to give users more flexibility.
+</p>
+
+<p>
+The discussion appears to have concluded for now, having reached a consensus
+that mixing per-CPU and per-control-group settings is probably not a good idea.
+Andriaccio seems likely to incorporate the rest of the feedback on the feature's
+user interface into version eight of the patch set. Soon, Linux users may be
+able to configure their realtime processes in a consistent way.
+</p>
+<p><a href="/Articles/1110599/#Comments">Comments (2 posted)</a>
+</p><p>
+<a name="1109473"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1109473/"
+                    >Publii: a headless CMS for static web sites</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-10 00:00:00">
+                                2026-12-10 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>December 3, 2026
+           </div>
+<p><a href="https://en.wikipedia.org/wiki/Static_site_generator">Static-site
+generators</a> have long been popular with some bloggers and web-site
+administrators—but some non-technical users have tended to prefer <a href="https://wordpress.org/">WordPress</a> and other content-management systems
+that offer WYSIWYG editors and push-button publishing. However, the constant
+stream of LLM-discovered security flaws makes static sites more attractive than
+ever. <a href="https://getpublii.com/">Publii</a>, a cross-platform desktop
+application that serves as a <a href="https://en.wikipedia.org/wiki/Headless_content_management_system">headless
+content-management system</a> (CMS), offers a compromise: a simple way to manage
+and publish sites without needing to secure a publicly accessible CMS. The <a href="https://getpublii.com/blog/release-048.html">most recent feature
+release</a> introduced live site previews, an improved WordPress importer, and
+the ability to work on multiple sites at once.</p>
+
+<h4>Time to migrate</h4>
+
+<p>For many years, I used WordPress as the CMS for my <a href="https://zonker.net/">personal site</a> and was relatively happy with it. I
+migrated the site to the <a href="https://lwn.net/Articles/992219/">ClassicPress</a> fork of WordPress in
+2024, when the ongoing <a href="https://lwn.net/Articles/991906/">controversies</a> introduced too much
+uncertainty around the WordPress project for my liking. Recent <a href="https://lwn.net/Articles/1096195/">vulnerabilities in WordPress and
+ClassicPress</a>, as well as the <a href="https://lwn.net/Articles/1102014/">PHP
+vulnerabilities</a> in October, led me to reconsider what type of CMS to use
+entirely. Clearly it was time to migrate to a static web site as soon as time
+allowed—once I could make up my mind what I would use instead. Spoiler
+alert: it took me more time to decide what project to use than it took for me to
+perform the migration.</p>
+
+<p>The reason that deciding is hard is that there are too many static-site
+generators to choose from. <a href="https://jamstack.org/generators/">One
+directory of such projects</a> currently lists a total of 377 open-source site
+generators implemented in just about any programming language one might want to work
+with. Over the years, I've used a number of the static-site generators listed
+there—such as <a href="https://gohugo.io/">Hugo</a>, <a href="https://middlemanapp.com/">Middleman</a>, and <a href="https://github.com/DavidSatimeWallin/bashblog-ng#bashblog-ng">bashblog-ng</a>—either
+for my own sites or work-related projects. Each one has its own strengths and
+weaknesses, but they have one thing in common: they all lack a graphical management
+interface and WYSIWYG editor for creating posts and pages. That's fine for
+publishing a site that is primarily text; but not so great for a personal blog
+with plenty of cat pictures, album cover images, and so forth. Image management
+is a bit of a slog when you have to copy pictures into the right directory,
+manually resize images for thumbnails, remember the proper Markdown markup,
+and so forth.</p>
+
+<p>Publii is well-suited for creating image-heavy posts, has a
+simple site-management interface, and it generates a static site that has no
+need for a server-side database, PHP, or any other server-side scripts. (The default theme
+does include some JavaScript that is rendered on the browser side.) It is a much easier
+sell for non-technical users who are intimidated by the command-line
+requirements of traditional static-site generators, which makes it a good choice
+for Linux users who are supporting friends or family in maintaining a web
+site.</p>
+
+<h4>Get Publii</h4>
+
+<p>The project is developed by a small company called TidyCustoms. It has been in
+development since 2018, and the bulk of development has been done by two
+developers: Tomasz Dziuda and Bob Mitro. There are a handful of other contributors who have
+added code over the years, but development is largely steered by
+TidyCustoms. The application is licensed under the GPLv3; it is an <a href="https://www.electronjs.org/">Electron</a> application and primarily
+written in JavaScript. The company seems to fund the application's development
+by selling themes and plugins for Publii.</p>
+
+<p>Currently, most Linux distributions do not include packages for Publii in
+their repositories. The project's <a href="https://getpublii.com/download/">download page</a> does offer an AppImage,
+a Debian package, and an RPM for x86-64 systems. It does not, however, specify
+which operating systems the packages are expected to be compatible with;
+presumably users have to hope for the best and fall back to the AppImage if the
+other packages fail. There is also a <a href="https://github.com/GetPublii/Publii/wiki/App-build-process">short
+guide</a> on building Publii from source for development purposes.</p>
+
+<p>Once Publii is installed, the first order of business is to create a web
+site. Publii prompts the user to name the site, add an author, and <a href="https://getpublii.com/docs/adding-editing-and-deleting-posts.html#choosinganeditor">choose
+which editor</a> to use to create content. Publii offers three options: <a href="https://getpublii.com/docs/the-block-editor.html">block</a>, <a href="https://getpublii.com/docs/the-markdown-editor.html">Markdown</a>, and <a href="https://getpublii.com/docs/post-editor.html">WYSIWYG</a>. The WYSIWYG and
+Markdown editors should require little explanation—users who want a
+word-processor-type experience should choose the WYSIWYG editor, and those who
+prefer a plain-text format should choose the Markdown editor.</p>
+
+<blockquote>
+<a href="/Articles/1110858/#wysiwyg">
+<img alt="[Publii's WYSIWYG editor]" border="0" class="photo" src="https://static.lwn.net/images/2026/Publii-WYSIWYG-sm.png" title="Publii's WYSIWYG editor"></img>
+</a>
+</blockquote>
+
+<p>The block editor may be familiar for people switching from WordPress; it is
+similar to the <a href="https://wordpress.org/gutenberg/">Gutenberg editor</a>
+that has shipped with WordPress since <a href="https://wordpress.org/documentation/wordpress-version/version-5-0/">version 5.0</a>
+in 2018. With the block editor, every element of content such as a paragraph,
+image, code snippet, or header is a separate block that can be easily
+reordered.</p>
+
+<p>Users can also choose which editor to use on a per-post basis; one might
+default to using the Markdown editor but switch to WYSIWYG, say, when they wish
+to publish a blog post with a large number of cat pictures. However, once a post
+is created then it's only editable with the type of editor used to create
+it. So, for example, a user can't create a post using the block editor and then
+switch to Markdown for the same post. Once a post is associated with an editor,
+it is edited in that format going forward.</p>
+
+<p>Publii's WYSIWYG editor is based on <a href="https://hugerte.org/">HugeRTE</a>, and there is an API that can be used by
+developers to add custom formatting to the editor as part of a theme. The <a href="https://getpublii.com/dev/post-editor-api/">API documentation</a> has
+examples of adding custom formatting, such as drop caps, that would be
+accessible via the editor.</p>
+
+<h4>Site setup</h4>
+
+<p>Before diving into creating posts, users should visit the site and server
+settings to set defaults. Publii's site settings allow users to tweak
+search-engine optimization and privacy settings (e.g., whether to enable a GDPR
+cookie banner), enable or disable performance tweaks such as HTML compression,
+and set up <a href="https://ogp.me/">Open Graph</a> cards that will appear on
+social media sites when content from a web site is shared. Note that the default
+theme and settings for Publii should not require a GDPR notice, but users can
+add analytics to a site (for example) via various plugins that might then
+collect user data.</p>
+
+<p>Publii supports <a href="https://getpublii.com/docs/recommended-server-settings.html">several
+deployment methods</a> to <a href="https://getpublii.com/docs/syncing-your-server.html">sync static site content</a>: it supports S3-compatible
+storage, GitLab and GitHub pages, SFTP, FTP (plain or with TLS), and others. If none of those
+are quite suitable, users can choose "manual deployment" and simply save content
+to a local directory for the user to manage in whatever way works best.</p>
+
+<p>By default, new sites use the <a href="https://marketplace.getpublii.com/themes/simple/">Simple</a> theme shipped
+with Publii. As the name suggests, the Simple theme is fairly plain. Some of the
+options for themes can be tweaked via the <a href="https://getpublii.com/docs/theme-settings.html">Theme Settings</a>
+page. For example, it's possible to change the number of posts shown on a site's
+home page, adjust the footer text for the site, change some of the layout
+options (like page width), or add a top-of-page image.</p>
+
+<p>There are <a href="https://marketplace.getpublii.com/themes/">other themes</a> available, but
+the selection is a bit slim; users may want to either customize one of the
+existing themes or make their own. It is possible to go well beyond the options
+exposed in the theme settings user interface by working with a theme's template
+files directly. Publii uses the <a href="https://handlebarsjs.com/">Handlebars</a> templating system for <a href="https://getpublii.com/dev/how-the-theme-is-rendered/">rendering its
+themes</a>; the files are <a href="https://getpublii.com/dev/introduction-tags/">stored as <tt>.hbs</tt>
+files</a> in the Handlebar format. The <a href="https://getpublii.com/dev/">developer documentation</a> explains how
+<a href="https://getpublii.com/dev/theme-structure/">themes are structured</a>
+and gives some guidance on creating and modifying themes.</p>
+
+<p>Content creation with Publii is fairly straightforward; users who have worked
+with WordPress or other CMSes should take to it like a duck to water. The one
+thing that might trip some people up is that Publii does not have a "publish"
+button—when a user clicks "Save and close" to exit the editor, the post is
+considered published. If a post is not yet ready to publish, the user should
+click "Save as draft" but that's not entirely obvious. It would be easy to
+accidentally queue up a post for publication without meaning to do so.</p>
+
+<p>However, a saved post is not automatically uploaded to the site until a user
+explicitly takes the steps to generate the new site files and synchronize them to
+the web site. It's a good practice to get in the habit of previewing the site
+updates before uploading changes. Any post can be previewed while it's being
+edited, just click "Preview" in the top-left corner. Another option is to turn
+on local site preview, which will provide a live preview of the entire site
+rather than just one post.</p>
+
+<blockquote>
+<a href="/Articles/1110858/#preview">
+<img alt="[Publii's live preview setup]" border="0" class="photo" src="https://static.lwn.net/images/2026/Publii-preview-sm.png" title="Publii's live preview setup"></img>
+</a>
+</blockquote>
+
+<h4>Migrating a site</h4>
+
+<p>Publii's site-import features are currently limited to WordPress and, with a
+plugin, Markdown content. <a href="https://getpublii.com/docs/import-wordpress-into-static-html-site.html">Migrating
+a WordPress site to Publii</a> requires <a href="https://wordpress.com/support/export/">exporting content</a> as a <a href="https://support.lexblog.com/hc/en-us/articles/360001119712-About-WXR-files">WordPress
+Extended RSS (WXF)</a> file and then importing that into Publii. In my limited
+testing, which consisted of importing more than 250 posts exported from
+ClassicPress, the importer worked quite well. The only real problem that I
+encountered is that images are not part of the WXF file. Publii attempts to
+download images when it's running the import, but if the images are not online
+Publii cannot import them. This might be a surprise to users who, say, want to
+revive an old site that has been offline for a while. Publii does provide a
+report after the import which will show what was successfully imported and what
+was not. It also saves logs of its regular operations (e.g. rendering a site,
+deploying a site, and so forth); the logs can be found by going to the Log
+viewer from the Tools menu.</p>
+
+<p>The third-party plugin to add <a href="https://marketplace.getpublii.com/plugins/markdown-importer/"> Markdown
+import</a> is relatively new: it was published on November 25, which was
+convenient since that allowed me to work on importing a Hugo site over the
+Thanksgiving holiday. I had converted <a href="https://dissociatedpress.net/">this site</a> to Hugo from WordPress last
+year, and decided to see how hard it would be to migrate from Hugo to Publii. It
+turns out converting from Hugo was not difficult at all; the plugin imported
+more than 140 posts in just a few minutes with no problem. The Markdown plugin
+should be suitable for converting many types of static sites to Publii as long
+as the posts are saved in Markdown.</p>
+
+<p>As with themes, there are a handful of <a href="https://getpublii.com/docs/plugins.html">plugins</a> for Publii that
+can add functionality like Markdown imports, <a href="https://marketplace.getpublii.com/plugins/disqus-comments/">Disqus comment
+integration</a>, <a href="https://marketplace.getpublii.com/plugins/mermaid-support/">Mermaid
+diagram support</a>, <a href="https://marketplace.getpublii.com/plugins/syntax-highlighter/">syntax
+highlighting for code</a>, and more.</p>
+
+<p>While Publii has many strengths, there are paper cuts and design
+limitations that make it less than ideal in some scenarios. The first drawback
+is that, as a desktop application, it is not well-suited
+for any sites that need to be managed by more than one person. It would not be
+my first choice for managing any site that needed to be regularly updated by
+multiple authors. That said, there is a <a href="https://getpublii.com/docs/publii-on-multiple-computers-via-dropbox.html">guide</a>
+for a multi-user setup that depends on cloud storage such as Dropbox. However,
+that still requires coordination between users to ensure that one person's
+changes do not overwrite another person's work.</p>
+
+<p>One of the things I find annoying about Publii, when compared to other
+static-site generators, is that it stores content in a local <a href="https://sqlite.org/">SQLite</a> database rather than storing content in
+plain text. This is unlikely to be a problem for most users—but there are
+times when it is a major downside compared to (say) Hugo. Sometimes 
+it's convenient to be able, for example, do a search-and-replace operation on
+all of a site's content at once. It is possible to edit content in Publii's
+database using the <a href="https://sqlite.org/cli.html"><tt>sqlite3</tt>
+command-line utility</a> or a utility like <a href="https://sqlitebrowser.org/">DB Browser for SQLite</a>; but that is a bit
+more of a headache than just working with plain text.</p>
+
+<h4>Still growing</h4>
+
+<p>Publii is still maturing and has not built up a large community like
+WordPress or Hugo. It has fewer third-party plugins and themes, as well as a
+smaller pool of enthusiasts who might answer questions or help with
+problems. That, of course, may be a temporary problem as more people learn about
+Publii and the project continues to improve.</p>
+
+<p>I had tried Publii a few years ago and found it wanting; it seems like the
+project has matured quite a bit since then both in terms of stability and
+features. It is not suitable for every web site project, but I've found it to be a
+decent option for managing my personal projects. It seems likely that Publii
+would work well for most personal blogs or any site project that is primarily
+managed by a single person.</p>
+
+<p></p>
+<p><a href="/Articles/1109473/#Comments">Comments (12 posted)</a>
+</p><p>
+</p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1110270/"
+                    >Asymmetric cryptography is feeling the squeeze</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>December 1, 2026
+           </div>
+<style>
+math { font-size: larger; }
+</style>
+
+<p>
+Asymmetric cryptography depends on having problems that are easy to solve if some
+private information is known, and hard to solve otherwise. What exactly "easy" and
+"hard" mean in this context may need some rethinking, however, following recent
+mathematical discoveries.
+Integer factorization (which
+<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
+RSA</a> encryption relies on)
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&amp;version=1">
+has been discovered to be easier</a> than previously thought.
+Researchers from
+the Max Planck Institute for Security and Privacy and Ruhr University Bochum
+may have also figured out how to
+<a href="https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/refs/heads/main/subexponential-ecdl.pdf">
+solve the discrete-logarithm problem</a> (which
+<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
+elliptic-curve cryptography</a> relies on)
+in sub-exponential time on a classical computer.
+Researchers from
+<a href="https://www.zju.edu.cn/english/">
+Zhejiang University</a> then refined that algorithm to
+<a href="https://eprint.iacr.org/2026/3020.pdf">operate deterministically</a>.
+[Edit: this article originally attributed the whole discovery to Zhejiang
+University, which is incorrect.]
+Finally, a
+<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
+separate advance</a> may
+<a href="https://cirg.org/statements/1/">
+expose theoretical flaws</a> in the most common <a href="/Articles/973231/">post-quantum
+lattice-based encryption</a>.
+None of these discoveries pose
+practical risks to existing cryptosystems, but they do show that simply
+increasing key sizes will not be enough to keep cryptography safe in the long term.
+</p>
+
+<h4>Background</h4>
+
+<p>
+There is one obvious way to break any kind of encryption: just try every
+possible key and see if one of them works. If keys are N bits, then there are
+<math><msup><mn>2</mn><mi>N</mi></msup></math>
+possible keys to try, and any attempt at brute force must take
+time asymptotically proportional to
+<math><msup><mn>2</mn><mi>N</mi></msup></math>
+operations.
+Symmetric encryption, which assumes that both parties already have a shared
+secret key, is not known to have any way to do better than that
+(except for
+<a href="https://en.wikipedia.org/wiki/Grover%27s_algorithm">
+Grover's algorithm</a> on a quantum computer, which can do
+the brute forcing in only
+
+<math><msqrt><msup><mn>2</mn><mi>N</mi></msup></msqrt></math> [edited to correct
+a typo]
+operations). There are, however,
+algorithms that can break asymmetric encryption more quickly than brute-force.
+Asymmetric encryption
+allows two parties without an existing shared secret to communicate
+securely and underlies almost all security on the internet.
+To keep their security comparable to that of symmetric-encryption algorithms,
+asymmetric-encryption algorithms compensate by making the keys much larger.
+</p>
+
+<p>
+RSA encryption relies on the fact that it is difficult to determine the prime
+factors of some numbers. Most numbers have small prime factors, which makes it
+easy to reduce the size of the problem; numbers whose only prime factors are,
+themselves, large, are believed to be difficult to factor. An RSA public key is
+based on such a number, although there are additional steps involved. Anyone
+capable of factoring the public key can recover the private key.
+</p>
+
+<p>
+The
+<a href="https://arxiv.org/abs/2010.05450">
+best proven integer-factorization algorithm</a> that was known in
+September 2026 and was applicable to RSA took a number of operations
+asymptotically proportional
+to <math><msup><mn>2</mn><mfrac><mrow><mi>N</mi></mrow>5</mfrac></msup></math>.
+[Edit: the
+<a href="https://en.wikipedia.org/wiki/General_number_field_sieve">
+general number field sieve</a> is faster in practice, but not proven to be
+faster in all cases.]
+As a consequence, RSA keys that are 3072 bits long are generally considered to
+provide equivalent security to 128-bit symmetric-encryption keys.
+</p>
+
+<p>
+The elliptic curves used in cryptography have a similar story. Each elliptic
+curve is a set of discrete points constructed from an underlying finite field to
+fit on a particular shape of curve. Those points can be combined using an
+operation that is somewhat analogous to multiplication. Repeatedly performing
+the operation is therefore an analog of exponentiation. Reversing the process to
+determine which power a particular base point has been raised to in order to
+produce a result, is known as the
+<a href="https://en.wikipedia.org/wiki/Discrete_logarithm">
+discrete logarithm</a>, and is also believed to be hard.
+</p>
+
+<p>
+The best known
+algorithm for the discrete-logarithm problem is
+<a href="https://en.wikipedia.org/wiki/Pollard's_rho_algorithm_for_logarithms">
+Pollard's rho algorithm for logarithms</a>,
+which takes a number of operations
+proportional to
+<math><msqrt><msup><mn>2</mn><mi>N</mi></msup></msqrt></math>, [edited to
+correct a typo]
+where <math><msup><mn>2</mn><mi>N</mi></msup></math> is the size of the <b>cyclic
+subgroup generated by some chosen point, usually chosen such that it is
+close to</b> the size of the underlying finite
+field. Elliptic-curve-based protocols generally pick finite fields that are
+bigger than 256 bits, so that they have 128-bit equivalent security.
+</p>
+
+<p>
+Lattice-based cryptography, which is most famous for its use in "post-quantum"
+encryption schemes, is probably the strongest of the three main families of
+asymmetric encryption in use today. It depends on the difficulty of correcting
+certain classes of errors in equations over integer lattices (discrete arrays of
+points in high-dimensional space with even spacing between points), a problem
+known as <a href="https://en.wikipedia.org/wiki/Learning_with_errors">learning
+with errors</a>. Lattice-based cryptosystems, such as the NIST-standardized
+ML-KEM, also need large key sizes for security. NIST's medium-sized lattice keys
+are 15,616 bits.
+</p>
+
+<p>
+As long as increasing key sizes makes an attacker spend much more
+computing power to break the encryption than a user needs to perform the
+encryption, there has always been something of a safety net against better
+attacks: just keep increasing the key size.
+</p>
+
+<h4>New limits</h4>
+
+<p>
+In October 2026, OpenAI and Anthropic both released papers providing a new
+algorithm for the
+<a href="https://en.wikipedia.org/wiki/Boolean_satisfiability_problem#3-satisfiability">
+3-SAT problem</a>. Take N boolean variables and construct a list of clauses that must
+all be true. Each clause has the form "A or B or C" where A, B, and C are either
+a boolean variable or its negation. The 3-SAT problem asks whether there is any
+way to assign true and false values to the variables that makes the whole list
+of clauses true. 3-SAT is a classical example of a hard problem that other hard
+problems can be expressed in terms of. Many other problems, such as
+<a href="https://en.wikipedia.org/wiki/Knapsack_problem">knapsack packing</a>,
+can be rewritten as 3-SAT problems.
+</p>
+
+<p>The
+<a href="https://shivakintali.github.io/papers/ETH.pdf">
+newly discovered algorithm</a> is capable of solving 3-SAT in subexponential time:
+for any positive choice of a number ε, it is possible to solve
+3-SAT in time asymptotically proportional to
+<math><msup><mn>2</mn><mi>εN</mi></msup></math>.
+As ε gets smaller,
+the amount of up-front work that the algorithm has to do grows, but never by
+more than the time it saves for large enough inputs. The longstanding
+<a href="https://en.wikipedia.org/wiki/Exponential_time_hypothesis">
+exponential-time hypothesis</a> (ETH) that the linked paper disproves
+was the supposition that 3-SAT could not be solved so quickly. Since 3-SAT is so
+general, a way to use the same theoretical framework to factor integers in
+subexponential time was published
+less than a day after the disproof of the ETH.
+</p>
+
+<p>
+It took until the end of October for that logic to be applied to elliptic curves, and
+the results weren't as dramatic. The algorithm published by Max Planck and Ruhr
+University researchers can solve the discrete-logarithm problem in time asymptotically
+proportional to:
+</p>
+
+<math display="block" style="font-size: x-large;" xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>N</mi>
+    <mfrac>
+      <mn>1</mn>
+      <msqrt>
+        <mi>ln</mi>
+        <mo>⁡</mo>
+        <mi>ln</mi>
+        <mo>⁡</mo>
+        <msub>
+          <mi>log</mi>
+          <mn>2</mn>
+        </msub>
+        <mo>⁡</mo>
+        <mi>N</mi>
+      </msqrt>
+    </mfrac>
+  </msup>
+</math>
+
+<p>
+which is faster than Pollard's rho algorithm.
+</p>
+
+<p>
+The caveat is that the new algorithms are
+<a href="https://en.wikipedia.org/wiki/Galactic_algorithm">
+"galactic"</a>: they are faster for large
+enough inputs, but for inputs of a practical size, they are still slower. This
+is why their running times are given only as asymptotic proportionalities, and
+not as plain numbers. So,
+public keys cannot be factored any faster with this new knowledge. But, these
+new results
+set an implied upper bound on the size of RSA and elliptic-curve public
+keys: past a certain threshold,
+increasing the size of the key will no longer increase the amount of work
+attackers have to do any faster than the amount of work it takes to encrypt.
+Since algorithms only improve over time, RSA and elliptic-curve cryptography
+are being squeezed between
+algorithmic improvements from below (requiring larger key sizes) and above
+(setting a limit on how big those key sizes can be).
+</p>
+
+<p>
+Right now, that upper bound is comfortably far away. The crossover point for
+elliptic curves lies somewhere around 2<sup>4096</sup>-bit finite fields. If
+there turns out to be a more efficient way to compute 3-SAT, or if researchers
+find additional simplifications, that number could come down quickly. The
+research is too new for there to be any follow-up papers at the moment, but,
+historically, algorithmic breakthroughs of this kind are often followed by a
+period of rapid progress before research hits a wall again.
+</p>
+
+<p>
+Complexity-theory researcher Scott Aaronson said, in a
+<a href="https://scottaaronson.blog/?p=10387">
+recent blog post</a>:
+</p>
+
+<blockquote class="bq">
+I have specific information that the labs will soon release a major
+breakthrough in theoretical cryptanalysis—which breakthrough, however, <em>will not
+lead to imminent danger</em> for any currently deployed cryptosystems. I wish I could
+tell you more about that, but I can't on the record. And then, separately from
+that, I've heard endless rumors and speculations about what else the labs might
+have, including breaks that would cause imminent danger if they were real. And
+I'm forced to take such rumors seriously, given how many previous rumors about
+mathematical breakthroughs at the labs have turned out to be correct, and given
+also that, just on priors, it would be astonishing good luck if all our current
+crypto protocols managed to survive the onslaught of the newly superhuman AI
+mathematicians without a scratch. But I don't have any specific, actionable
+information there.
+</blockquote>
+
+<p>
+His statement
+<a href="https://scottaaronson.blog/?p=10405">appears</a> to have been referring
+to Anthropic's discovery of a way to break the most common form of lattice-based
+cryptography more quickly on a quantum computer. That algorithm is also
+galactic, and only applies to a subset of all hard lattice problems, leaving
+lattice-based cryptography under less pressure than elliptic-curve cryptography. Still, this is undoubtedly not
+the end of cryptographically relevant algorithmic breakthroughs.
+</p>
+
+<p>
+We have never had a proof that the problems underlying asymmetric cryptography
+are difficult, only a feeling that they must be based on the fact that decades
+of work by mathematicians had not made the problems much easier. Now, we know
+for a fact that the problems are not hard in a rigorous mathematical sense, only
+hard in an economic and engineering sense. Practically, the discoveries of the
+past few months have not changed the security and feasibility of our encryption
+systems; emotionally, it may be a good time to reflect on what assumptions our
+digital security relies on, and whether we are
+prepared to trust them going forward.
+</p>
+<p><a href="/Articles/1110270/#Comments">Comments (61 posted)</a>
+</p><p>
+<a name="1110591"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1110591/"
+                    >Hardening system-call dispatch</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>December 2, 2026
+           </div>
+Much of the work the kernel does is in response to system calls, each of
+which is identified by a unique number.  When the kernel receives a
+system-call request, it must map that number to a specific function to call
+within the kernel.  This dispatch operation, clearly, must be carefully
+done; if dispatch goes off the rails, the integrity and security of the
+system will be lost in the ensuing wreckage.  So it is not surprising that
+attackers often focus on system-call dispatch as a way to compromise a
+system.  Much work has been done to harden this part of the kernel over the
+years; <a href="/ml/all/20261102112549.714541309@infradead.org">this
+early-November patch series</a> from Peter Zijlstra is a set of small
+changes that aims to increase the security of this crucial kernel
+operation.
+<p>
+Since a system call is identified by a small integer, the obvious way to
+dispatch system calls is with some sort of <tt>switch</tt> statement:
+</p><p>
+</p><pre>
+    switch (sys_call_number) {
+      case 0: return sys_read(args);
+      case 1: return sys_write(args);
+      /* 471 more on x86_64 */
+    };
+</pre>
+<p>
+The actual implementation (for x86_64 systems) can be seen in <a href="https://elixir.bootlin.com/linux/v7.3.4/source/arch/x86/entry/syscall_64.c#L34"><tt>arch/x86/entry/syscall_64.c</tt></a>,
+though there is, inevitably, some macro magic involved.  When the compiler
+sees this statement, its logical response is to create a long table of
+pointers to the system-call implementations, then (after a bounds check)
+implement the <tt>switch</tt> as an indirect call, using the system-call
+number as in index into that long table.  The result is efficient in both
+space and time.
+</p><p>
+It is also, however, a weak point for security.  When the CPU is executing
+speculatively, it may generate calls from system-call numbers that are far
+out of range, leading to (speculative) execution of unexpected code.  For
+this reason, kernel configurations that include speculative-execution
+defenses also build the kernel with the <tt>-fno-jump-tables</tt> compiler
+option, which forces the compiler to emit code that does a binary search
+through the system-call-number space to find the right function to call.
+The result is slower and larger, but it also eliminates the indirect call;
+that, in turn, eliminates the need to use <a href="https://support.google.com/faqs/answer/7625886">retpolines</a>, which
+have their own performance costs, in system-call dispatch.
+</p><p>
+The <a href="/ml/all/20261102114000.436794287@infradead.org">first
+patch</a> in Zijlstra's series simply causes the x86 kernel build to use
+<tt>-fno-jump-tables</tt> in all cases, regardless of other configuration
+settings.  The result is more uniformity across kernel configurations, and
+the ability to remove some speculative-execution barriers in the
+system-call path.
+</p><p>
+This change brings another advantage, though.  Current systems increasingly
+use <a href="/Articles/1098670/">forward-edge control-flow integrity</a> as
+a defense against compromise.  Any place in the kernel where indirect
+function calls are made is a potential target for an attacker; system-call
+dispatch (when jump tables are used) is just one example.  Control-flow
+integrity defends the system against unintended indirect calls by adding a
+special marker to the prologue of functions that are intended to be the
+target of an indirect call.  At run time, whenever an indirect call is
+executed, a check is made to ensure that this marker exists; otherwise a
+trap is generated.  Some implementations can also ensure that the prototype
+of the called function matches the caller's expectation.
+</p><p>
+When jump tables are <i>not</i> used to implement system-call dispatch, there is
+no code in the kernel that will call any of the system-call implementations
+indirectly.  That, in turn, means that those functions can be explicitly
+marked as <i>not</i> being legitimate targets of indirect calls; <a href="/ml/all/20261102114000.771366690@infradead.org">the fourth patch</a>
+in the series does exactly that.  The result is hundreds of potential
+target functions in the kernel that are no longer callable indirectly,
+making it harder for an attacker who is able to corrupt an indirect call to
+compromise the system.
+</p><p>
+Meanwhile, the <a href="/ml/all/20261102114000.661335545@infradead.org">third patch</a>
+describes the current ability to place breakpoints and kernel probes in the
+system-call-dispatch path as "<q>unfortunate</q>".  The ability to
+intercept kernel execution at that point could open the door to a number of
+actions, such as perhaps adding a new private system call, that the kernel
+developers would rather avoid.  This patch aims to prevent that from
+happening; understanding it requires a bit of context.
+</p><p>
+Normally, all kernel code is open to "instrumentation" — the placement of
+kprobes, tracepoints, and such.  There are places, though, where that
+cannot be allowed, usually because they would perturb the operation of the
+kernel at a sensitive point, or because the instrumentation subsystem
+itself is not prepared to be invoked there.  Functions that should not be
+accessed in this way are declared with the <tt>noinstr</tt> attribute; see,
+for example, the definition of <a href="https://elixir.bootlin.com/linux/v7.3.4/source/drivers/cpuidle/cpuidle.c#L211"><tt>cpuidle_enter_state()</tt></a>.
+Functions that are marked this way are placed into a special executable
+section that instrumentation cannot reach.
+</p><p>
+What happens, though, when a <tt>noinstr</tt> function calls another
+function where instrumentation is allowed?  The answer depends entirely
+upon the context.  In places where the use of instrumentation is not safe
+at all, such a call would be an error; it would expose that code to
+perturbation further down the call chain.  The <tt>objtool</tt> utility,
+which processes the compiled kernel code as part of the build process,
+checks for that type of call and issues a warning when one is found,
+preventing such bugs from being introduced.
+</p><p>
+Other times, though, only the <tt>noinstr</tt> function itself requires
+protection, but that function can safely call others that allow
+instrumentation.  For such cases, there is a pair of macros —
+<tt>instrumentation_begin()</tt> and <tt>instrumentation_end()</tt> — that
+mark portions of a <tt>noinstr</tt> function that can safely call other,
+non-<tt>noinstr</tt> functions.  These macros place a marker in the code
+that <tt>objtool</tt> can track; they can be nested to multiple levels.
+</p><p>
+System-call dispatch should be protected from instrumentation, but the
+actual system-call implementations that it calls should be instrumentable.
+So it would make sense to mark the dispatcher as <tt>noinstr</tt>, then
+surround the big <tt>switch</tt> statement inside the dispatcher with
+<tt>instrumentation_begin()</tt> and <tt>instrumentation_end()</tt> calls.
+Doing so, however, has a performance cost.
+</p><p>
+Eliminating the jump table for the dispatcher's <tt>switch</tt> statement
+has some advantages, as described above, but there is another one.  Since
+each <tt>case</tt> in that statement takes the form of "<tt>return
+some_function()</tt>", those cases can be implemented as tail calls, where
+execution jumps directly to the called function.  That avoids the overhead
+of creating a new stack frame and an extra <tt>return</tt> when the called
+function is done.  Unfortunately, <tt>instrumentation_end()</tt> must add a
+<tt>nop</tt> instruction as a target for its special marker, and that
+defeats the tail-call optimization.
+</p><p>
+The patch series <a href="/ml/all/20261102114000.552033727@infradead.org">adds</a> another
+macro, <tt>instrumentation_weak()</tt>, that has the effect of allowing
+instrumentation through to the end of a <tt>noinstr</tt> function.  Unlike
+the existing macros, it does not nest, so must be used with care.  Since
+there is no end marker, there is no longer an impediment to tail-call
+optimization.  The x86 system-call dispatcher gains a <tt>noinstr</tt>
+annotation and an <tt>instrumentation_weak()</tt> call in this series.
+</p><p>
+The <a href="/ml/all/20261102114000.994159236@infradead.org">final step</a>
+is to mark the system-call dispatcher (and a handful of other functions)
+with <tt>__noendbr</tt> annotations, indicating that they cannot be called
+indirectly.  This is probably already the case in current kernels, as a
+result of existing protections.  At boot time, the kernel (with help from a
+list created by <tt>objtool</tt>) will clear the special marker (that
+indicates a legitimate indirect-call target) on all functions that do not
+have their address taken somewhere, and which are thus not called
+indirectly; that makes indirect calls to those functions impossible going
+forward.  The <tt>__noendbr</tt> annotation provides the same protection
+unconditionally.
+</p><p>
+Commentary on this patch series was relatively subdued, with the most
+substantive comment perhaps being <a href="/ml/all/awJjRvCwceyMA8Nw@jpoimboe/">a complaint</a> about the
+<tt>instrumentation_weak()</tt> name.  The series has not yet found its way
+into linux-next.  That may yet happen, though, before the 7.5 merge window
+opens; there does not seem to be any compelling reason to not protect the
+system-call dispatcher in these ways.
+</p><p><a href="/Articles/1110591/#Comments">Comments (16 posted)</a>
+</p><p>
+<a name="1103714"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1103714/"
+                    >Tainting (or not) on manual driver binding</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Jonathan Corbet                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Jonathan Corbet</b><br></br>November 25, 2026
+           </div>
+<a href="/Articles/1101211/">Early in the 7.4 merge window</a>, Greg
+Kroah-Hartman applied a <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424">patch</a>
+that caused the kernel to be marked as tainted whenever user space manually
+binds or unbinds a device driver to a device.  This change was meant to be
+a defense against a flood of spurious bug reports generated by fuzzers, but
+it also turned out to get in the way of some real use cases.  After some
+discussion, the patch has been reverted, but this situation hints at an
+area where better kernel interfaces are needed.
+<p>
+A booting system is confronted with a long list of devices, each of which
+needs to be connected to the appropriate driver.  Making that connection is
+normally left up to the bus-level code.  Some buses supply enough
+information that finding the right driver is just a matter of looking up a
+device ID in a table.  In other cases, it may be necessary to refer to a
+supplemental devicetree file to know which devices exist and where they can
+be found.  Once that has been worked out, the bus will bind the device to
+its driver, and everything (hopefully) works from then on.
+</p><p>
+It is possible, though, for user space to change these bindings.  Each
+driver entry under sysfs contains a pair of files, called <tt>unbind</tt>
+and <tt>bind</tt>.  Writing a device ID to the <tt>unbind</tt> file will
+disconnect the named device from the driver, while writing an ID to the
+<tt>bind</tt> file will connect a device to a new driver; see <a href="/Articles/143397/">this 2005 article by Kroah-Hartman</a> for an
+overview of how it works.  There is a separate mechanism, the <a href="https://docs.kernel.org/driver-api/driver-model/binding.html#driver-override"><tt>driver_override</tt>
+file</a> in each device's sysfs directory, that can be used to override the
+normal binding process for that device.  Either mechanism can cause a
+device to be bound to a driver of the user's choice.
+</p><p>
+
+
+Unsurprisingly, these mechanisms can be used to create all types of mayhem
+on a running system.  If a network driver finds itself told to drive a
+display controller, the chances of good results are quite small.  According
+to the merged patch, fuzzers have jumped onto this ability with a
+vengeance:
+</p><p>
+</p><blockquote class="bq">
+	This api over the years has been abused and recently come under a
+	major fuzzing "attack" through tools like syzbot which decided that
+	it would attempt to just randomly bind any driver to any type of
+	device, causing loads of unneeded errors and pointless kernel
+	patches to be generated by unsuspecting new developers.
+</blockquote>
+<p>
+His response was to add a new taint flag whenever a driver binding is
+changed manually; that flag will show up in any subsequent kernel crashes,
+letting developers know that something strange had happened.  That, in
+turn, would let developers treat any such reports as low-priority problems.
+The idea was that this change would not bother anybody; manual driver
+binding is normally only done by developers, and the operation itself still
+succeeds as before.
+</p><p>
+Except, as it turns out, manual binding is not limited to developers; there
+are some virtualization-related functionalities that depend on it.  The
+kernel's <a href="https://docs.kernel.org/driver-api/vfio.html">VFIO</a>
+subsystem is designed to enable the use of alternative drivers for devices.
+Specifically, it is used to make a given device available directly to a
+virtual machine, employing an I/O memory-management unit (IOMMU) to prevent
+that virtual machine from accessing other devices or compromising the host
+system.  Direct access to the device provides higher performance than going
+through a virtio layer, which is naturally appealing.  But setting up a
+VFIO device requires unbinding whatever driver the host system may have
+bound to that device, then binding the VFIO user-space driver instead.
+Alex Williamson <a href="/ml/all/20261023181326.0dc2f7ed@shazbot.org">described</a> the
+results of this change this way:
+</p><p>
+</p><blockquote class="bq">
+	Effectively every use case of vfio relies on this behavior.  We
+	rely on unbinding the default driver from the device before using
+	driver_override and drivers_probe.  That means every hypervisor
+	with device assignment and every userspace driver use case now
+	experiences a tainted kernel. That seems like a significant
+	regression.
+</blockquote>
+<p>
+There is, he said, no alternative to doing things this way; VFIO cannot
+claim the ID of every device that might possibly be handed to it.  That is
+a decision that must be made in user space.  As Leon Romanovsky <a href="/ml/all/20261026122243.GA28851@unreal">pointed out</a>, the <a href="https://docs.kernel.org/PCI/pci-iov-howto.html">SR-IOV subsystem</a>,
+which supports the splitting of a single device into multiple "virtual
+functions", is also heavily dependent on the ability to rebind devices.
+Jason Gunthorpe <a href="/ml/all/20261026224611.GB1685504@ziepe.ca">described</a>
+confidential-computing use cases where user space must perform
+configuration and manual driver binding to get the system into a working
+state.
+</p><p>
+Kroah-Hartman was initially resistant to suggestions that the patch should
+be reverted; he <a href="/ml/all/2026102437-vista-unsoiled-b089@gregkh">told</a> Williamson:
+"<q>It was never 'best practice', you took a debugging option and somehow
+thought it was a valid use case</q>".  He <a href="/ml/all/2026102637-buggy-mothball-2a08@gregkh">suggested</a> simply
+removing the in-kernel drivers for the devices in question, and said that,
+in any case, the addition of a taint flag was not a regression.  Michal
+Pecio <a href="/ml/all/20261027070300.4c45616a.michal.pecio@gmail.com">responded</a>
+that users "<q>don't reboot systems to kick a kernel driver off a PCI
+device to try something in a disposable VM on a whim</q>", noted that it is
+common for users to use the in-kernel driver for one instance of a device
+while using subsystems like VFIO for the other, and pointed out that
+systems running with the "panic on taint" flag would definitely notice a
+regression.
+</p><p>
+In the end, though, Kroah-Hartman <a href="/ml/all/2026102849-turkey-series-ac07@gregkh">gave in</a> and
+reverted the patch in question, saying that he would try to rework it into
+a more acceptable shape for a future attempt.  It is not yet clear what
+that might look like.  Perhaps what is really needed is to rethink the
+interfaces for binding devices to drivers.  A new interface could be
+designed for use in situations where there is a clear need to substitute a
+driver for an alternative that is meant to be used in that situation, but
+not to make nonsensical connections without at least marking the system as
+tainted.
+</p><p><a href="/Articles/1103714/#Comments">Comments (20 posted)</a>
+</p><p>
+<a name="1108358"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1108358/"
+                    >DNF4 and modularity slated to go away in Fedora 46</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>November 30, 2026
+           </div>
+<p>The Fedora Project <a href="https://lwn.net/Articles/969640/">switched to
+DNF5</a>, a <span class="nobreak">C++</span> rewrite of the <a href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/">DNF package
+manager</a>, with the <a href="https://fedoramagazine.org/announcing-fedora-linux-41/">Fedora 41</a>
+release in October 2024. However, remnants of the legacy DNF4 stack remain
+in the distribution as well as throughout the tooling used to build and release
+Fedora Linux. This will require more planning and porting work before the DNF4
+components are removed for good. After a few weeks of deliberation and
+discussion, the <a href="https://docs.fedoraproject.org/en-US/fesco/">Fedora
+Engineering Steering Committee (FESCo)</a> has <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786">given
+the green light</a> to move forward with a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support">change
+proposal</a> to finally remove the legacy DNF4 software stack as well as the
+support for <a href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity">modularity initiative</a>
+that allowed multiple components with different lifecycles.</p>
+
+<p>The proposal, put forward by Fellipe Henrique, Petr Pisar, and others on the
+<a href="https://docs.fedoraproject.org/en-US/infra/release_guide/overview/">release
+engineering</a> team, <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#Summary">calls
+for removing</a> "<q>the entire legacy DNF4 software stack</q>". That includes
+the <a href="https://github.com/rpm-software-management/dnf#dandified-yum-4"><tt>dnf</tt>
+version 4.x</a> command-line utility, <a href="https://github.com/rpm-software-management/microdnf#microdnf"><tt>microdnf</tt></a>,
+<a href="https://github.com/rpm-software-management/libdnf#libdnf"><tt>libdnf</tt>
+v1</a>, as well as a number of Python modules and DNF plugins. It also finally
+allows Fedora to retire the C library for working with module metadata
+files, <a href="https://github.com/fedora-modularity/libmodulemd#libmodulemd"><tt>libmodulemd</tt></a>.</p>
+
+<p>Modularity was meant to allow users to update specific projects independently
+of the rest of the distribution. For example, users might want to use the
+latest-and-greatest Python version without disturbing system tools that were
+written in Python. However, the modularity initiative <a href="https://lwn.net/Articles/805180/">suffered from a number of problems</a>
+and eventually was <a href="https://fedoraproject.org/wiki/Changes/RetireModularity">retired</a> in
+2024. Fedora stopped building modules with Fedora 39 in 2024, but various
+DNF4 software continued to depend on <tt>libmodulemd</tt>. With the change,
+Fedora package management will rely entirely on <a href="https://github.com/rpm-software-management/dnf5#dnf5">DNF5</a>.</p>
+
+<p>There are a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#Benefit_to_Fedora">number
+of benefits</a> to the plan, according to the proposal. For users, one of the
+advantages is that it prevents conflicts between DNF4 and DNF5. Running both on
+the same system is discouraged, but users can accidentally trigger DNF4 with
+outdated scripts (for example), which can lead to broken transaction history,
+inconsistent configuration handling, and so forth.</p>
+
+<p>Getting rid of DNF4 also allows the DNF developers to shed legacy code
+(more of a liability than ever given the use of LLMs in scanning for
+vulnerabilities) and to focus entirely on the DNF5 stack, at least as far as
+Fedora is concerned. No doubt the developers will have to deal with DNF4 bugs
+for Red Hat Enterprise Linux well into the next decade.</p>
+
+<h4>Dependencies and discussion</h4>
+
+<p>There are some drawbacks to pulling the plug on DNF4 as well; mostly in the
+form of the work that's needed to remove legacy code. The proposal identified a <a href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support#DNF4_/_python3-dnf_/_libdnf_Reverse_Dependencies">lengthy
+list</a> of packages that depend on the DNF4 components that are being retired. It includes
+Fedora infrastructure tooling that is used to put the distribution together,
+system-management tools, as well as quite a few DNF plugins that do not yet have
+DNF5 replacements. These either need to be updated to use DNF5 equivalents or
+will be retired in Fedora 46.</p>
+
+<p>When Aoife Moloney <a href="https://lwn.net/ml/all/CAJqbrbfOqUZ938ZVjfw0d5gRRp+65JQxjjrsWEf6okaXYAmFEA@mail.gmail.com">announced</a>
+the change proposal on the fedora-devel list for discussion, Zbigniew Jędrzejewski-Szmek <a href="https://lwn.net/ml/all/as5iZRdjf6dysJOY@kawka3.in.waw.pl">expressed excitement</a>
+about the prospect. "<q>Yay! This is long overdue, let's finally finish the
+transition to dnf5.</q>" FESCo member "Maxwell G" was more subdued, however. He <a href="https://lwn.net/ml/all/f9f0d44f-c1bf-427f-b4ca-10ef6cf81840@gtmx.me">said</a>
+that he was happy to see <tt>libmodulemd</tt> and the old DNF4 stack going away,
+but he worried about the change proposal's contingency plan of keeping the
+legacy packages in the Fedora repositories for an additional release cycle. He
+wanted the proposal to identify the most critical components—such as
+release-engineering scripts—that needed to be ported away from DNF4
+"<q>and then have the actual completion of those porting efforts be the blocker
+for dnf4 retirement</q>".</p>
+
+<p>Modularity found few fans in the Fedora community, but Remi Collet is one of
+them. He <a href="https://lwn.net/ml/all/21682062-f920-482f-97b2-cc3541b3e06d@FamilleCollet.com">said</a>
+that he is still using it in his own repository for various software, such as
+PHP, Redis, and Valkey: "<q>So please keep modularity until [a] true alternative
+exists.</q>" Richard W.M. Jones <a href="https://lwn.net/ml/all/20261014114543.GM31067@redhat.com">suggested</a>
+that containers were a "<q>true alternative</q>" to modularity in that they
+allowed building environments with different mixes of packages. Kevin Fenzi <a href="https://lwn.net/ml/all/atENX2EiGD6etlM5@orm.scrye.com">wondered</a> if it
+would be possible to keep <tt>libmodulemd</tt> and allow a DNF5 plugin to handle
+it rather than requiring DNF5 to support modularity natively. Jędrzejewski-Szmek
+<a href="https://lwn.net/ml/all/atEXqPM_9uU6zR3R@kawka3.in.waw.pl">said</a> that
+modularity still had a handful of users, "<q>but it's such a fringe feature at
+this point that it's not worth the complication in basic tooling</q>".</p>
+
+<p>Miro Hrončok <a href="https://lwn.net/ml/all/1e0263f0-deb4-42d0-a82d-c632f0a8068d@redhat.com/">thought</a>
+that the change proposal failed to acknowledge user scripts that would be
+affected by removal of DNF4 components. He gave the example of
+<tt>/usr/bin/repoquery</tt>, which is provided by a DNF plugin. He was concerned
+there would be hundreds of user and packager scripts that would be affected when
+the DNF4 plugins went away. He also said that Fedora's release-engineering tools
+that rebuild Python would need to be updated to use <tt>libdnf5</tt>, but the
+change proposal had not considered the impact on release engineering. Adam
+Williamson <a href="https://lwn.net/ml/all/5e8c7cc2633ba55f69f3909a7a4b17b1a712679c.camel@fedoraproject.org/">said</a>
+that it was possible to just use <tt>dnf repoquery</tt> instead. "<q>I got used
+to the switch a long time ago now.</q>" Hrončok <a href="https://lwn.net/ml/all/7da51536-3988-4c85-9570-d3ba44f9c96c@redhat.com/">agreed</a>
+that he could, but thought that Fedora should provide backward compatibility
+for command names for the sake of its users.</p>
+
+<h4>Approval</h4>
+
+<p>FESCo has to approve proposals before the changes are implemented. In the <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702">FESCo
+ticket</a>, Maxwell G
+<a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1369463">reiterated</a>
+his concerns from the fedora-devel discussion and gave a "<q>procedural -1</q>"
+for the proposal. He <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1371344">added
+later</a> that he supported the removal of DNF4, "<q>I just want to ensure we do
+it in a way that doesn't cause breakage to critical components.</q>" FESCo
+member Neal Gompa <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1369466">echoed</a>
+the concerns. "<q>Without a plan for porting, this just becomes an unfunded
+mandate, and the packages will be pulled back into Fedora. We need a concrete
+effort to port our stuff to DNF v5 first.</q>"</p>
+
+<p>The objections spurred a fair amount of discussion and several other
+dependencies on DNF4 were discovered, such as <a href="https://forge.fedoraproject.org/quality/relvalconsumer#relvalconsumer"><tt>revalconsumer</tt></a>,
+which is used in Fedora's release-validation testing. The <a href="https://coreos.github.io/rpm-ostree/">rpm-ostree</a> tooling used to
+create some of Fedora's image-based editions still uses <tt>libdnfv4</tt>, but
+Timothée Ravier <a href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1377985">said</a>
+that should not be affected by the removal of DNF4 packages because it bundles
+the dependency rather than depending on the separate package.</p>
+
+<p>After discussion in <a href="https://meetbot.fedoraproject.org/meeting_matrix_fedoraproject-org/2026-11-17/fesco.2026-11-17-18.01.log.html">FESCo's
+meeting on November 17</a>, the change proposal was approved with six votes
+in favor and none against, "<q>with the addition that change owners track and
+address all the infrastructure/applications noted in the fesco/releng tickets
+BEFORE retiring [the] dnf4 stack</q>".</p>
+
+<p>If all goes well, the vast majority of Fedora users will not notice any
+changes; though it's likely that there will be corner cases where packagers and
+other users find that scripts depending on DNF4 fail. It will also be
+interesting to see if, and how, the removal of DNF4 packages impacts any of the
+distributions based on Fedora—such as <a href="https://aws.amazon.com/linux/">Amazon Linux</a>, <a href="https://azure.microsoft.com/en-us/products/azure-linux">Azure Linux</a>,
+the <a href="https://universal-blue.org/">Universal Blue</a> derivatives, and
+others.</p>
+
+<p></p>
+<p><a href="/Articles/1108358/#Comments">Comments (1 posted)</a>
+</p><p>
+<a name="1106537"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1106537/"
+                    >Added indirection allows for larger BPF programs</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Daroc Alden                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Daroc Alden</b><br></br>November 19, 2026
+           </div>
+<p>
+The BPF verifier has historically worked by tracing every possible path of
+execution through a program, checking, at each instruction, that various safety
+properties hold. This works, but it can result in an exponential increase in the
+number of states that need checking in programs with complicated control-flow.
+Alexei Starovoitov, one of the kernel's core BPF maintainers, has shared
+<a href="https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/">
+a patch set</a> that substantially reworks how the verifier tracks states, in
+order to reduce the size of that exponential explosion.
+</p>
+
+<p>
+The verifier does already have some ways to eliminate redundant states. For
+example, before the main verification pass, it performs a dataflow analysis in
+order to determine which BPF registers are in use at any given point. Later, if
+two explored states would differ only by the value given to a register that is
+never read, they can be collapsed into one.
+</p>
+
+<p>
+These simplifications do a good job on traditional BPF programs, where the
+programmer has some flexibility to write the algorithm in such a way that
+the simplifications can apply. Starovoitov, however, would like to see
+<a href="/Articles/1075067/">
+existing Rust libraries used in BPF</a> as part of
+<a href="https://lwn.net/ml/bpf/20261026025943.404450-1-alexei.starovoitov@gmail.com/">
+a campaign</a> to make it easier to write
+and maintain BPF programs. Those libraries are not written with the BPF verifier
+in mind, and therefore contain patterns of control-flow that cause exponential
+explosion.
+</p>
+
+<p>
+Starovoitov's solution is to increase the number of paths of control-flow that the verifier can
+collapse into one by restructuring the main verifier pass around sets of states.
+The verifier already tracked some register values abstractly, so a single state
+effectively represents a set of possible values.
+For example, a particular state might record that
+register <tt>r1</tt> contains exactly five, or that it
+contains some number between three and seven. The verifier tracks sets of
+possible values using
+<a href="/Articles/977815/">
+a custom structure</a> that can represent common patterns of
+signed and unsigned values. Moving to track sets of states (with each state
+tracking a
+set of values) essentially provides another level of record keeping that the
+verifier can use to detect and collapse redundant paths.
+</p>
+
+<p>
+It would be too costly, however, to track a set of states for every single
+instruction in the BPF program. Instead, Starovoitov's patch set associates a
+set of states with the first instruction in each basic block. When, during
+exploration of the paths of control-flow in the program, the verifier returns to
+the start of a basic block, it checks whether the state can be collapsed into
+one of the existing states.
+</p>
+
+<p>
+That design necessitates a change to the order in which the verifier considers
+possible control-flow paths. Before Starovoitov's patch set, the verifier
+employed depth-first checking: it would investigate a path of control-flow all of
+the way to the program's exit, and then backtrack to the last possible fork in
+the path. When considering sets of states associated with basic blocks, this
+would waste work. When a subsequent state joins a set, the existing analysis
+would be
+unlikely to cover that state's requirements, requiring the control-flow path to
+be rechecked. Instead, the patch set
+<a href="https://lwn.net/ml/all/20261105204513.2230344-20-alexei.starovoitov@gmail.com/">
+traverses basic blocks in topological order</a>, visiting every (non-looping)
+predecessor of a block before considering the block itself.
+</p>
+
+<p>
+The actual check of which states can be discarded, collapsed, or added to a
+basic block's set of states is interesting as well.
+The easiest case is when the current verifier state is a subset of one of the
+existing states. In that case, the verifier can determine that the safety
+checks that would be done on the current state have already been done for the
+more general state, and can safely stop exploring this branch. Another simple
+case is when the current state is more general than one of the existing states
+in the set. In that case, more exploration is still needed, but the more general
+state can replace the more specific one in the set, possibly making future
+exploration more likely to finish early.
+</p>
+
+<p>
+When there are no states that are strictly more or less general than each other, the verifier has a
+choice to make. Two states can be merged into one more general state (an operation
+that Starovoitov's patch set calls
+<a href="https://lwn.net/ml/all/20261105204513.2230344-6-alexei.starovoitov@gmail.com/">
+a join</a>), or the new state can be added to the set of tracked states. These
+two options are a tradeoff between exactness (keeping the two states separate)
+and reducing memory use (merging them). Ideally, the verifier would know exactly when
+merging two states will lose information that will turn out to be necessary
+later. Unfortunately, time travel has not been invented yet, so instead it must
+approximate, using a series of heuristics.
+</p>
+
+<p>
+The basic algorithm in
+<a href="https://lwn.net/ml/all/20261105204513.2230344-8-alexei.starovoitov@gmail.com/">
+this patch</a> checks whether or not the relatively simple state-merging code in
+the join patch can merge two states.
+<a href="https://lwn.net/ml/all/20261105204513.2230344-14-alexei.starovoitov@gmail.com/">
+This later patch</a> adds in more nuanced and conditional rules drawn from
+various pieces of example code present in the BPF self-tests.
+</p>
+
+<p>
+Interestingly, the heuristics are switched on or off dynamically in response to
+memory usage. Each set of states tracked by the verifier has a maximum size, and
+as the set approaches that size, the verifier is more likely to merge states
+instead of keeping them separate. Hopefully, this means that the verifier can be
+precise about the behavior of small programs, while gracefully degrading
+to coarser checks for large programs.
+</p>
+
+<p>
+When the verifier does combine states in a way that loses information, most of
+the problem comes from losing track of the relationships between separate
+variables. For example, if the correctness of a piece of code relies on the
+difference between two numbers, combining states can erase that information:
+</p>
+
+<pre>
+    if (c) {
+        i = 3;
+        n = 4;
+    } else {
+        i = 7;
+        n = 8;
+    }
+
+    array[n - i]
+</pre>
+
+<p>
+If the verifier tracks the states "<tt>i = 3; n = 4</tt>" and "<tt>i = 7; n = 8</tt>"
+separately, it can tell that the array access will always be to index 1. If
+those states are combined into "<tt>3 &lt;= i &lt;= 7; 4 &lt;= n &lt;= 8</tt>", the verifier
+won't be able to say whether the array access is always to a particular index;
+it could access an offset anywhere from -3 to five, which could result in the
+program failing to verify. Because states are collapsed
+less aggressively when verifying small programs, this is most likely to come up
+with large, complex programs that were unlikely to have passed the old verifier
+either.
+</p>
+
+<h4>Results</h4>
+
+<p>
+Starovoitov's cover letter includes some comparisons of how many instructions
+the verifier checks, with and without his patch. Some particularly complicated
+<a href="/Articles/922405/">
+sched_ext</a> programs drop from more than 1,000,000 instructions to 17,893 instructions,
+and from 131,088 instructions to 196 instructions, respectively. These gains are
+particularly noticeable for programs with complex loops.
+</p>
+
+<p>
+In particular, if the verifier cannot see that a loop terminates within a set
+number of iterations, or understand
+it with the recently merged <a href="/Articles/1076121/">scalar-evolution</a>
+analysis, it will automatically insert a <a href="/Articles/964381/"><tt>may_goto</tt> instruction</a> and aggressively merge
+loop states until the analysis converges. The end result is that it is no longer
+possible to have a BPF program rejected for containing an infinite loop;
+instead, the run time of the program will be bounded by run-time checks.
+</p>
+
+<p>
+Even though Starovoitov's changes were primarily aimed at enabling large BPF
+programs that do not currently verify, they produced speedups for the verification of existing
+programs as well. The new verifier design handles the BPF self-tests with 63%
+fewer instructions analyzed, taking 18% less memory and 27% less time. So, even
+though the patch set adds additional states to track and checks to perform on
+them, it appears that the reduction in the number of explored control-flow paths
+makes the verifier faster overall.
+</p>
+
+<p>
+The patch set, which is currently on its second version, has not attracted much
+review for such a substantial change to the verifier. An
+<a href="https://lwn.net/ml/bpf/20261026025943.404450-1-alexei.starovoitov@gmail.com/">
+earlier version</a> drew most of the comments, with Ihor Solodrai
+<a href="https://lwn.net/ml/bpf/fbb26ce0-00a0-42ba-abc6-82c3c6201d8a@linux.dev/">
+asking</a> Starovoitov to check that the change did not have adverse effects on
+existing programs. Starovoitov
+<a href="https://lwn.net/ml/all/DMNPFLLMPZ4K.2G7GCW06P0T72@gmail.com/">
+plans</a> on sending a third version of the patch set to fix a bug found by
+Sashiko.
+</p>
+
+<p>
+With this latest set of changes, the BPF subsystem is well on its way to
+supporting programs written using normal Rust code. Whether that change will
+make it possible to write BPF programs as easily as Starovoitov hopes remains to
+be seen.
+</p>
+<p><a href="/Articles/1106537/#Comments">Comments (7 posted)</a>
+</p><p>
+<a name="1107830"></a></p>                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://lwn.net//Articles/1107830/"
+                    >Bringing the Agama installer to openSUSE Tumbleweed</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-03 00:00:00">
+                                2026-12-03 00:00:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Joe Brockmeier                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+
+<div class="FeatureByline">
+           By <b>Joe Brockmeier</b><br></br>November 20, 2026
+           </div>
+<p>The <a href="https://opensuse.org/">openSUSE Project</a> has been working on
+the <a href="https://agama-project.github.io/">Agama installer</a> for four
+years; it was the default installer for <a href="https://lwn.net/Articles/1019688/">openSUSE Leap 16.0</a> when
+it was released in 2025, and has been adopted by other openSUSE flavors as
+well. Now the project is gearing up to go all-in on Agama for <a href="https://get.opensuse.org/tumbleweed/">Tumbleweed</a>, the rolling-release
+edition that is meant to be where updates and new features land first. Even so,
+the community has concerns about losing some of <a href="https://yast.opensuse.org/">YaST's</a> legacy functionality and
+the impact on installing Tumbleweed on systems that have less RAM.</p>
+
+<p>Agama has been in development since 2022; the SUSE team that maintained YaST
+had decided that it was <a href="https://lwn.net/Articles/974969/">time to start
+fresh</a> with a new installer project. The plan, at least initially, was to
+continue using YaST for other system-administration tasks—but openSUSE announced
+that it was <a href="https://lwn.net/Articles/1020408/">retiring YaST</a> when
+the <a href="https://news.opensuse.org/2025/04/30/leap-16-enters-beta/">Leap 16.0 beta</a>
+was released in April 2025. Agama would take the place of YaST as the system
+installer, <a href="https://github.com/shundhammer/myrlyn#readme">Myrlyn</a>
+became the default graphical package manager, and <a href="https://lwn.net/Articles/965434/">Cockpit</a> was adopted for system
+management.</p>
+
+<p>More than a year after Leap, which is ostensibly the most stable
+openSUSE edition, made the jump to Agama, it is finally time for Tumbleweed to
+take the plunge as well. On November 9, Dominique Leuenberger <a href="https://lwn.net/ml/all/25dc17608876044c104f92016ef5e4b52b8da387.camel%40opensuse.org/">announced</a>
+that Tumbleweed is finally catching up with Leap; the plan is to switch to Agama
+by the end of 2026. He explained that the project had "<q>held a higher bar for
+feature parity</q>" between Agama and YaST on Tumbleweed than with Leap, but
+Agama had made rapid progress. In addition, he said, with YaST no longer under
+active development, "<q>relying on it carries increasing risk</q>".</p>
+
+<p>Leuenberger said that the openSUSE project had been publishing a network-based
+installer image for Tumbleweed with Agama for a while, "<q>though because it wasn't placed in
+the standard ISO directory, many likely missed it</q>". The project had just
+added second image, with a set of curated packages for offline installations. He
+added that the project is in the process of enabling full test coverage in its
+<a href="https://en.opensuse.org/openSUSE:OpenQA">openQA testing system</a>
+"<q>to ensure stability matches the legacy YaST-based installer</q>".</p>
+
+<h4>Packages and partitions</h4>
+
+<p>Leuenberger noted that one of the changes that comes with the switch to the
+new installer is that users will no longer be able to select individual packages
+during installation, which is a deliberate design choice to streamline
+installation. This has been the trend with Linux installers for some time; while
+selecting individual packages for installation was common in the early 2000s,
+few Linux distributions currently offer the ability to pick and choose during
+installation. He closed out his announcement by inviting users to test the
+installer to help provide feedback. Users did, in fact, have some feedback.</p>
+
+<p>The loss of package selection was not well-received by all. David Rankin <a href="https://lwn.net/ml/all/3105a31d-9306-48dd-a12c-088357650ff0@gmail.com/">called
+it</a> a deal breaker. "<q>I have always done a minimal X install plus desired
+desktop and package selection, stepping through and choosing the individual
+packages. If Agama can't do that, it's not ready and should not be forced on
+[Tumbleweed] users.</q>" Shawn Dunn <a href="https://lwn.net/ml/all/ebcd4026-47fa-44d9-82bc-bca3f7bfefaf@cloverleaf-linux.org/">replied</a>
+that YaST, which is written in large part in Ruby, was unlikely to continue
+working after the next Ruby update. "<q>So there's not a hell of a lot of
+choice, unless you're going to step up to maintain YaST going forward.</q>"</p>
+
+<p>Felix Miata <a href="https://lwn.net/ml/all/67dbfe76-f80e-edc7-58a7-6277ef8f0bb4@earthlink.net">said</a>
+that package selection and de-selection during installation is what hooked him
+on SUSE more than two decades ago: "<q>it's easier to avoid unwanted/unneeded
+software in the first place than to cull it after having been installed, thus
+keeping an installation lean, and minimizing SSD writes (&amp; failures*),
+[duplication] time, &amp; bandwidth consumption</q>". He added that he had bad
+experience with SSDs not surviving until the end of their warranty
+period, which would explain a desire to minimize writes.</p>
+
+<p>Michal Suchánek <a href="https://lwn.net/ml/all/avHLtnOOwbpqdVUy%40kunlun.suse.cz/">worried</a>
+about the loss of package selection as well as changes to disk partitioning. He said that
+when he installed Leap 16.0, he was unable to create a disk layout that used
+LVM and RAID. He wanted to know whether Agama would support a layout like his
+now. After a lengthy conversation between Suchánek and a few others, Andrei
+Borzenkov <a href="https://lwn.net/ml/all/81d64232-c017-4821-822e-ae4a99328889@gmail.com/">replied</a>
+that the May 2026 release of Agama added the LVM support he needed.</p>
+
+<p>During the discussion, Malcolm Lewis <a href="https://lwn.net/ml/all/20261109132847.6a8cbaed@grover.homelinux.org/">said</a>
+that his openSUSE installations were a breeze after he learned to use Agama
+profiles. "<q>Plug in the Agama installer image, plug in a [drive] with a
+autoinst.json, boot, go make coffee come back and done.</q>" Agama supports <a href="https://documentation.suse.com/sles/16.0/html/SLES-x86-64-agama-automated-installation/index.html">automated,
+unattended installs</a>; this involves setting up a <a href="https://documentation.suse.com/sles/16.0/html/SLES-x86-64-agama-automated-installation/index.html#introduction-agama-installation-profile-structure">JSON
+document called a profile</a> that describes the installation parameters for a
+customized system. It allows more flexibility than manual installation; users
+can, for example, provide complex partitioning layouts and provide a list of
+packages to be installed. The suggestion that users should learn a configuration
+language to install openSUSE, though, <a href="https://lwn.net/ml/all/avLespseEv_zG9_f@kunlun.suse.cz/">did not please Suchánek</a>. "<q>I don't think
+requiring a user to learn a new configuration DSL [domain-specific language]
+just to install the OS is the UX to aim for. Even Gentoo does not require
+that.</q>"</p>
+
+<p>Ancor Gonzalez Sosa <a href="https://lwn.net/ml/all/fe0b6099-3094-43de-b0f2-25008b9b1f41@suse.de/">argued</a>
+that users don't need to learn a DSL to install openSUSE: it is only required if
+a user wants features such as specifying "<q>a totally customized list of
+individual packages to install, going beyond the curated patterns offered by the
+installer</q>". He said he was not aware of other Linux distributions which
+offered the advanced configuration options that Suchánek wanted. Neal Gompa <a href="https://lwn.net/ml/all/CAEg-Je-QCkFyUTAsCUwGEd-8ebRUhoEh_MXN+hykM7CNe8ZKjg@mail.gmail.com/">said</a>
+that Agama was just making the same tradeoffs that <a href="https://fedoraproject.org/wiki/Anaconda">Anaconda</a>, the installer for
+Fedora, had made 15 years ago. "<q>Agama is essentially reimplementing
+Anaconda's feature set from then.</q>"</p>
+
+<p>Leuenberger <a href="https://lwn.net/ml/all/e55e2c40f7312a63d9daa9de336f8105505cc485.camel@opensuse.org/">asked</a>
+how often Suchánek sets up his machine, so that it is necessary to be able to
+select individual packages? It would be nice to have that functionality in the
+installer, he said, but users can also install or remove packages after the
+installation is complete. If a specific setup needed to be replicated many
+times, then "<q>selecting/unselecting packages in the installer is the least
+favorable option on how to achieve it. Things like salt/ansible would
+come to mind and better suite the requirement.</q>"</p>
+
+<h4>Tech debt and memory consumption</h4>
+
+<p>There were various other complaints about lost functionality from YaST, and
+thoughts about continuing to maintain some of it, along with counter-arguments
+about the difficulty in maintaining special-case features. Gompa <a href="https://lwn.net/ml/all/CAEg-Je_8d40pytq_pAHFXQRXm2sUFPn1sfDzcRZjUA=zqzy-TQ@mail.gmail.com/">opined</a>
+that YaST just had too much complexity to continue:</p>
+
+<blockquote class="bq">
+The entire software suite is extremely complicated
+and spread across three programming languages, one of which is a
+custom one made *just for YaST*. The project has basically never gone
+through a tune-up, refactoring, or major rework since the v2 rewrite
+over 20 years ago. It's literally decades of tech debt.
+</blockquote>
+
+<p>Giacomo Comes <a href="https://lwn.net/ml/all/avU7Xm1H7DG1PsRA@storage/">said</a> that the
+conversation had made it clear that many people commenting in the discussion had
+"<q>very little experience</q>" with Agama until now. If it can't
+be done with Agama's GUI, he said, it could be done with profiles or other
+options. Santiago Zarate, who maintains the openQA code to test parts of Agama, <a href="https://lwn.net/ml/all/CAAnGafO8duEevg_z9yJahDUZEkY_1nPc7x+P5cSvBvmw798LLw@mail.gmail.com/">said</a>
+that that interactive package selection during installation is great for one-off
+situations, "<q>but a terrible thing to use regularly (purely my opinion)</q>." He
+felt that selecting packages at installation "<q>is just a bad idea</q>".</p>
+
+<p>Resource usage was a more practical concern for some users. Dominik Heidler
+<a href="https://lwn.net/ml/all/b7052bda-6acb-4861-adcd-e70df618a5e1@suse.de/">expressed
+disappointment</a> that he could not install Leap 16.0 on a machine with
+only 2GB of RAM. "<q>I went with tumbleweed and the installation using YaST
+worked fine.</q>" He said it would be a shame if users were unable to use
+older hardware just because of the installer's memory consumption. That spawned
+a discussion on possible workarounds involving using Agama's text-based mode or
+<a href="https://agama-project.github.io/docs/overview/remote">a Web
+browser on another system to complete the installation</a>.</p>
+
+<p>Resource-constrained systems and niche use cases aside, the days of
+YaST-based installs of Tumbleweed seem to be coming to a close. Leuenberger had
+said to expect that Agama-based images would be linked from <a href="https://get.opensuse.org/">openSUSE's download site</a> before the end of
+2026.</p>
+
+<p></p>
+<p><a href="/Articles/1107830/#Comments">Comments (7 posted)</a>
+</p><p>
+</p>                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
