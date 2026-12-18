@@ -86,6 +86,163 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/"
+                    >Fresh Baked Apple Pi Brings Back Hackintosh</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-18 00:00:00">
+                                2026-12-18 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    &lt;div class=&quot;entry-content&quot;&gt;
+        &lt;p&gt;Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of “Hackintosh” enthusiasts trying to run Curputino’s operating system on PC hardware. That’s all been fading out since Apple Silicon took over, but perhaps not forever: Apple Silicon is ARM based, and so is the Raspberry Pis. Could you run macOS on a powerful enough Pi? As [Jeff Geerling] shows in a recent video, technically, yes. What he’s playing with is [Cam396]’s &lt;a href=&quot;https://github.com/Cam396/ProjectMalum&quot; target=&quot;_blank&quot;&gt;ProjectMalum, which is an open-source project&lt;/a&gt; to run Stock macOS 27.2.1 on a Raspberry Pi 5 with 8 GB of RAM.&lt;/p&gt;
+&lt;p&gt;It is early days yet for the project, so it might be more accurate to say macOS walks, or perhaps limps, on the Pi. But it &lt;em&gt;does&lt;/em&gt; boot to desktop, and it can run some applications…slowly. [Jeff] starts the video with the calculator app, and is able to slide it around the screen at a blistering 2 FPS. The old dancing bear comparison is apt here: it’s not how well it dances, but that it dances at all that is impressive. That bear is dancing on the bare metal of the Raspberry Pi’s VideoCore 7 GPU, after booting from an NVMe drive. WiFi Works, as does USB, but, as [Cam396] tells you on ProjectMalum’s GitHub readme, it’s certainly not a daily driver. Still, if you’d asked us last week if you could load OSX on a Pi just because it’s ARM architecture, we’d have said “Only with a virtual machine.” Yet here we are, looking at a binary translation layer and a set of drivers.&lt;/p&gt;
+&lt;p&gt;Perhaps we were too pessimistic in 2025 when we pronounced the &lt;a href=&quot;https://hackaday.com/2025/07/08/the-end-of-the-hackintosh-is-upon-us/&quot;&gt;end of the Hackintosh&lt;/a&gt;. Of course this past year we did see something &lt;a href=&quot;https://hackaday.com/2026/09/12/this-mac-is-open-source-hardware/&quot;&gt;you might call a 68k Hackintosh&lt;/a&gt;, but given you can emulate the &lt;a href=&quot;https://hackaday.com/2024/06/20/probably-the-cheapest-mac-emulation-hardware/&quot;&gt;68k on an RP2040&lt;/a&gt;, that’s perhaps not as dramatic as modern macOS on a much more powerful Raspberry Pi.  &lt;a href=&quot;https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/#more-1435668&quot; class=&quot;more-link&quot;&gt;Continue reading &lt;span class=&quot;screen-reader-text&quot;&gt;“Fresh Baked Apple Pi Brings Back Hackintosh”&lt;/span&gt; &lt;span class=&quot;meta-nav&quot;&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+
+            &lt;/div&gt;                </div>
+
+                                    <div class="item-attachments">
+                        <p>Attachments:</p>
+                                                    <li class="enclosure">
+                                <a href="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg" rel="noopener noreferrer nofollow">
+                                    HackintoshPi.jpg                                </a>
+                            </li>
+                                            </div>
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">ARM</li>
+                                                    <li class="category">Mac Hacks</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/"
+                    >Tearing Down Defunct Mining Hardware</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    &lt;div class=&quot;entry-content&quot;&gt;
+        &lt;p&gt;Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, which has led [celloza] to work on tearing down &lt;a href=&quot;https://github.com/celloza/RowanBerry/blob/main/README.md&quot; target=&quot;_blank&quot;&gt;the hardware left behind&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The item in question is the Rowan Energy SmartMiner—a DIN-rail mounted appliance that packed a Raspberry Pi 4 to run the show and a Waveshare LCD1602 screen. It was designed to measure solar power output and mint “RWN” tokens in turn when installed alongside home photovoltaic systems. However, the company collapsed sometime after a backdoor was found in the system and the tokens were retired.&lt;/p&gt;
+&lt;p&gt;[celloza] has been figuring out how to repurpose these units so they don’t just become e-waste. After all, a Raspberry Pi 4 alone is a great bit of kit to have. Work thus far has focused on how to put the units to work as a general energy monitor, a Modbus RTU bridge, or as a companion node for Home Assistant—all quite useful roles.&lt;/p&gt;
+&lt;p&gt;It’s probably not worth hunting down one of these devices if you don’t already have one; it’s usually just easier to buy a Raspberry Pi 4 off the shelf. However, if you &lt;em&gt;do&lt;/em&gt; have one, you might as well put it to good use rather than leaving it sitting around gathering dust. If you find anything else fun to do with your power meter &lt;a href=&quot;https://hackaday.com/2024/12/02/esp32-powers-diy-smart-energy-meter/&quot;&gt;that isn’t illegal or unduly weird&lt;/a&gt;, consider telling us &lt;a href=&quot;http://hackaday.com/submit-a-tip&quot;&gt;on the tipsline.&lt;/a&gt;&lt;/p&gt;
+
+            &lt;/div&gt;                </div>
+
+                                    <div class="item-attachments">
+                        <p>Attachments:</p>
+                                                    <li class="enclosure">
+                                <a href="https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png" rel="noopener noreferrer nofollow">
+                                    739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png                                </a>
+                            </li>
+                                            </div>
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Misc Hacks</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/"
+                    >An Automated Wildfire Defense System</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    &lt;div class=&quot;entry-content&quot;&gt;
+        &lt;p&gt;Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, but it’s a risk and requires plenty of equipment and forward planning. [Jim Falk] has been working on a somewhat automated system &lt;a href=&quot;https://wiki.firedefencehub.org/index.php?n=Main.ARMAC&quot; target=&quot;_blank&quot;&gt;for defending his own home against fire in rural Victoria.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The system is called ARMAC—the Adjustable, Remotely Monitored and Controlled fire defense system. It’s intended for use in a case where the property owners have left the site early to avoid risk to life and limb. The system is designed around a pessimistic threat model—wherein mains water, mains power, and communications are all assumed to fail in the event of a severe bushfire.&lt;/p&gt;
+&lt;p&gt;The system relies on a 30,300 L corrugated steel water tank, of which 27,500 L is usable. Its paired with a diesel fire pump with a 17-hour fuel supply, which is set up to send water to sprinklers around the property. These are all run off a buried ring of polypipe which, ideally, withstands the advancing fire front. An Arduino lives in the pump shed, while another Arduino and Raspberry Pi in the house run sensors and communicate over a buried RS-485 link with a backup.&lt;/p&gt;
+&lt;p&gt;Sensors allow the monitoring of everything from tank water level and pump fuel level to temperatures at various points around the property, as well as voltage for the backup battery powering the system. There’s also an ember detector, too, since defending against embers is a key goal of the system. The whole setup even hooks up to Home Assistant.&lt;/p&gt;
+&lt;p&gt;If you’re interested in defending your own property with a level of automation rather than risking your own skin, you might find [Jim’s] project enlightening. More details are available &lt;a href=&quot;https://armac.au/&quot; target=&quot;_blank&quot;&gt;on the dedicated ARMAC site&lt;/a&gt;, and code for the system is available &lt;a href=&quot;https://github.com/Jozwolf/ARMAC-fire-defence&quot; target=&quot;_blank&quot;&gt;on Github, too.&lt;/a&gt; We’ve also looked previously at &lt;a href=&quot;https://hackaday.com/2025/02/11/the-science-behind-making-buildings-comfortably-non-combustible/&quot;&gt;how to make buildings less combustible&lt;/a&gt;, which might further aid your efforts. Good luck out there as we head into the Southern hemisphere’s fire season.&lt;/p&gt;
+
+            &lt;/div&gt;                </div>
+
+                                    <div class="item-attachments">
+                        <p>Attachments:</p>
+                                                    <li class="enclosure">
+                                <a href="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg" rel="noopener noreferrer nofollow">
+                                    armacb_image20_147cbb-e1797482744474.jpg                                </a>
+                            </li>
+                                            </div>
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">home hacks</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/"
+                    >A Versatile Keyboard Firmware Written In Rust</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-17 00:00:00">
+                                2026-12-17 00:00:00                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    &lt;div class=&quot;entry-content&quot;&gt;
+        &lt;p&gt;A keyboard isn’t &lt;em&gt;too&lt;/em&gt; hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. It can be a bit of a grind to reimplement stuff that has already been figured out by others. If you want a firmware that’s simply ready to go, &lt;a href=&quot;https://github.com/rmk-rs/rmk&quot; target=&quot;_blank&quot;&gt;you might like to check out RMK.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;RMK is written in Rust. If you’re one of the &lt;em&gt;cool kids&lt;/em&gt;, you’ll dig that, and if you’re not, you’ll probably resign yourself to just burning it to a chip and not tinkering with it because you don’t like the syntax. Either way, you’ll find it useful because it runs on a wide variety of microcontrollers, including the ESP32, STM32, and RP2040.&lt;/p&gt;
+&lt;p&gt;It offers neat features like dynamic customization of the keymap, split keyboard functionality, layer switching, media controls, and even mouse controls. It can also be used to build a Bluetooth wireless keyboard if that’s your desire. It’s also just generally optimized to be a &lt;em&gt;good&lt;/em&gt; keyboard firmware with low latency—2 ms wired, 10 ms wireless—and with low power draw. The project page notes that a 2000 mAh battery should allow your wireless build to run for months.&lt;/p&gt;
+&lt;p&gt;There are lots of cool keyboards out there &lt;a href=&quot;https://github.com/jyap808/pando-rmk&quot; target=&quot;_blank&quot;&gt;already built with RMK&lt;/a&gt;. Yours could be the next! Or, you could check out some other fun keyboards &lt;a href=&quot;https://hackaday.com/2024/07/18/mechanical-keyboard-laptop-clacktop/&quot;&gt;we’ve featured over the years&lt;/a&gt;.&lt;/p&gt;
+
+            &lt;/div&gt;                </div>
+
+                                    <div class="item-attachments">
+                        <p>Attachments:</p>
+                                                    <li class="enclosure">
+                                <a href="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg" rel="noopener noreferrer nofollow">
+                                    pando-e1797481707924.jpg                                </a>
+                            </li>
+                                            </div>
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">Peripherals Hacks</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/"
                     >ESP32 SDR Breaks Into LTE — Just Beware The FCC</a>
                 </h2>
@@ -198,163 +355,6 @@
                         <p>Categories:</p>
                                                     <li class="category">Games</li>
                                                     <li class="category">Retrocomputing</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/"
-                    >Random Bits From Nuclear Decay Made Publicly Available</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 00:00:00">
-                                2026-12-17 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    &lt;div class=&quot;entry-content&quot;&gt;
-        &lt;p&gt;There are plenty of ways to get &lt;em&gt;pseudo-&lt;/em&gt;random numbers out of your computer. If you want something &lt;em&gt;truly&lt;/em&gt; random, though, you probably want to go ahead and rely on some sort of nuclear decay process. [Julien Bayle] has built a website serving up just that sort of randomness &lt;a href=&quot;https://random.julienbayle.net/&quot; target=&quot;_blank&quot;&gt;which you can access at your pleasure.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The setup is simple enough. [Julien] hooked up a DFRobot Gravity Geiger-Müller counter in his studio in France, where it ticks over around 25 times a minute picking up normal radioactive decays from things like X-rays, cosmic rays, and other sources of background radiation. The counter is hooked up to an Arduino Uno R4 WiFi, which timestamps every time the tube picks up a decay. The timestamps are corrected for oscillator drift and network losses to keep everything accurate. [Julien]’s site then visualizes this output in a variety of ways, which makes rather an attractive screensaver at the very least. You can also get live stream access to the raw data, &lt;a href=&quot;https://random.julienbayle.net/api/bits?n=256&amp;amp;detail=1&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt;, if you need it.&lt;/p&gt;
-&lt;p&gt;Just note that while the random data feed &lt;em&gt;is &lt;/em&gt;publicly available, which means it’s not really suitable for cryptographic use. If that’s your desire, you might need to roll your own solution instead. Have you tried lava lamps? &lt;a href=&quot;https://hackaday.com/2018/01/04/the-grooviest-random-number-generator-ever/&quot;&gt;Some of the professionals apparently swear by them, as it turns out.&lt;/a&gt;&lt;/p&gt;
-
-            &lt;/div&gt;                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png" rel="noopener noreferrer nofollow">
-                                    Screenshot-2026-12-17-155212-e1797483158592.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">internet hacks</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/"
-                    >A Bluetooth Bridge For Google Stadia Controllers</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 00:00:00">
-                                2026-12-17 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    &lt;div class=&quot;entry-content&quot;&gt;
-        &lt;p&gt;Google is notorious for bailing on products which aren’t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 was hardly a surprise. But it did leave users wondering what they would do with the Internet-connected game controllers that the service used. At first it seemed like they would become e-waste, but to their credit, Google did release a firmware update for the Stadia controller that let it function as a standard Bluetooth input device.&lt;/p&gt;
-&lt;p&gt;The controller’s Bluetooth mode does have a few technical issues however, and they bothered [Lars Englund] enough that &lt;a href=&quot;https://github.com/larsenglund/stadia-s3-bridge&quot; target=&quot;_blank&quot;&gt;he decided to do something about it&lt;/a&gt;. Modifying the controller itself would have been tricky — &lt;a href=&quot;https://hackaday.com/2021/01/10/careful-drilling-keeps-stadia-from-listening-in/&quot;&gt;in part because of how ridiculously difficult it is to even open the thing&lt;/a&gt; — so he approached the problem from the opposite direction by creating a dedicated receiver for the controller that’s able to smooth out some of the rough spots.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png&quot; target=&quot;_blank&quot;&gt;&lt;img fetchpriority=&quot;high&quot; decoding=&quot;async&quot; data-attachment-id=&quot;1435524&quot; data-permalink=&quot;https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/stadiabridge_detail/&quot; data-orig-file=&quot;https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png&quot; data-orig-size=&quot;588,541&quot; data-comments-opened=&quot;1&quot; data-image-title=&quot;stadiabridge_detail&quot; data-image-description=&quot;&quot; data-image-caption=&quot;&quot; data-large-file=&quot;https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=588&quot; class=&quot;alignright size-medium wp-image-1435524&quot; src=&quot;https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=400&quot; alt=&quot;&quot; width=&quot;400&quot; height=&quot;368&quot; srcset=&quot;https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png 588w, https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?resize=250,230 250w, https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?resize=400,368 400w&quot; sizes=&quot;(max-width: 400px) 100vw, 400px&quot;/&gt;&lt;/a&gt;So what exactly are the issues that need to be addressed? According to [Lars], the root of the problem seems to be that the computer (in his case, running Windows) sees it as a generic Bluetooth controller. That doesn’t seem like it would be an issue, but he points out that there are games that won’t acknowledge it because they’ve been programmed to look for something more specific such as an Xbox controller. Similarly, while the Bluetooth driver for the Xbox controller supports advanced functions such as rumble, the generic driver doesn’t.&lt;/p&gt;
-&lt;p&gt;The solution to the problem seemed easy enough — make it so the operating system sees the Stadia hardware as an Xbox controller. So that’s precisely what the bridge does. Instead of connecting directly to the computer, the Stadia controller links up to the ESP32 over Bluetooth, which in turn interprets its output and conveys it to the host OS as if it was coming from an Xbox pad. A web dashboard lets you pair up to four Stadia controllers to the bridge at one time, and there’s even support for some quality of life features like being able to see the battery level for each of them.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/&quot;&gt;Stadia went out like it lived,&lt;/a&gt; with a whimper. We’re glad to see people &lt;a href=&quot;https://hackaday.com/2023/02/13/stadia-controllers-two-extra-buttons-get-seen-with-webhid/&quot;&gt;still hacking around with the hardware though&lt;/a&gt;, and it’s interesting to think &lt;a href=&quot;https://hackaday.com/2026/03/25/stadia-controller-reborn-as-bluetooth-gamepad-adapter/&quot;&gt;the controllers may be getting more use now&lt;/a&gt; than they did back when the service was still live.&lt;/p&gt;
-
-            &lt;/div&gt;                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg" rel="noopener noreferrer nofollow">
-                                    stadia_feat.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Games</li>
-                                                    <li class="category">Peripherals Hacks</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/"
-                    >WiFi Detector Uses Vintage Analog Dial</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    &lt;div class=&quot;entry-content&quot;&gt;
-        &lt;p&gt;Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? &lt;a href=&quot;https://github.com/OSHE-Github/Radar-Detector&quot; target=&quot;_blank&quot;&gt;Then you might like this project from [Evan Howard], [Jordan Chopski], and [Hank Van Ast].&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The goal of the project was to develop an open-source radar detector, capable of picking up Ka, K, and X-band signals and inform the user. Initial development took the project down a road that was a little too expensive, so the project was redefined to be a simpler WiFi detector. It works by capturing signals via a 2.4 GHz antenna feeding into an AD8317 demodulating logarithmic amplifier, which returns an 0.4 V to 1.6 V signal depending on the strength of signal found in the selected frequency. That voltage is fed into an Arduino Nano, which then drives an old DC volt-ammeter from the Central Scientific Company that was made some time before World War II. The needle moves depending on the detected level of signal in the chosen frequency band.&lt;/p&gt;
-&lt;p&gt;The size and heft of the classic meter means this isn’t a particularly portable device, but it’s a fun conversation piece and one that taught the team some useful embedded development skills. If you want to get serious about detecting local WiFi signals, consider building yourself &lt;a href=&quot;https://hackaday.com/2025/12/04/build-a-pocket-sized-wi-fi-analyzer/&quot;&gt;a more capable pocket-sized analyzer&lt;/a&gt;.&lt;/p&gt;
-
-            &lt;/div&gt;                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" rel="noopener noreferrer nofollow">
-                                    Meter_image_1-1-e1797485986942.png                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">Wireless Hacks</li>
-                                            </div>
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/"
-                    >The Best Paper For Toner Transfer</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    &lt;div class=&quot;entry-content&quot;&gt;
-        &lt;p&gt;We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the excess toner to melt onto the copper and form etch resist. But behind that simple description lie a wealth of tips and tricks, and &lt;a href=&quot;https://www.youtube.com/watch?v=WacKevbCovQ&quot; target=&quot;_blank&quot;&gt;[Bettina Neumryr] is here with hers&lt;/a&gt;. What paper is the best, how should you prepare the image, and what’s the best transfer technique?&lt;/p&gt;
-&lt;p&gt;Starting with a magazine PCB scan that’s her trademark in building old published projects, we see her GIMP technique for cleaning up the scan. After experimenting with many different she uses an expensive high quality glossy laser printer paper intended for colour prints, and sets her printer for the highest possible resolution. Instead of the expected iron, she uses a laminator, passing the board through the machine several times. Removing the paper with warm water, there’s a PCB ready to etch. The results are, we have to say, beautiful.&lt;/p&gt;
-&lt;p&gt;The video is below the break, and is stuffed with tips from someone who evidently puts a lot of care and attention into their work. If you’re looking at toner transfer, you should watch it.&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/#more-1435434&quot; class=&quot;more-link&quot;&gt;Continue reading &lt;span class=&quot;screen-reader-text&quot;&gt;“The Best Paper For Toner Transfer”&lt;/span&gt; &lt;span class=&quot;meta-nav&quot;&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-
-            &lt;/div&gt;                </div>
-
-                                    <div class="item-attachments">
-                        <p>Attachments:</p>
-                                                    <li class="enclosure">
-                                <a href="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" rel="noopener noreferrer nofollow">
-                                    toner-transfer-featured.jpg                                </a>
-                            </li>
-                                            </div>
-                
-                                    <div class="item-categories">
-                        <p>Categories:</p>
-                                                    <li class="category">chemistry hacks</li>
-                                                    <li class="category">PCB Hacks</li>
                                             </div>
                             </section>
         
