@@ -87,13 +87,13 @@
                     <a
                         class="itemtitle"
                         href="http://localhost:3001/?action=display&amp;bridge=BadDragonBridge&amp;context=Clearance&amp;maxprice=300&amp;category=all&amp;format=Html"
-                    >Bridge returned error 422! (20804)</a>
+                    >Bridge returned error 422! (20805)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 22:28:22">
-                                2026-12-17 22:28:22                            </time>
+                            <time datetime="2026-12-18 13:08:41">
+                                2026-12-18 13:08:41                            </time>
                         </p>
                     
                                     </div>
@@ -137,58 +137,58 @@
     <h2>Trace</h2>
 
             <code>
-            #0 index.php(68): RssBridge-&gt;main()        </code>
+            #0 index.php(72): RssBridge-&gt;main()        </code>
         <br>
             <code>
-            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
+            #1 lib/RssBridge.php(36): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
+            #2 lib/RssBridge.php(34): BasicAuthMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
+            #4 lib/RssBridge.php(34): CacheMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
-            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
+            #6 lib/RssBridge.php(34): ExceptionMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
+            #8 lib/RssBridge.php(34): SecurityMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
+            #10 lib/RssBridge.php(34): MaintenanceMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+            #12 lib/RssBridge.php(34): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
+            #14 lib/RssBridge.php(32): DisplayAction-&gt;__invoke()        </code>
         <br>
             <code>
-            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
+            #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
         <br>
             <code>
-            #16 actions/DisplayAction.php(82): BadDragonBridge-&gt;collectData()        </code>
+            #16 actions/DisplayAction.php(90): BadDragonBridge-&gt;collectData()        </code>
         <br>
             <code>
-            #17 bridges/BadDragonBridge.php(303): getContents()        </code>
+            #17 bridges/BadDragonBridge.php(306): getContents()        </code>
         <br>
             <code>
             #18 lib/contents.php(161): HttpException::fromResponse()        </code>
@@ -223,7 +223,7 @@
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Bad+Dragon+Clearance+Search+failed+with%3A+https%3A%2F%2Fbad-dragon.com%2Fapi%2Finventory-toys%3Flimit%3D60%26page%3D1%26sort%5Bfield%5D%3Dcreated%26sort%5Bdirection%5D%3Ddesc%26category%3Dall%26price%5Bmax%5D%3D300%26price%5Bmin%5D%3D0+resulted+in+422&body=%60%60%60%0AHttpException%3A+https%3A%2F%2Fbad-dragon.com%2Fapi%2Finventory-toys%3Flimit%3D60%26page%3D1%26sort%5Bfield%5D%3Dcreated%26sort%5Bdirection%5D%3Ddesc%26category%3Dall%26price%5Bmax%5D%3D300%26price%5Bmin%5D%3D0+resulted+in+422+in+lib%2Fhttp.php+line+34%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2882%29%3A+BadDragonBridge-%3EcollectData%28%29%0Abridges%2FBadDragonBridge.php%28303%29%3A+getContents%28%29%0Alib%2Fcontents.php%28161%29%3A+HttpException%3A%3AfromResponse%28%29%0Alib%2Fhttp.php%2834%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DBadDragonBridge%26context%3DClearance%26maxprice%3D300%26category%3Dall%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Roliga&labels=Bridge-Broken&assignee=R" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Bad+Dragon+Clearance+Search+failed+with%3A+https%3A%2F%2Fbad-dragon.com%2Fapi%2Finventory-toys%3Flimit%3D60%26page%3D1%26sort%5Bfield%5D%3Dcreated%26sort%5Bdirection%5D%3Ddesc%26category%3Dall%26price%5Bmax%5D%3D300%26price%5Bmin%5D%3D0+resulted+in+422&body=%60%60%60%0AHttpException%3A+https%3A%2F%2Fbad-dragon.com%2Fapi%2Finventory-toys%3Flimit%3D60%26page%3D1%26sort%5Bfield%5D%3Dcreated%26sort%5Bdirection%5D%3Ddesc%26category%3Dall%26price%5Bmax%5D%3D300%26price%5Bmin%5D%3D0+resulted+in+422+in+lib%2Fhttp.php+line+34%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+BadDragonBridge-%3EcollectData%28%29%0Abridges%2FBadDragonBridge.php%28306%29%3A+getContents%28%29%0Alib%2Fcontents.php%28161%29%3A+HttpException%3A%3AfromResponse%28%29%0Alib%2Fhttp.php%2834%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DBadDragonBridge%26context%3DClearance%26maxprice%3D300%26category%3Dall%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Roliga&labels=Bridge-Broken&assignee=R" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 

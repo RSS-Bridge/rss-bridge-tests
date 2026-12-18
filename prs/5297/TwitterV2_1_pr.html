@@ -87,13 +87,13 @@
                     <a
                         class="itemtitle"
                         href="http://localhost:3001/?action=display&amp;bridge=TwitterV2Bridge&amp;context=By+username&amp;u=sebsauvage&amp;format=Html"
-                    >Bridge returned error 0! (20804)</a>
+                    >Bridge returned error 0! (20805)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-17 22:34:03">
-                                2026-12-17 22:34:03                            </time>
+                            <time datetime="2026-12-18 13:13:05">
+                                2026-12-18 13:13:05                            </time>
                         </p>
                     
                                     </div>
@@ -121,64 +121,64 @@
             <strong>File:</strong> lib/BridgeAbstract.php        </div>
 
         <div>
-            <strong>Line:</strong> 129        </div>
+            <strong>Line:</strong> 137        </div>
     </div>
 
     <h2>Trace</h2>
 
             <code>
-            #0 index.php(68): RssBridge-&gt;main()        </code>
+            #0 index.php(72): RssBridge-&gt;main()        </code>
         <br>
             <code>
-            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
+            #1 lib/RssBridge.php(36): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
+            #2 lib/RssBridge.php(34): BasicAuthMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
+            #4 lib/RssBridge.php(34): CacheMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
-            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
+            #6 lib/RssBridge.php(34): ExceptionMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
+            #8 lib/RssBridge.php(34): SecurityMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
+            #10 lib/RssBridge.php(34): MaintenanceMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+            #12 lib/RssBridge.php(34): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
+            #14 lib/RssBridge.php(32): DisplayAction-&gt;__invoke()        </code>
         <br>
             <code>
-            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
+            #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
         <br>
             <code>
-            #16 actions/DisplayAction.php(67): BridgeAbstract-&gt;loadConfiguration()        </code>
+            #16 actions/DisplayAction.php(75): BridgeAbstract-&gt;loadConfiguration()        </code>
         <br>
             <code>
-            #17 lib/BridgeAbstract.php(129)        </code>
+            #17 lib/BridgeAbstract.php(137)        </code>
         <br>
     
     <br>
@@ -207,7 +207,7 @@
     <button>Find similar bugs</button>
 </a>
 
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Twitter+V2+failed+with%3A+Missing+configuration+option%3A+twitterv2apitoken&body=%60%60%60%0AClientException%3A+Missing+configuration+option%3A+twitterv2apitoken+in+lib%2FBridgeAbstract.php+line+129%0A%0Aindex.php%2868%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2834%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2842%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2830%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2847%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2867%29%3A+BridgeAbstract-%3EloadConfiguration%28%29%0Alib%2FBridgeAbstract.php%28129%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DTwitterV2Bridge%26context%3DBy%2Busername%26u%3Dsebsauvage%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40quickwick&labels=Bridge-Broken&assignee=q" title="After clicking this button you can review the issue before submitting it">
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=Twitter+V2+failed+with%3A+Missing+configuration+option%3A+twitterv2apitoken&body=%60%60%60%0AClientException%3A+Missing+configuration+option%3A+twitterv2apitoken+in+lib%2FBridgeAbstract.php+line+137%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2875%29%3A+BridgeAbstract-%3EloadConfiguration%28%29%0Alib%2FBridgeAbstract.php%28137%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DTwitterV2Bridge%26context%3DBy%2Busername%26u%3Dsebsauvage%26format%3DHtml%0AVersion%3A+2025-08-05%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40quickwick&labels=Bridge-Broken&assignee=q" title="After clicking this button you can review the issue before submitting it">
     <button>Create GitHub Issue</button>
 </a>
 

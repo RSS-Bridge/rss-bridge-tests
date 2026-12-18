@@ -50,58 +50,58 @@
     <h2>Trace</h2>
 
             <code>
-            #0 index.php(68): RssBridge-&gt;main()        </code>
+            #0 index.php(72): RssBridge-&gt;main()        </code>
         <br>
             <code>
-            #1 lib/RssBridge.php(34): RssBridge-&gt;{closure}()        </code>
+            #1 lib/RssBridge.php(36): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #2 lib/RssBridge.php(32): BasicAuthMiddleware-&gt;__invoke()        </code>
+            #2 lib/RssBridge.php(34): BasicAuthMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #4 lib/RssBridge.php(32): CacheMiddleware-&gt;__invoke()        </code>
+            #4 lib/RssBridge.php(34): CacheMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
-            #5 middlewares/CacheMiddleware.php(42): RssBridge-&gt;{closure}()        </code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #6 lib/RssBridge.php(32): ExceptionMiddleware-&gt;__invoke()        </code>
+            #6 lib/RssBridge.php(34): ExceptionMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #8 lib/RssBridge.php(32): SecurityMiddleware-&gt;__invoke()        </code>
+            #8 lib/RssBridge.php(34): SecurityMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #10 lib/RssBridge.php(32): MaintenanceMiddleware-&gt;__invoke()        </code>
+            #10 lib/RssBridge.php(34): MaintenanceMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #12 lib/RssBridge.php(32): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+            #12 lib/RssBridge.php(34): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
         <br>
             <code>
             #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
         <br>
             <code>
-            #14 lib/RssBridge.php(30): DisplayAction-&gt;__invoke()        </code>
+            #14 lib/RssBridge.php(32): DisplayAction-&gt;__invoke()        </code>
         <br>
             <code>
-            #15 actions/DisplayAction.php(47): DisplayAction-&gt;createResponse()        </code>
+            #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
         <br>
             <code>
-            #16 actions/DisplayAction.php(82): RedditBridge-&gt;collectData()        </code>
+            #16 actions/DisplayAction.php(90): RedditBridge-&gt;collectData()        </code>
         <br>
             <code>
-            #17 bridges/RedditBridge.php(148): throwRateLimitException()        </code>
+            #17 bridges/RedditBridge.php(151): throwRateLimitException()        </code>
         <br>
             <code>
             #18 lib/utils.php(278)        </code>
@@ -115,7 +115,7 @@
         <strong>Query:</strong> action=display&amp;bridge=RedditBridge&amp;context=single&amp;r=selfhosted&amp;d=hot&amp;t=week&amp;frontend=https://old.reddit.com&amp;format=Html    </div>
 
     <div>
-        <strong>Version:</strong> 2025-08-05 (git.master.a460bc9)    </div>
+        <strong>Version:</strong> 2025-08-05 (git.master.5562e8b)    </div>
 
     <div>
         <strong>OS:</strong> Linux    </div>

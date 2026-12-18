@@ -86,6 +86,74 @@
                 <h2>
                     <a
                         class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5302"
+                    >[FeedParser.php] Recognise Atom alternate links with an omitted rel</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-18 06:31:14">
+                                2026-12-18 06:31:14                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: 67-luck                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    An Atom feed can include its self link alongside a homepage link with no rel attribute. FeedParser leaves the feed URI empty in that case. An entry with an implicit alternate link and an enclosure can also end up pointing at a URN.
+
+Treat a missing rel as alternate for both feed and entry links, as specified by [RFC 4287 section 4.2.7.2](https://www.rfc-editor.org/rfc/rfc4287#section-4.2.7.2). The regression test exercises both cases and checks the audio enclosure.
+
+On a460bc9 the new case failed with an empty feed URI. With the fix, FeedParserTest passed all 6 tests and 35 assertions. PHP lint and the repository PHPCS rules passed on both changed files.
+
+Developed with assistance from OpenAI Codex.                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5301"
+                    >[AtomFormat] Keep a generated entry title when the content has no spaces</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-18 05:05:34">
+                                2026-12-18 05:05:34                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: shaurya703                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    When an item has no title, `AtomFormat` builds one from the content. If the content is longer than 140 bytes and has no whitespace to wrap at (Chinese/Japanese text, a long URL), the generated title is just `...`.
+
+Reproduction on current `master` (`new AtomFormat()`, `setItems([['uri' => 'http://x/1', 'content' => $content]])`, rendered and parsed back with `simplexml_load_string`):
+
+| content | entry title |
+|---|---|
+| `str_repeat('漢字', 100)` | `...` |
+| `str_repeat('a', 200)` | `...` |
+
+Cause: `strpos(wordwrap($entryTitle, 140), "\n")` returns `false` when there is nothing to wrap at, and `substr($entryTitle, 0, false)` is `substr($entryTitle, 0, 0)`, so only the `...` suffix is left.
+
+Fix: when there is no wrap position, cut at 140 bytes. `mb_strcut()` is used so a multibyte character is not split (140 bytes of `漢字` is 46 characters). Titles that do have a wrap position are cut exactly as before.
+
+Test: `AtomFormatTest::testGeneratedTitleOfContentWithoutSpaces` fails without the change (`'...'` instead of the 46 characters + `...`) and passes with it. `phpunit` (3385 tests), `phpcs`, `phpstan` and `rector --dry-run` pass.
+                </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
                         href="https://github.com/RSS-Bridge/rss-bridge/pull/5297"
                     >[cs] Add space after ! operator</a>
                 </h2>
@@ -112,82 +180,6 @@
 The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
 
 Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `NotOperatorWithSuccessorSpaceFixer`.                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5295"
-                    >[cs] Separate class members by an empty line</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 15:41:55">
-                                2026-12-17 15:41:55                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    564 files. Adds one empty line between class constants, properties and methods, the same way methods are separated already:
-
-```diff
- const NAME = 'ABC News';
-+
- const URI = 'https://www.abc.net.au';
-+
- const DESCRIPTION = 'Topics of the Australian Broadcasting Corporation';
-```
-
-The code stays the same: I compared the tokens of every changed file before and after, without whitespace and comments. `phpcs` and PHPUnit pass. ECS is not added to the project.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `ClassAttributesSeparationFixer`.                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://github.com/RSS-Bridge/rss-bridge/pull/5291"
-                    >[cs] Unify multiline arrays</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-17 13:55:09">
-                                2026-12-17 13:55:09                            </time>
-                        </p>
-                    
-                                            <p class="author">
-                            by: TomasVotruba                        </p>
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    193 files, one commit per rule, so the review can go commit by commit:
-
-- multiline arrays have one item per line with the same indent
-- no spaces inside `[ 'item' ]`
-- no line break around `=>`
-
-```diff
--'context' => 'Issues', 'username' => 'Codeberg', 'repo' => 'Community'
-+'context' => 'Issues',
-+'username' => 'Codeberg',
-+'repo' => 'Community'
-```
-
-Trailing commas are in a standalone pull-request. The code stays the same: I compared the parsed code of every changed file before and after, without comments and formatting.
-
-Applied with [ECS](https://github.com/easy-coding-standard/easy-coding-standard), `arrays` set. `phpcs` and PHPUnit pass. ECS is not added to the project.
-                </div>
 
                 
                             </section>
