@@ -86,219 +86,139 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4455904267/"
-                    >Software Development Engineer, AWS IAM Distributed Database System</a>
+                        href="http://localhost:3001/?action=display&amp;bridge=TensorustBridge&amp;context=LinkedIn+job+listings&amp;keywords=software+engineer&amp;location=United+States&amp;format=Html"
+                    >Bridge returned error 500! (20806)</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-09 00:00:00">
-                                2026-12-09 00:00:00                            </time>
+                            <time datetime="2026-12-19 22:31:22">
+                                2026-12-19 22:31:22                            </time>
                         </p>
                     
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    Company: Amazon Web Services (AWS)<br>Location: Seattle, WA                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4455911729/"
-                    >Software Development Engineer - AWS Identity & Access Management, AWS Identity</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-09 00:00:00">
-                                2026-12-09 00:00:00                            </time>
-                        </p>
                     
-                                    </div>
+<div class="error">
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Amazon Web Services (AWS)<br>Location: Seattle, WA                </div>
+            
+            
+    <h2>Details</h2>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4501617469/"
-                    >Software Engineer</a>
-                </h2>
+    <div style="margin-bottom: 15px">
+        <div class="error-type">
+            <strong>Type:</strong> Exception        </div>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+        <div>
+            <strong>Code:</strong> 500        </div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Robinhood<br>Location: Bellevue, WA                </div>
+        <div class="error-message">
+            <strong>Message:</strong> No usable public listings. Check the search or retry later.        </div>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4471641260/"
-                    >Software Development Engineer III</a>
-                </h2>
+        <div>
+            <strong>File:</strong> lib/utils.php        </div>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-19 00:00:00">
-                                2026-12-19 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+        <div>
+            <strong>Line:</strong> 270        </div>
+    </div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: CLEAR<br>Location: New York, NY                </div>
+    <h2>Trace</h2>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4490835827/"
-                    >Software Engineer II - Java Fullstack / AWS</a>
-                </h2>
+            <code>
+            #0 index.php(72): RssBridge-&gt;main()        </code>
+        <br>
+            <code>
+            #1 lib/RssBridge.php(36): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #2 lib/RssBridge.php(34): BasicAuthMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #4 lib/RssBridge.php(34): CacheMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #6 lib/RssBridge.php(34): ExceptionMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #8 lib/RssBridge.php(34): SecurityMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #10 lib/RssBridge.php(34): MaintenanceMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #12 lib/RssBridge.php(34): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
+        <br>
+            <code>
+            #14 lib/RssBridge.php(32): DisplayAction-&gt;__invoke()        </code>
+        <br>
+            <code>
+            #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
+        <br>
+            <code>
+            #16 actions/DisplayAction.php(90): TensorustBridge-&gt;collectData()        </code>
+        <br>
+            <code>
+            #17 bridges/TensorustBridge.php(61): TensorustBridge-&gt;collectJobs()        </code>
+        <br>
+            <code>
+            #18 bridges/TensorustBridge.php(144): throwServerException()        </code>
+        <br>
+            <code>
+            #19 lib/utils.php(270)        </code>
+        <br>
+    
+    <br>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-09 00:00:00">
-                                2026-12-09 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+    <h2>Context</h2>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: JPMorganChase<br>Location: Austin, TX                </div>
+    <div>
+        <strong>Query:</strong> action=display&amp;bridge=TensorustBridge&amp;context=LinkedIn job listings&amp;keywords=software engineer&amp;location=United States&amp;format=Html    </div>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4483303207/"
-                    >Software Engineer III - Golang</a>
-                </h2>
+    <div>
+        <strong>Version:</strong> 2026-12-19    </div>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-05 00:00:00">
-                                2026-12-05 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+    <div>
+        <strong>OS:</strong> Linux    </div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: JPMorganChase<br>Location: Chicago, IL                </div>
+    <div>
+        <strong>PHP:</strong> 8.2.37    </div>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4498842501/"
-                    >Software Development Engineer II, Amazon Teams</a>
-                </h2>
+    <br>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-09 00:00:00">
-                                2026-12-09 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+    <a href="/">Go back</a>
+</div>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Amazon<br>Location: Herndon, VA                </div>
 
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4476382792/"
-                    >Java Software Engineer Level 2 or 3 (AHT)</a>
-                </h2>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+LinkedIn+jobs+for+software+engineer+in+United+States" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
 
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-10-06 00:00:00">
-                                2026-10-06 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=LinkedIn+jobs+for+software+engineer+in+United+States+failed+with%3A+No+usable+public+listings.+Check+the+search+or+retry+later.&body=%60%60%60%0AException%3A+No+usable+public+listings.+Check+the+search+or+retry+later.+in+lib%2Futils.php+line+270%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+TensorustBridge-%3EcollectData%28%29%0Abridges%2FTensorustBridge.php%2861%29%3A+TensorustBridge-%3EcollectJobs%28%29%0Abridges%2FTensorustBridge.php%28144%29%3A+throwServerException%28%29%0Alib%2Futils.php%28270%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DTensorustBridge%26context%3DLinkedIn%2Bjob%2Blistings%26keywords%3Dsoftware%2Bengineer%26location%3DUnited%2BStates%26format%3DHtml%0AVersion%3A+2026-12-19%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Mattbusel&labels=Bridge-Broken&assignee=M" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
 
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Northrop Grumman<br>Location: Aurora, CO                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4486053639/"
-                    >Software Engineer II, Fullstack (Capital Orchestration)</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-16 00:00:00">
-                                2026-12-16 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Affirm<br>Location: Chicago, IL                </div>
-
-                
-                            </section>
-                    <section class="feeditem">
-                <h2>
-                    <a
-                        class="itemtitle"
-                        href="https://www.linkedin.com/jobs/view/4410261275/"
-                    >Software Engineer, Backend</a>
-                </h2>
-
-                <div class="item-meta">
-                                            <p>
-                            <time datetime="2026-12-06 00:00:00">
-                                2026-12-06 00:00:00                            </time>
-                        </p>
-                    
-                                    </div>
-
-                <div class="item-content">
-                    <!-- Intentionally not escaping for html context -->
-                    Company: Plaid<br>Location: New York City Metropolitan Area                </div>
+<p class="maintainer">
+    Mattbusel</p>                </div>
 
                 
                             </section>
