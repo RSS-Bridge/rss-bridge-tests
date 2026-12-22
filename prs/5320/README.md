@@ -26,4 +26,4 @@
 | VkVideo | [2 Playlist (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5320/VkVideo_2_current.html) | ✔️ |
 | VkVideo | [2 Playlist (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5320/VkVideo_2_pr.html) | ✔️ |
 
-*last change: Tuesday 2026-12-22 23:22:40*
+*last change: Tuesday 2026-12-22 23:24:18*
