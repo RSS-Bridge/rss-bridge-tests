@@ -55,8 +55,8 @@
 | FDroidRepo | [1 Latest Updates (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FDroidRepo_1_pr.html) | ✔️ |
 | FDroidRepo | [2 Follow Package (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FDroidRepo_2_current.html) | ✔️ |
 | FDroidRepo | [2 Follow Package (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FDroidRepo_2_pr.html) | ✔️ |
-| FarsideNitter | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FarsideNitter_1_current.html) | ❌ `HTTP status 500 Internal Server Error` |
-| FarsideNitter | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FarsideNitter_1_pr.html) | ❌ `HTTP status 500 Internal Server Error` |
+| FarsideNitter | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FarsideNitter_1_current.html) | ❌ `HTTP status 504 Gateway Time-out` |
+| FarsideNitter | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/FarsideNitter_1_pr.html) | ❌ `HTTP status 504 Gateway Time-out` |
 | Ficbook | [1 Site News (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Ficbook_1_current.html) | ❌ `Bridge returned error 301! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: http://ficbook.net/sitenews resulted in 301 Moved Permanently` |
 | Ficbook | [1 Site News (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Ficbook_1_pr.html) | ❌ `Bridge returned error 301! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: http://ficbook.net/sitenews resulted in 301 Moved Permanently` |
 | Ficbook | [2 Fiction Updates (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Ficbook_2_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "innertext" on null` |
@@ -109,12 +109,12 @@
 | MangaDex | [1 Title Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaDex_1_pr.html) | ✔️ |
 | MangaDex | [2 Search Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaDex_2_current.html) | ✔️ |
 | MangaDex | [2 Search Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaDex_2_pr.html) | ✔️ |
-| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
+| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3001 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | MangaReader | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/MangaReader_1_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | Mastodon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Mastodon_1_current.html) | ✔️ |
 | Mastodon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Mastodon_1_pr.html) | ✔️ |
 | ModelKartei | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/ModelKartei_1_current.html) | ✔️ |
-| ModelKartei | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/ModelKartei_1_pr.html) | ✔️ |
+| ModelKartei | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/ModelKartei_1_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1001 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.model-kartei.de/photos/photo/19975486/` |
 | Modify | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Modify_1_current.html) | ✔️ |
 | Modify | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Modify_1_pr.html) | ✔️ |
 | Modrinth | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/Modrinth_1_current.html) | ✔️ |
@@ -194,4 +194,4 @@
 | YandexZen | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/YandexZen_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$share_link` |
 | YandexZen | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5319/YandexZen_1_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$share_link` |
 
-*last change: Tuesday 2026-12-22 22:41:07*
+*last change: Tuesday 2026-12-22 22:43:46*
