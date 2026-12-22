@@ -25,7 +25,7 @@
 | CeskaTelevize | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/CeskaTelevize_1_pr.html) | ✔️ |
 | Codeberg | [1 Commits (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | Codeberg | [1 Commits (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_1_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
-| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_2_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3000 milliseconds with 8932 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/` |
+| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_2_current.html) | ✔️ |
 | Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_2_pr.html) | ✔️ |
 | Codeberg | [3 Issue Comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_3_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
 | Codeberg | [3 Issue Comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Codeberg_3_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
@@ -95,7 +95,7 @@
 | Maalaimalar | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Maalaimalar_1_pr.html) | ⚠️ `The feed has no items` |
 | MicrosoftOfficeUpdates | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/MicrosoftOfficeUpdates_1_current.html) | ✔️ |
 | MicrosoftOfficeUpdates | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/MicrosoftOfficeUpdates_1_pr.html) | ✔️ |
-| Nasestrecha | [1 Articles, news and reviews from from construction and housing (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Nasestrecha_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.nasestrecha.cz/clanky/` |
+| Nasestrecha | [1 Articles, news and reviews from from construction and housing (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Nasestrecha_1_current.html) | ✔️ |
 | Nasestrecha | [1 Articles, news and reviews from from construction and housing (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Nasestrecha_1_pr.html) | ✔️ |
 | Nautiljon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Nautiljon_1_current.html) | ⚠️ `The feed has no items` |
 | Nautiljon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Nautiljon_1_pr.html) | ⚠️ `The feed has no items` |
@@ -140,4 +140,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5312/Youtube_5_pr.html) | ✔️ |
 
-*last change: Tuesday 2026-12-22 15:59:53*
+*last change: Tuesday 2026-12-22 16:02:53*
