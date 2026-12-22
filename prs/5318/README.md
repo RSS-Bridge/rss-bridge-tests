@@ -71,8 +71,8 @@
 | IPB | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/IPB_1_pr.html) | ❌ `Bridge returned error 403! (20809)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
 | Idealo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Idealo_1_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.idealo.de/preisvergleich/OffersOfProduct/202007367_-s7-pro-ultra-roborock.html resulted in 301 Moved Permanently` |
 | Idealo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Idealo_1_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.idealo.de/preisvergleich/OffersOfProduct/202007367_-s7-pro-ultra-roborock.html resulted in 301 Moved Permanently` |
-| Instagram | [1 Username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_1_current.html) | ✔️ |
-| Instagram | [1 Username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_1_pr.html) | ✔️ |
+| Instagram | [1 Username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_1_current.html) | ⚠️ `The feed has no items` |
+| Instagram | [1 Username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_1_pr.html) | ⚠️ `The feed has no items` |
 | Instagram | [2 Hashtag (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_2_current.html) | ❌ `Bridge returned error 401! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.instagram.com/graphql/query/?query_hash=9b498c08113f1e09617a1703c22b2f32&variables={"tag_name"%3A"beautifulday"%2C"first"%3A10} resulted in 401 Unauthorized` |
 | Instagram | [2 Hashtag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_2_pr.html) | ❌ `Bridge returned error 401! (20809)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.instagram.com/graphql/query/?query_hash=9b498c08113f1e09617a1703c22b2f32&variables={"tag_name"%3A"beautifulday"%2C"first"%3A10} resulted in 401 Unauthorized` |
 | Instagram | [3 Location (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/Instagram_3_current.html) | ⚠️ `The feed has no items` |
@@ -130,4 +130,4 @@
 | ZDFMediathek | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/ZDFMediathek_1_current.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
 | ZDFMediathek | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5318/ZDFMediathek_1_pr.html) | ❌ `Bridge returned error 0! (20809)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
 
-*last change: Tuesday 2026-12-22 22:10:46*
+*last change: Tuesday 2026-12-22 22:23:00*
