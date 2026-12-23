@@ -1,8 +1,8 @@
 ## Pull request artifacts
 | Bridge | Context | Status |
 | - | - | - |
-| AmazonPriceTracker | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/AmazonPriceTracker_1_current.html) | ❌ `Bridge returned error 302! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.amazon.com/dp/B0923XT6K7 resulted in 302 Found` |
-| AmazonPriceTracker | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/AmazonPriceTracker_1_pr.html) | ❌ `Bridge returned error 302! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.amazon.com/dp/B0923XT6K7 resulted in 302 Found` |
+| AmazonPriceTracker | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/AmazonPriceTracker_1_current.html) | ✔️ |
+| AmazonPriceTracker | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/AmazonPriceTracker_1_pr.html) | ✔️ |
 | CssSelector | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/CssSelector_1_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelector | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/CssSelector_1_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | Dealabs | [1 Recherche par Mot(s) clé(s) (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Dealabs_1_current.html) | ⚠️ `The feed has no items` |
@@ -23,7 +23,7 @@
 | MangaDex | [1 Title Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_1_pr.html) | ✔️ |
 | MangaDex | [2 Search Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_2_current.html) | ✔️ |
 | MangaDex | [2 Search Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_2_pr.html) | ✔️ |
-| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
+| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | MangaReader | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | Mydeals | [1 Suche nach Stichworten (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Mydeals_1_current.html) | ⚠️ `The feed has no items` |
 | Mydeals | [1 Suche nach Stichworten (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Mydeals_1_pr.html) | ⚠️ `The feed has no items` |
@@ -47,17 +47,17 @@
 | ScribbleHub | [3 Series (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/ScribbleHub_3_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://scribblehub.com/series/965299/a resulted in 403 Forbidden` |
 | Telegram | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Telegram_1_current.html) | ✔️ |
 | Telegram | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Telegram_1_pr.html) | ✔️ |
-| Threads | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Threads_1_current.html) | ✔️ |
+| Threads | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Threads_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3004 milliseconds with 168060 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.threads.com/@zuck/post/DhD-7YKEjlC` |
 | Threads | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Threads_1_pr.html) | ✔️ |
-| Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_1_current.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?user=LinusTechTips resulted in 503 Service Unavailable` |
-| Youtube | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_1_pr.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?user=LinusTechTips resulted in 503 Service Unavailable` |
-| Youtube | [2 By channel id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_2_current.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?channel_id=UCw38-8_Ibv_L6hlKChHO9dQ resulted in 503 Service Unavailable` |
-| Youtube | [2 By channel id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_2_pr.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?channel_id=UCw38-8_Ibv_L6hlKChHO9dQ resulted in 503 Service Unavailable` |
+| Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_1_current.html) | ✔️ |
+| Youtube | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_1_pr.html) | ✔️ |
+| Youtube | [2 By channel id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_2_current.html) | ✔️ |
+| Youtube | [2 By channel id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_2_pr.html) | ✔️ |
 | Youtube | [3 By custom name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_3_current.html) | ✔️ |
 | Youtube | [3 By custom name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_3_pr.html) | ✔️ |
-| Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_4_current.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?playlist_id=PL8mG-RkN2uTzJc8N0EoyhdC54prvBBLpj resulted in 503 Service Unavailable` |
-| Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_4_pr.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/feeds/videos.xml?playlist_id=PL8mG-RkN2uTzJc8N0EoyhdC54prvBBLpj resulted in 503 Service Unavailable` |
-| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_current.html) | ✔️ |
-| Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_pr.html) | ✔️ |
+| Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_4_current.html) | ✔️ |
+| Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_4_pr.html) | ✔️ |
+| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_current.html) | ❌ `Bridge returned error 500! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find videoSecondaryInfoRenderer. Error at: PLPM_M5qv21QA` |
+| Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Unable to find json data` |
 
-*last change: Wednesday 2026-12-23 06:52:03*
+*last change: Wednesday 2026-12-23 14:58:38*
