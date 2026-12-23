@@ -21,7 +21,7 @@
 | DevTo | [1 By tag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_1_pr.html) | ✔️ |
 | DevTo | [2 By user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_2_current.html) | ✔️ |
 | DevTo | [2 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_2_pr.html) | ✔️ |
-| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.developpez.com/index/rss` |
+| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_current.html) | ✔️ |
 | DeveloppezDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_pr.html) | ✔️ |
 | FirefoxAddons | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/FirefoxAddons_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "innertext" on null` |
 | FirefoxAddons | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/FirefoxAddons_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "innertext" on null` |
@@ -97,7 +97,7 @@
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | Soundcloud | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Soundcloud_1_current.html) | ✔️ |
 | Soundcloud | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Soundcloud_1_pr.html) | ✔️ |
-| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.sec.gov/cgi-bin/browse-edgar?owner=exclude&action=getcompany&CIK=AMD` |
+| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to parse xml from https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000002488&amp;type=&amp;dateb=&amp;owner=exclude&amp;start=0&amp;count=40&amp;output=atom: Exception: Unable to parse xml: Specification mandates va...` |
 | StockFilings | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to parse xml from https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000002488&amp;type=&amp;dateb=&amp;owner=exclude&amp;start=0&amp;count=40&amp;output=atom: Exception: Unable to parse xml: Specification mandates va...` |
 | SubstackProfile | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/SubstackProfile_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | SubstackProfile | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/SubstackProfile_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
@@ -114,4 +114,4 @@
 | WorldOfTanks | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/WorldOfTanks_1_current.html) | ✔️ |
 | WorldOfTanks | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/WorldOfTanks_1_pr.html) | ✔️ |
 
-*last change: Wednesday 2026-12-23 06:35:56*
+*last change: Wednesday 2026-12-23 06:39:43*
