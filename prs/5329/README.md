@@ -23,7 +23,7 @@
 | MangaDex | [1 Title Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_1_pr.html) | ✔️ |
 | MangaDex | [2 Search Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_2_current.html) | ✔️ |
 | MangaDex | [2 Search Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaDex_2_pr.html) | ✔️ |
-| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
+| MangaReader | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | MangaReader | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/MangaReader_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://mangareader.to/bleach-1623` |
 | Mydeals | [1 Suche nach Stichworten (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Mydeals_1_current.html) | ⚠️ `The feed has no items` |
 | Mydeals | [1 Suche nach Stichworten (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Mydeals_1_pr.html) | ⚠️ `The feed has no items` |
@@ -60,4 +60,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5329/Youtube_5_pr.html) | ✔️ |
 
-*last change: Wednesday 2026-12-23 06:49:33*
+*last change: Wednesday 2026-12-23 06:52:03*
