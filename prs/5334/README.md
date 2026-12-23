@@ -1,0 +1,53 @@
+## Pull request artifacts
+| Bridge | Context | Status |
+| - | - | - |
+| Basta | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Basta_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.bastamag.net/spip.php?page=backend resulted in 301 Moved Permanently` |
+| Basta | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Basta_1_pr.html) | ✔️ |
+| CubariProxy | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/CubariProxy_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://cubari.moe/read/api/mangadex/series/8c1d7d0c-e0b7-4170-941d-29f652c3c19d resulted in 301 Moved Permanently` |
+| CubariProxy | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/CubariProxy_1_pr.html) | ❌ `Bridge returned error 500! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://cubari.moe/read/api/mangadex/series/8c1d7d0c-e0b7-4170-941d-29f652c3c19d/ resulted in 500 Internal Server Error` |
+| Dacksnack | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Dacksnack_1_current.html) | ❌ `Bridge returned error 302! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.tidningendacksnack.se/nyheter/e/2061/dacksnack-rullar-in-i-julhelgen-vi-onskar-er-en-riktigt-god-jul resulted in 302 Found` |
+| Dacksnack | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Dacksnack_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.tidningendacksnack.se/nyheter/e/2061/dacksnack-rullar-in-i-julhelgen-vi-onskar-er-en-riktig...` |
+| DjMagDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/DjMagDotCom_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.djmag.com/news resulted in 301 Moved Permanently` |
+| DjMagDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/DjMagDotCom_1_pr.html) | ✔️ |
+| ElektroARGOS | [1 News and articles (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/akce/nabidka/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [1 News and articles (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_1_pr.html) | ✔️ |
+| ElektroARGOS | [2 Events (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_2_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/udalosti/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [2 Events (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_2_pr.html) | ✔️ |
+| ElektroARGOS | [3 Topics and Promos (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_3_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.argos.cz/pobocka-praha-hostivar/akce/temata/ resulted in 301 Moved Permanently` |
+| ElektroARGOS | [3 Topics and Promos (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ElektroARGOS_3_pr.html) | ✔️ |
+| Erowall | [1 By tag (current)](about:blank) | ❌ `Missing example or default value for parameter "tag"` |
+| Erowall | [1 By tag (pr)](about:blank) | ❌ `Missing example or default value for parameter "tag"` |
+| Erowall | [2 Latest (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_2_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.erowall.com/dat//page/1 resulted in 301 Moved Permanently` |
+| Erowall | [2 Latest (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_2_pr.html) | ✔️ |
+| Erowall | [3 Most viewed (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_3_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.erowall.com/views//page/1 resulted in 301 Moved Permanently` |
+| Erowall | [3 Most viewed (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_3_pr.html) | ✔️ |
+| Erowall | [4 Most downloaded (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_4_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.erowall.com/down//page/1 resulted in 301 Moved Permanently` |
+| Erowall | [4 Most downloaded (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Erowall_4_pr.html) | ✔️ |
+| GroupBundNaturschutz | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/GroupBundNaturschutz_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://altoetting.bund-naturschutz.de/aktuelles resulted in 301 Moved Permanently` |
+| GroupBundNaturschutz | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/GroupBundNaturschutz_1_pr.html) | ✔️ |
+| HarvardHealthBlog | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/HarvardHealthBlog_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.health.harvard.edu/blog resulted in 301 Moved Permanently` |
+| HarvardHealthBlog | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/HarvardHealthBlog_1_pr.html) | ✔️ |
+| LeagueOfLegendsNews | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/LeagueOfLegendsNews_1_current.html) | ❌ `Bridge returned error 307! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.leagueoflegends.com/en-us/news resulted in 307` |
+| LeagueOfLegendsNews | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/LeagueOfLegendsNews_1_pr.html) | ✔️ |
+| Mixology | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Mixology_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://mixology.eu resulted in 301 Moved Permanently` |
+| Mixology | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Mixology_1_pr.html) | ✔️ |
+| MozillaBugTracker | [1 Bug comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/MozillaBugTracker_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://bugzilla.mozilla.org/show_bug.cgi?id=121241&format=multiple resulted in 301 Moved Permanently` |
+| MozillaBugTracker | [1 Bug comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/MozillaBugTracker_1_pr.html) | ✔️ |
+| Releases3DS | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Releases3DS_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: http://3dsdb.com/xml.php resulted in 301 Moved Permanently` |
+| Releases3DS | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Releases3DS_1_pr.html) | ✔️ |
+| ReleasesSwitch | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ReleasesSwitch_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: http://nswdb.com/xml.php resulted in 301 Moved Permanently` |
+| ReleasesSwitch | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ReleasesSwitch_1_pr.html) | ✔️ |
+| SamMobileUpdate | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/SamMobileUpdate_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.sammobile.com/samsung/security/SM-S926B/EUX resulted in 403 Forbidden` |
+| SamMobileUpdate | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/SamMobileUpdate_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.sammobile.com/samsung/security/SM-S926B/EUX/ resulted in 403 Forbidden` |
+| ScarletComic | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ScarletComic_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.sandraandwoo.com/scarlet/feed resulted in 301 Moved Permanently` |
+| ScarletComic | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/ScarletComic_1_pr.html) | ✔️ |
+| SplCenter | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/SplCenter_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.splcenter.org/resources/stories resulted in 301 Moved Permanently` |
+| SplCenter | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/SplCenter_1_pr.html) | ✔️ |
+| Teefury | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Teefury_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.teefury.com resulted in 403 Forbidden` |
+| Teefury | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/Teefury_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://teefury.com resulted in 403 Forbidden` |
+| TestFakta | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/TestFakta_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.testfakta.se/sv resulted in 301 Moved Permanently` |
+| TestFakta | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/TestFakta_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
+| TheOatmeal | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/TheOatmeal_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: http://theoatmeal.com/blog/science_book_news?no_popup=1 resulted in 301 Moved Permanently` |
+| TheOatmeal | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5334/TheOatmeal_1_pr.html) | ✔️ |
+
+*last change: Wednesday 2026-12-23 13:58:14*
