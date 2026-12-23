@@ -33,8 +33,8 @@
 | CeskaTelevize | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/CeskaTelevize_1_pr.html) | ✔️ |
 | Codeberg | [1 Commits (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | Codeberg | [1 Commits (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
-| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_2_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3000 milliseconds with 11183 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3344` |
-| Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_2_pr.html) | ✔️ |
+| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_2_current.html) | ✔️ |
+| Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_2_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3345` |
 | Codeberg | [3 Issue Comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_3_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
 | Codeberg | [3 Issue Comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_3_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
 | Codeberg | [4 Pull Requests (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Codeberg_4_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/pulls resulted in 404 Not Found` |
@@ -54,7 +54,7 @@
 | Danbooru | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Danbooru_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
 | Danbooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Danbooru_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
 | DauphineLibere | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DauphineLibere_1_current.html) | ✔️ |
-| DauphineLibere | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DauphineLibere_1_pr.html) | ✔️ |
+| DauphineLibere | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DauphineLibere_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/rss` |
 | DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DeveloppezDotCom_1_current.html) | ✔️ |
 | DeveloppezDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DeveloppezDotCom_1_pr.html) | ✔️ |
 | DjMagDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/DjMagDotCom_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.djmag.com/news resulted in 301 Moved Permanently` |
@@ -129,7 +129,7 @@
 | Gogs | [3 Single issue (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Gogs_3_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/issues/100 resulted in 404 Not Found` |
 | Gogs | [4 Releases (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Gogs_4_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/releases/ resulted in 404 Not Found` |
 | Gogs | [4 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Gogs_4_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://notabug.org/PDModdingCommunity/PD-Loader/releases/ resulted in 404 Not Found` |
-| Golem | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Golem_1_current.html) | ❌ `HTTP status 503 Service Unavailable`<br>❌ `Type: HttpException`<br>❌ `Message: https://rss.golem.de/rss.php?feed=ATOM1.0 resulted in 503 Service Unavailable` |
+| Golem | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Golem_1_current.html) | ✔️ |
 | Golem | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Golem_1_pr.html) | ✔️ |
 | GovTrack | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/GovTrack_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.govtrack.us/posts/639/2026-12-22_thats-a-wrap-on-the-119th-congress resulted in 403 Forbidden` |
 | GovTrack | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/GovTrack_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.govtrack.us/posts/639/2026-12-22_thats-a-wrap-on-the-119th-congress resulted in 403 Forbidden` |
@@ -241,7 +241,7 @@
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | SleeperFantasyFootball | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/SleeperFantasyFootball_1_current.html) | ⚠️ `The feed has no items` |
 | SleeperFantasyFootball | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/SleeperFantasyFootball_1_pr.html) | ⚠️ `The feed has no items` |
-| TCBScans | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/TCBScans_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error SSL certificate problem: unable to get local issuer certificate: 60 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tcbscans.me/mangas/1/ace-novel-manga-adaptation` |
+| TCBScans | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/TCBScans_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error TLS connect error: error:10000438:SSL routines:OPENSSL_internal:TLSV1_ALERT_INTERNAL_ERROR: 35 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tcbscans.me/mangas/1/ace-novel-manga-adaptation` |
 | TCBScans | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/TCBScans_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error TLS connect error: error:10000438:SSL routines:OPENSSL_internal:TLSV1_ALERT_INTERNAL_ERROR: 35 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tcbscans.me/mangas/1/ace-novel-manga-adaptation` |
 | Telegram | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Telegram_1_current.html) | ✔️ |
 | Telegram | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Telegram_1_pr.html) | ✔️ |
@@ -296,4 +296,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Youtube_5_current.html) | ✔️ |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5333/Youtube_5_pr.html) | ✔️ |
 
-*last change: Wednesday 2026-12-23 06:59:29*
+*last change: Wednesday 2026-12-23 07:02:48*
