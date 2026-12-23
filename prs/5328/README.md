@@ -11,6 +11,18 @@
 | Castorus | [2 Get latest changes via ZIP code (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Castorus_2_pr.html) | ❌ `Bridge returned error 500! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to find activities!` |
 | Castorus | [3 Get latest changes via city name (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Castorus_3_current.html) | ❌ `Bridge returned error 500! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to find activities!` |
 | Castorus | [3 Get latest changes via city name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Castorus_3_pr.html) | ❌ `Bridge returned error 500! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to find activities!` |
+| Codeberg | [1 Commits (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
+| Codeberg | [1 Commits (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
+| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_2_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3380` |
+| Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_2_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3001 milliseconds with 29895 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3387` |
+| Codeberg | [3 Issue Comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_3_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/513` |
+| Codeberg | [3 Issue Comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_3_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
+| Codeberg | [4 Pull Requests (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_4_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/pulls resulted in 404 Not Found` |
+| Codeberg | [4 Pull Requests (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_4_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/pulls resulted in 404 Not Found` |
+| Codeberg | [5 Releases (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_5_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
+| Codeberg | [5 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_5_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
+| Codeberg | [6 Tags (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_6_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
+| Codeberg | [6 Tags (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Codeberg_6_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
 | CssSelector | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/CssSelector_1_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelector | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/CssSelector_1_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelectorComplex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/CssSelectorComplex_1_current.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
@@ -21,7 +33,7 @@
 | DevTo | [1 By tag (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_1_pr.html) | ✔️ |
 | DevTo | [2 By user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_2_current.html) | ✔️ |
 | DevTo | [2 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DevTo_2_pr.html) | ✔️ |
-| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_current.html) | ✔️ |
+| DeveloppezDotCom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1001 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.developpez.com/index/rss` |
 | DeveloppezDotCom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/DeveloppezDotCom_1_pr.html) | ✔️ |
 | FirefoxAddons | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/FirefoxAddons_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "innertext" on null` |
 | FirefoxAddons | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/FirefoxAddons_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "innertext" on null` |
@@ -61,6 +73,8 @@
 | InvidiousHTML | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/InvidiousHTML_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: iv.domain.tld` |
 | KernelBugTracker | [1 Bug comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/KernelBugTracker_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | KernelBugTracker | [1 Bug comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/KernelBugTracker_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
+| MoinMoin | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/MoinMoin_1_current.html) | ✔️ |
+| MoinMoin | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/MoinMoin_1_pr.html) | ✔️ |
 | MozillaBugTracker | [1 Bug comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/MozillaBugTracker_1_current.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://bugzilla.mozilla.org/show_bug.cgi?id=121241&format=multiple resulted in 301 Moved Permanently` |
 | MozillaBugTracker | [1 Bug comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/MozillaBugTracker_1_pr.html) | ❌ `Bridge returned error 301! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://bugzilla.mozilla.org/show_bug.cgi?id=121241&format=multiple resulted in 301 Moved Permanently` |
 | NHKWorldJapanShow | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/NHKWorldJapanShow_1_current.html) | ✔️ |
@@ -77,6 +91,8 @@
 | Ollama | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Ollama_1_pr.html) | ❌ `Bridge returned error 303! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://ollama.com/blog/ resulted in 303 See Other` |
 | Patreon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Patreon_1_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.patreon.com/user?u=13425451 resulted in 403 Forbidden` |
 | Patreon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Patreon_1_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.patreon.com/user?u=13425451 resulted in 403 Forbidden` |
+| Phoronix | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Phoronix_1_current.html) | ✔️ |
+| Phoronix | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Phoronix_1_pr.html) | ✔️ |
 | Pikabu | [1 По тегу (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Pikabu_1_current.html) | ✔️ |
 | Pikabu | [1 По тегу (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Pikabu_1_pr.html) | ✔️ |
 | Pikabu | [2 По сообществу (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Pikabu_2_current.html) | ✔️ |
@@ -97,8 +113,8 @@
 | Sitemap | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Sitemap_1_pr.html) | ❌ `Bridge returned error 404! (20810)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | Soundcloud | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Soundcloud_1_current.html) | ✔️ |
 | Soundcloud | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Soundcloud_1_pr.html) | ✔️ |
-| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_current.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to parse xml from https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000002488&amp;type=&amp;dateb=&amp;owner=exclude&amp;start=0&amp;count=40&amp;output=atom: Exception: Unable to parse xml: Specification mandates va...` |
-| StockFilings | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_pr.html) | ❌ `Bridge returned error 0! (20810)`<br>❌ `Type: Exception`<br>❌ `Message: Failed to parse xml from https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000002488&amp;type=&amp;dateb=&amp;owner=exclude&amp;start=0&amp;count=40&amp;output=atom: Exception: Unable to parse xml: Specification mandates va...` |
+| StockFilings | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_current.html) | ✔️ |
+| StockFilings | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/StockFilings_1_pr.html) | ✔️ |
 | SubstackProfile | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/SubstackProfile_1_current.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | SubstackProfile | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/SubstackProfile_1_pr.html) | ❌ `Bridge returned error 403! (20810)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | Telegram | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/Telegram_1_current.html) | ✔️ |
@@ -114,4 +130,4 @@
 | WorldOfTanks | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/WorldOfTanks_1_current.html) | ✔️ |
 | WorldOfTanks | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5328/WorldOfTanks_1_pr.html) | ✔️ |
 
-*last change: Wednesday 2026-12-23 06:39:43*
+*last change: Wednesday 2026-12-23 06:45:09*
