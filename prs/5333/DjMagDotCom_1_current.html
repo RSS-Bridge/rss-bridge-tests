@@ -51,7 +51,7 @@
     <div class="container">
 
         <h1 class="pagetitle">
-            <a href="https://www.djmag.com/news" target="_blank">DJMag.com News</a>
+            <a href="https://djmag.com/news" target="_blank">DJMag.com News</a>
         </h1>
 
         <div class="buttons">
@@ -86,154 +86,475 @@
                 <h2>
                     <a
                         class="itemtitle"
-                        href="http://localhost:3000/?action=display&amp;bridge=DjMagDotComBridge&amp;format=Html"
-                    >Bridge returned error 301! (20810)</a>
+                        href="https://djmag.com//news/adam-beyer-end-drumcode-radio-after-16-years"
+                    >Adam Beyer to end Drumcode Radio after 16 years</a>
                 </h2>
 
                 <div class="item-meta">
                                             <p>
-                            <time datetime="2026-12-23 07:06:32">
-                                2026-12-23 07:06:32                            </time>
+                            <time datetime="2026-12-23 13:44:00">
+                                2026-12-23 13:44:00                            </time>
                         </p>
                     
+                                            <p class="author">
+                            by: James Keith                        </p>
                                     </div>
 
                 <div class="item-content">
                     <!-- Intentionally not escaping for html context -->
-                    
-<div class="error">
-
-            
-        
-        
-        
-        
-        
-                    <p>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301">
-                    https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301                </a>
-            </p>
-        
-    
-    <h2>Details</h2>
-
-    <div style="margin-bottom: 15px">
-        <div class="error-type">
-            <strong>Type:</strong> HttpException        </div>
-
-        <div>
-            <strong>Code:</strong> 301        </div>
-
-        <div class="error-message">
-            <strong>Message:</strong> https://www.djmag.com/news resulted in 301 Moved Permanently        </div>
-
-        <div>
-            <strong>File:</strong> lib/http.php        </div>
-
-        <div>
-            <strong>Line:</strong> 34        </div>
-    </div>
-
-    <h2>Trace</h2>
-
-            <code>
-            #0 index.php(72): RssBridge-&gt;main()        </code>
-        <br>
-            <code>
-            #1 lib/RssBridge.php(36): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #2 lib/RssBridge.php(34): BasicAuthMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #3 middlewares/BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #4 lib/RssBridge.php(34): CacheMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #5 middlewares/CacheMiddleware.php(44): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #6 lib/RssBridge.php(34): ExceptionMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #7 middlewares/ExceptionMiddleware.php(15): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #8 lib/RssBridge.php(34): SecurityMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #9 middlewares/SecurityMiddleware.php(19): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #10 lib/RssBridge.php(34): MaintenanceMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #11 middlewares/MaintenanceMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #12 lib/RssBridge.php(34): TokenAuthenticationMiddleware-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #13 middlewares/TokenAuthenticationMiddleware.php(10): RssBridge-&gt;{closure}()        </code>
-        <br>
-            <code>
-            #14 lib/RssBridge.php(32): DisplayAction-&gt;__invoke()        </code>
-        <br>
-            <code>
-            #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
-        <br>
-            <code>
-            #16 actions/DisplayAction.php(90): DjMagDotComBridge-&gt;collectData()        </code>
-        <br>
-            <code>
-            #17 bridges/DjMagDotComBridge.php(88): getSimpleHTMLDOM()        </code>
-        <br>
-            <code>
-            #18 lib/contents.php(206): getContents()        </code>
-        <br>
-            <code>
-            #19 lib/contents.php(155): HttpException::fromResponse()        </code>
-        <br>
-            <code>
-            #20 lib/http.php(34)        </code>
-        <br>
-    
-    <br>
-
-    <h2>Context</h2>
-
-    <div>
-        <strong>Query:</strong> action=display&amp;bridge=DjMagDotComBridge&amp;format=Html    </div>
-
-    <div>
-        <strong>Version:</strong> 2026-12-19 (git.master.9fb05c0)    </div>
-
-    <div>
-        <strong>OS:</strong> Linux    </div>
-
-    <div>
-        <strong>PHP:</strong> 8.2.37    </div>
-
-    <br>
-
-    <a href="/">Go back</a>
-</div>
-
-
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+DJMag.com+News" title="Opens GitHub to search for similar issues">
-    <button>Find similar bugs</button>
-</a>
-
-<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=DJMag.com+News+failed+with%3A+https%3A%2F%2Fwww.djmag.com%2Fnews+resulted+in+301+Moved+Permanently&body=%60%60%60%0AHttpException%3A+https%3A%2F%2Fwww.djmag.com%2Fnews+resulted+in+301+Moved+Permanently+in+lib%2Fhttp.php+line+34%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+DjMagDotComBridge-%3EcollectData%28%29%0Abridges%2FDjMagDotComBridge.php%2888%29%3A+getSimpleHTMLDOM%28%29%0Alib%2Fcontents.php%28206%29%3A+getContents%28%29%0Alib%2Fcontents.php%28155%29%3A+HttpException%3A%3AfromResponse%28%29%0Alib%2Fhttp.php%2834%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DDjMagDotComBridge%26format%3DHtml%0AVersion%3A+2026-12-19+%28git.master.9fb05c0%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40skrollme&labels=Bridge-Broken&assignee=s" title="After clicking this button you can review the issue before submitting it">
-    <button>Create GitHub Issue</button>
-</a>
-
-<p class="maintainer">
-    skrollme</p>                </div>
+                    <h2>The long-running show will end with Episode 856</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/adam-beyer-via-ig.jpg.webp?itok=uVogL1GS 1x, /sites/default/files/styles/djm_25_800x450/public/2026-12/adam-beyer-via-ig.jpg.webp?itok=aeodrTsd 2x, /sites/default/files/styles/djm_25_1200x675/public/2026-12/adam-beyer-via-ig.jpg.webp?itok=EVcs_hMB 3x" alt="Adam Beyer to end Drumcode Radio after 16 years" /><p/><p>Adam Beyer has announced that his long-running Drumcode Radio show is to end after 16 years.<br />
+<br />
+The Swedish DJ and producer confirmed that episode 856 will be the show&#039;s last, bringing its current format to a close at the end of this year.<br />
+<br />
+Announcing the news on Instagram, Beyer said it was &ldquo;time for a change&rdquo;.<br />
+<br />
+&ldquo;It&rsquo;s been an incredible journey, and I&rsquo;m grateful to my team, the guys at The Radio Department and all the radio stations around the world that have broadcast the show every week over the years,&rdquo; he wrote.<br />
+<br />
+&ldquo;Since the first episode back in August 2010, Drumcode Radio has been pushing techno and underground electronic music to listeners across the globe on FM, satellite, online and DAB.<br />
+<br />
+&ldquo;There&rsquo;s something very special about being on tour somewhere in the world, sitting in the back of a taxi and suddenly hearing your own radio show. Moments like that have always filled me with pride.<br />
+<br />
+&ldquo;It&rsquo;s a testament to how global our community has become and how far the sound of techno has travelled.&rdquo;<br />
+<br />
+Beyer also paid tribute to the DJs and producers whose music and guest mixes have helped shape the show, encouraging listeners to continue exploring its archive of 856 episodes on SoundCloud, Mixcloud and YouTube. He also invited fans to share their favourite memories of Drumcode Radio in the comments.<br />
+<br />
+&ldquo;This isn&rsquo;t the end, just the beginning of a new chapter,&rdquo; he said. &ldquo;I&rsquo;m excited to share new ways of bringing our music to you in the new year.&rdquo;<br />
+<br />
+Read the full statement below.<br />
+<br />
+Beyer launched the weekly&amp;nbsp;show in 2010, and it has since aired 855 episodes featuring underground techno releases, exclusive mixes and live recordings. At its peak, Drumcode Radio reached 22 million listeners each week across 85 radio stations worldwide.<br />
+<br />
+Drumcode is currently in the midst of its 30th anniversary celebrations, which include last month&rsquo;s &lsquo;30 Years of Drumcode&rsquo; compilation, featuring tracks from Amelie Lens, Nicole Moudaber, Sam Paganini, Enrico Sangiuliano, Alan Fitzpatrick, and Beyer himself.<br />
+<br />
+This year unfortunately also saw the passing of Glasgow producer and Drumcode affiliate,&amp;nbsp;Harvey McKay.<br />
+<br />
+Last year, Adam Beyer released his first solo album in 20 years, &lsquo;Explorer Vol. 1&rsquo;. Revisit DJ Mag&rsquo;s latest interview with Beyer here.</p>                </div>
 
                 
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/tiny-portable-polyphonic-synth-inspired-polly-pocket-built-designer-love-hulten"
+                    >Tiny portable polyphonic synth inspired by Polly Pocket built by designer Love Hultén</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 13:20:00">
+                                2026-12-23 13:20:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: James Keith                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>The fold-out synth includes two ESP32-S3 boards and a mini figurine</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/lh-polly-pocket-synth.jpg.webp?itok=1PrVuh7t 1x" alt="Tiny portable polyphonic synth inspired by Polly Pocket built by designer Love Hult&eacute;n" /><p/><p>Swedish designer Love Hult&eacute;n has revealed a new portable polyphonic synthesiser inspired by Polly Pocket.<br />
+<br />
+The tiny synth is built into a fold-open capsule&amp;nbsp;similar to the beloved &rsquo;90s toys with a waveform display and two ESP32-S3 boards. It&amp;nbsp;even includes a miniature figurine.<br />
+<br />
+Sharing the creation on Instagram, the Swedish designer and artist wrote: &ldquo;I get stupid ideas... and sometimes they&rsquo;re so stupid I need to see them through, no matter the hours This is one of them! A tiny portable polyphonic synth inspired by the &rsquo;90s Polly Pocket by Bluebird Toys.&rdquo;<br />
+<br />
+Love Hult&eacute;n has become renowned for his bespoke creations and designs. Previous works include the Voxarray 61 modular synth, the custom carrier37 mod for the Korg Minilogue synth, and colourful Bivalvia boutique toy synths.<br />
+<br />
+This time last year, Love Hult&eacute;n published a limited run of hardback books cataloguing his creations from the last four years, including design sketches, final builds and personal notes and full-colour photography of their designs.<br />
+<br />
+Check out his latest portable polyphonic synth below, and explore his website here.<br />
+<br />
+Last year, London-based software engineer Alastair Roberts&amp;nbsp;designed and built a toddler-friendly, 3D-printed synthesiser for his daughter.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/its-incredibly-depressing-dom-dolla-speaks-out-rise-of-ai-music-beatport"
+                    >“It’s incredibly depressing”: Dom Dolla speaks out on the rise of AI music on Beatport</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 12:51:00">
+                                2026-12-23 12:51:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: James Keith                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>“So many people doing it for the wrong reasons,” he added. “Find the joy in making music.”</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/dom-dolla-via-ig.jpg.webp?itok=3poSnXPr 1x" alt="&ldquo;It&rsquo;s incredibly depressing&rdquo;: Dom Dolla speaks out on the rise of AI music on Beatport" /><p/><p>Dom Dolla has spoken out about the growing amount of AI-generated music on Beatport.<br />
+<br />
+In a post on X&amp;nbsp;over the weekend, the Australian DJ and producer described the situation as &ldquo;incredibly depressing&rdquo;.&amp;nbsp;The post quickly racked up tens of thousands of views and received mixed responses in the comments.<br />
+<br />
+&ldquo;The amount of AI music on Beatport is so incredibly depressing,&rdquo; Dolla wrote. &ldquo;Honestly leaves me feeling really sad and lost.<br />
+<br />
+&ldquo;So many people doing it for the wrong reasons. Find the joy in making music.&rdquo;<br />
+<br />
+In a reply to his original post, the artist added, &ldquo;PS. Let it be known I&rsquo;m not calling out Beatport, everyone I&rsquo;ve met who work there all despise AI music... and no doubt are always updating safeguards in place to try and prevent it. But like AI flooding various platforms, it&rsquo;s impossible to keep up. This is about the people and labels carelessly using it. FIND THE JOY IN CREATING.&rdquo;<br />
+<br />
+Some users agreed with Dolla in the comments, with one writing: &lsquo;tweaking one hi hat for an hour at 3am is the best part tho&rsquo;.&rdquo;<br />
+<br />
+Another user wrote: &ldquo;Ok since you enjoy the process, go back to vinyl, no more CDJs, also you better have a live drummer play all your drum parts. Oh and no more tuning vocals to pitch or using midi as that quantizes your performance which means you didn&rsquo;t play it.&rdquo;<br />
+<br />
+Another claimed that the use of AI was far more prolific than many realise. &ldquo;You might be shocked to learn that 90% of your touring DJ mates don&rsquo;t create anything anymore either and need a team of 20 people only to proclaim the release of &lsquo;their&rsquo; new track &mdash; what&rsquo;s the difference?&rdquo;,&amp;nbsp;they wrote.<br />
+<br />
+Dom Dolla isn&rsquo;t the only artist to express concern about the rise of AI in music-making. In September, Fred again.. took to Instagram Stories to share his thoughts.<br />
+<br />
+&ldquo;The process is the magic,&rdquo; he wrote. &ldquo;I think anyone who&rsquo;s been lucky enough to make music, or make anything, has been able to feel this in different ways since forever. I think this is maybe why I&#039;ve felt no pull whatsoever to even try it. I place so much of my identity in that process, and I haven&#039;t found that to be a negative place to put it.&rdquo;<br />
+<br />
+Either way, AI-generated music appears to be here to stay as Google announce Lyria 4, the latest version of its AI music-generation model. The new version includes editing tools that allow users to alter individual sections of a track, including its instruments and lyrics, without regenerating the entire song.<br />
+<br />
+In August, a study from SubmitHub found that almost 40% of music released in July was made with AI assistance.<br />
+<br />
+Find out where Dolla was voted in DJ Mag&rsquo;s Top 100 DJs 2026 poll here.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/native-instruments-confirms-data-incident-involving-customer-information"
+                    >Native Instruments confirms “data incident” involving customer information</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 12:30:00">
+                                2026-12-23 12:30:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: James Keith                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>In a statement, Native said that&nbsp;no log-in, payment or banking data has been compromised in the incident</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/native-instruments-logo.jpg.webp?itok=tw2nP8Xo 1x" alt="Native Instruments confirms &ldquo;data incident&rdquo; involving customer information" /><p/><p>Native Instruments has issued an update regarding a recent &ldquo;data incident&rdquo;.<br />
+<br />
+In a statement released on Friday (18th December), the&amp;nbsp;company &mdash; which is behind DJ software Traktor and production tools Maschine and Kontakt&amp;nbsp;&mdash; said the incident involved the unauthorised copying of a limited amount of customer account information.<br />
+<br />
+They identified the activity on 1st December after a technical access credential belonging to a related party was used to copy customer data from its systems.<br />
+<br />
+The statement said that although the credential had not been deactivated after the individual&rsquo;s access was withdrawn, it has since been revoked and removed. Native Instruments has also identified where the copied information is held and formally requested its deletion.<br />
+<br />
+&ldquo;We are reviewing how a technical credential remained active after the associated personal access was withdrawn,&rdquo; the statement reads, &ldquo;and we are changing our process so that it cannot happen again.&rdquo;<br />
+<br />
+Native Instruments went on to say that the copied information did not include &ldquo;detailed sensitive payment or banking information, passwords or account login credentials, or any special category data as defined in Article 9 GDPR.&rdquo;<br />
+<br />
+&ldquo;Native Instruments accounts weren&rsquo;t accessed,&rdquo; it continued. &ldquo;Customer products and licenses are unaffected. Subscriptions and billings are continuing as normal.&rdquo;<br />
+<br />
+Native Instruments said the information involved differs depending on the type of customer account, and that it is contacting those affected directly by email.<br />
+<br />
+The company has cautioned users to be wary of unexpected emails asking for payment information or any other data. Users are also advised to access their accounts directly through its official website rather than following links in messages.<br />
+<br />
+Read the full statement here.<br />
+<br />
+In March, Native Instruments&amp;nbsp;entered formal insolvency.&amp;nbsp;CEO Nick Williams said the company is currently in &ldquo;an active process to find new shareholders&rdquo; and that there has been &ldquo;strong interest from multiple parties with deep roots in audio and technology&rdquo;. This suggests the company could continue following an acquisition deal.<br />
+<br />
+In other news, October marked the announcement of Native&rsquo;s Massive XL, a two-oscillator, 10-mode design with semi-modular signal flow and added features like custom wavetables.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/glastonbury-festival-site-recreated-interactive-3d-map"
+                    >Glastonbury festival site recreated in interactive 3D map</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 12:01:00">
+                                2026-12-23 12:01:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: James Keith                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>The free-to-use 3D rendering allows users to explore the stages, campsite and landmarks of Worthy Farm</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/41-Glastofest23-AndrewAllcock-230625-%20Andrew%20Allcock.jpg.webp?itok=7Z5g1Xag 1x" alt="Glastonbury festival site recreated in interactive 3D map" /><p/><p>An interactive 3D rendering of the entire Glastonbury Festival site is now available to explore online.<br />
+<br />
+Built by Ben Sandison, a web developer based in Southampton, using official festival maps, photography and independent festival resource Glastopedia, the free-to-access&amp;nbsp;Glasto World gives users the chance to roam around a 3D version of the Worthy Farm site as it appeared in June 2025.<br />
+<br />
+Users can explore everything from the festival&rsquo;s iconic Pyramid Stage to its late-night electronic music areas, including Silver Hayes, Block9 and Shangri-La, alongside Arcadia&rsquo;s giant dragonfly installation and smaller venues across the site.&amp;nbsp;Individual bars, food traders and toilet facilities are also mapped. The project is independently run and is not affiliated with Glastonbury Festival or Glastopedia.<br />
+<br />
+Festivalgoers have been invited to help shape the project&rsquo;s development, with Sandison fielding suggestions on the eFestivals forum.<br />
+<br />
+The developer has yet to confirm whether future changes to the festival site will be reflected in the model, including the planned expansion of the South East Corner and the removal of its one-way queue system for the 2027 edition.<br />
+<br />
+You can explore Glasto World&amp;nbsp;here.<br />
+<br />
+In other Glastonbury news, the festival has begun unveiling the line-up for its 2027 return following a fallow year, with the first wave of acts now announced. Performers include Underworld, The xx, Massive Attack, Cher and Kraftwerk, who are set to make their debut appearance at Worthy Farm.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/watch-juan-atkins-celebration-of-life-ceremony-detroit-words-kevin-saunderson-dj-minx-more"
+                    >Watch Juan Atkins’ Celebration of Life ceremony in Detroit, with words from Kevin Saunderson, DJ Minx, more</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 16:45:00">
+                                2026-12-22 16:45:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Marissa Cetin                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>The Godfather of techno is remembered by family, friends and collaborators in the November tribute at The Lincoln Factory</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/Juan.png.webp?itok=xYYiId6j 1x" alt="Watch Juan Atkins&rsquo; Celebration of Life ceremony in Detroit, with words from Kevin Saunderson, DJ Minx, more" /><p/><p>Juan Atkins&#039; Metroplex Records has shared a recording of the recent Celebration of Life ceremony in honour of the late Detroit techno pioneer.<br />
+<br />
+The two-hour tribute to Atkins, who died in Mexico City at age 64 on 31st October, took place on 22nd November at The Lincoln Factory. Led by Museum of Detroit Electronic Music (MODEM) founder and the city&#039;s night ambassador Adriel Thornton, the celebration gave family, friends and collaborators of the &quot;Godfather&quot; of techno a platform to speak of Atkins&#039; great impact on broad cultural levels and intimate, personal ones.&amp;nbsp;<br />
+<br />
+&quot;Tributes to the techno &#039;Godfather&#039; rightly focused on his status as a genre pioneer, but he was much more than just that&quot;, Metroplex wrote on Instagram. &quot;Juan opened the door for so many, including ourselves. As we celebrate that incredible body of work, we remember him as more than just a symbolic figurehead, but as an artist for the ages.&quot;<br />
+<br />
+Kevin Saunderson, Eddie Fowlkes, DJ Minx, Moodymann, Carl Craig, Stacey Pullen and John Acquaviva were among the memorial ceremony speakers.<br />
+<br />
+Saunderson described Atkins as &quot;the original signal&quot; during his speech. &quot;He gave this music its name, its first blueprint: techno,&quot; he said. &quot;And like any signal, it didn&rsquo;t stay in one place. The frequency went out to all of us, and to so many others, and all around the world. People everywhere, dancing to the sound that started with a young man named Juan Atkins from Detroit, who saw something nobody could see. So tonight I wanna say thank you, Juan. Thank you for the music, for the vision and for showing the kid from Belleville how to finish what he started.&quot;<br />
+<br />
+Atkins&#039; daughter Milan Ariel Atkins also spoke after Thornton and closed the celebration with a performance of the Cybotron track &#039;Clear&#039;, which Metroplex will share at a future date; &quot;A beautiful reminder that the legacy he began lives on through her, carrying his passion, his music, and his love into the future&quot;, the label wrote.<br />
+<br />
+For more on Juan Atkins&#039; groundbreaking career, influence and legacy, read Joe Muggs&#039; retrospective tribute.<br />
+<br />
+Watch the celebration in honour of Juan Atkins in full below.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/watch-tomorrowland-thailand-sets-miss-monique-alok-lilly-palmer-more"
+                    >Watch Tomorrowland Thailand sets from Miss Monique, Alok, Lilly Palmer, more</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 16:03:00">
+                                2026-12-22 16:03:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Marissa Cetin                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>Relive the debut edition of Tomorrowland Thailand through nearly 30 DJ sets</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/tomorrowland-thailand-2026-festival-dj-sets-youtube-playlist-alok-miss-monique.jpeg.webp?itok=sZ3kGp9v 1x" alt="Watch Tomorrowland Thailand sets from Miss Monique, Alok, Lilly Palmer, more" /><p/><p>Nearly 30 sets from the first-ever Tomorrowland Thailand festival are available to stream.<br />
+<br />
+Performances by the likes of Miss Monique, Artbat, Lilly Palmer, Alok, Agents of Time, YOUNA, Steve Aoki, Meguru, Saint Ludo, BOTCASH and more, plus back-to-backs by Amber Broos &amp;amp; Space 92 and Kevin de Vries &amp;amp; MORTEN, have been shared to the Tomorrowland YouTube channel for festivalgoers to relive and fans worldwide to experience.&amp;nbsp;<br />
+<br />
+After years of rumours and planning processes, with the official confirmation at the beginning of 2026, the sold-out debut edition of Tomorrowland Thailand took place on 11th to 13th December in Thailand&rsquo;s Wisdom Valley. The line-up named Martin Garrix, Swedish House Mafia, Honey Gee, Lonskii, Dimitri Vegas &amp;amp; Like Mike, Lost Frequencies Yukio, Maysaa, Nervo,&amp;nbsp; 22Bullets, Sm1le, Nuttrix, Laidback Luke and more. Find a playlist of the top ten most-played tracks at the festival, led by the GTA VI single &#039;Flowers in a Hurricane&#039; by Justice, Tame Impala, SZA and King Gizzard &amp;amp; The Lizard Wizard, here.<br />
+<br />
+The Thailand Cabinet has given Tomorrowland permission to host festivals in the country for five consecutive years (including 2026), with dates for the 2027 Thai festival already announced for 10th through 12th December next year.&amp;nbsp;<br />
+<br />
+In the US, Tomorrowland recently announced its UNITY event with Insomniac will return to the Las Vegas Sphere for Super Bowl weekend in February 2027. There are also reports that Tomorrowland is exploring launching a new winter festival in the Colorado mountains.<br />
+<br />
+Up next, Tomorrowland&#039;s European Winter festival returns to the French Alps in March 2027 with Hannah Laing, Korolova, Miss Monique, Novah and more. In April, Tomorrowland heads to Itu, S&atilde;o Paulo for the Brasil edition featuring&amp;nbsp; FISHER, Timmy Trumpet, Sara Landry and Deer Jade, among others. The flagship Belgium festival has been confirmed for two July weekends next summer.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/new-pro-nightlife-licensing-policy-launched-london-mayor-sadiq-khan"
+                    >New pro-nightlife licensing policy launched by London Mayor Sadiq Khan&nbsp;</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 15:06:00">
+                                2026-12-22 15:06:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Marissa Cetin                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>The new Strategic Licensing Policy is the "biggest licensing reforms London has seen in a generation"</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/london-mayor-sadiq-khan-nightlife-policy-overhaul-strategic-project-launch.jpg.webp?itok=Hut-gEf8 1x" alt="New pro-nightlife licensing policy launched by London Mayor Sadiq Khan&amp;nbsp;" /><p/><p>The Mayor of London Sadiq Khan&#039;s new city-wide licensing policy aims to support nightlife and make regulations more consistent across the capital.&amp;nbsp;<br />
+<br />
+The licensing reforms, a progression of Mayor Khan&#039;s London Strategic Licensing Project, marks a major effort to reinforce London&#039;s stature as a global nightlife hub since his office gained increased governmental powers over nightlife and music venues last month. The Strategic Licensing Policy has independent and grassroots venues and businesses at heart, as &quot;navigating licensing in the capital is overly complex, lengthy and expensive, with smaller businesses hit hardest&quot;, according to the Mayor&#039;s office announcement.<br />
+<br />
+Described as the start of a &quot;new pro-jobs, pro-business and pro-growth chapter&quot; for London&#039;s nightlife economy, the Strategic Licensing Policy implores councils across the city to: allow businesses to have flexible opening and closing times; focus on independent and grassroots businesses, especially community-led, arts and LGBTQIA+ venues; protect historic and notable London nightlife destinations and areas; fairly judge business applications based on merit without &quot;blanket conditions or unnecessary requirements that add unjustified costs&quot; based on preconceptions; underlining the Agent of Change principle; among other shifts.&amp;nbsp;<br />
+<br />
+Priorities also include &quot;revitalising&quot; London&#039;s high streets, promoting outdoor dining, night markets, festivals and other events like cinema screenings and pop-ups, increasing alcohol-free and family-friendly options, streamlining licensing and permit processes. One point emphasises councils must make decisions about venues and events free from &quot;discriminatory assumptions about the type of entertainment, performers or audiences involved&quot;.&amp;nbsp;<br />
+<br />
+&quot;...For too long our pubs, music venues, theatres and restaurants have been held back by some councils and by a fragmented and outdated licensing system&quot;, Mayor Khan said in a press statement. &quot;Some councillors have too often prioritised the wishes of a minority of vested interests over the amazing venues which power London&rsquo;s economy.&quot;<br />
+<br />
+He continued: &quot;Our capital deserves a modern, forward-thinking approach that is fit for our global city. A licensing system that brings consistency, boosts jobs and growth, and meets the needs of Londoners and visitors to our capital. That&rsquo;s why, thanks to Government, I am proud to introduce the first-ever London-wide Strategic Licensing Policy as part of the biggest licensing reforms London has seen in a generation.&quot;<br />
+<br />
+&quot;Until now, whether a venue could open, extend its hours or try something new often depended on which side of a borough boundary it sat&quot;, Colour Factory founder Nathanael Williams said in a press statement. &quot;A London-wide policy bolsters operators&rsquo; appetite to invest, protects the places that matter to their communities, and recognises that nightlife is part of what makes this city work.&quot;<br />
+<br />
+The new policies come under two years after the London mayor&#039;s office formed the city&#039;s first Nightlife Taskforce in February 2025. Formed by experienced professionals with connections to fabric, Pxssy Palace, Corsica Studios, Broadwick Live, NTIA and Dialled In, the taskforce began 2026 with 20-plus proposals to &quot;protect, retain and grow London&#039;s nightlife&quot; that took the voices of 3,000 Londoners in account, all shaping Mayor Khan&#039;s February licensing overhaul proposal which became the Strategic Licensing Policy.&amp;nbsp;<br />
+<br />
+Find full details on the London Strategic Licensing Project via the Mayor of London website.&amp;nbsp;</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/kappa-futurfestival-2027-line-announced"
+                    >Kappa FuturFestival 2027 line-up announced</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-21 16:57:00">
+                                2026-12-21 16:57:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Christian Eede                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>Skrillex, Joy Orbison and&nbsp;Indira Paganotto are among the artists heading to Turin next summer</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/Kappa-FuturFestival.webp?itok=0kOkjdVG 1x" alt="Kappa FuturFestival 2027 line-up announced" /><p/><p>Kappa FuturFestival has revealed the first names on its 2027 line-up.<br />
+<br />
+Returning to Parco Dora in Turin from 2nd to 4th July, next year&rsquo;s festival will feature key sets from the likes of Skrillex, Joy Orbison, Charlotte de Witte, FISHER, Alok, Seth Troxler, Indira Paganotto and Steve Angello. Ben UFO, Pangaea and Pearson Sound are also scheduled to play a special set together marking 20 years of their&amp;nbsp;Hessle Audio label, while there will be live sets from Modeselektor, Maceo Plex, Vitalic, STOOR (Kangding Ray, Rrose and Speedy J), and Mathew Jonson &amp;amp; .VRIL.<br />
+<br />
+Next year&rsquo;s festival will also feature a plethora of b2b sets including&amp;nbsp;CHRIS STASSY &amp;amp; Mochakk,&amp;nbsp;Helena Hauff &amp;amp; Quest, Joe Claussell &amp;amp; Louie Vega, DJ Tennis &amp;amp; Tiga,&amp;nbsp;Dom Dolla &amp;amp; KI/KI,&amp;nbsp;Chris Lake &amp;amp; Solomun,&amp;nbsp;and Sasha &amp;amp; Young Marco. Check out the full first phase line-up below.<br />
+<br />
+More artists are set to be announced in the coming months. Tickets for Kappa FuturFestival 2027 are on sale here.<br />
+<br />
+Watch Solomun&rsquo;s set from Kappa FuturFestival 2026 here, and find out where it ranked in DJ Mag&rsquo;s Top 100 Festivals 2026 poll here.<br />
+<br />
+The brand also expanded beyond Italy for the first time in 2026 with the launch of&amp;nbsp;FuturFestival&amp;nbsp;Mexico in Monterrey. Performers at the debut satellite event included&amp;nbsp;Dennis Cruz b2b DJ Tennis, Dixon, Damian Lazarus, Vintage Culture, KI/KI, Lilly Palmer, and more.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/tresor-academy-host-first-uk-event-talks-workshops-and-mentorship-sessions-manchester"
+                    >Tresor Academy to host first UK event with talks, workshops and mentorship sessions in Manchester</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-21 16:43:00">
+                                2026-12-21 16:43:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Christian Eede                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>The three-day event will take place across the venues&nbsp;Hidden, Stage &amp; Radio, and renae</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/TresorAcademy-3.jpg.webp?itok=7yz1ffyR 1x" alt="Tresor Academy to host first UK event with talks, workshops and mentorship sessions in Manchester" /><p/><p>Tresor Academy is set to stage its first UK event in Manchester in 2027.<br />
+<br />
+Taking place across the venues&amp;nbsp;Hidden, Stage &amp;amp; Radio, and renae, the event will feature a programme of talks, workshops and mentorship sessions, running from 18th-20th February. It will be open to&amp;nbsp;aspiring club owners, promoters and cultural managers aged 18-35.<br />
+<br />
+Tresor&rsquo;s focus for the event will be on inspiring and supporting future cultural managers via roundtable discussions that will explore what it takes to establish and nurture a local independent music scene. Talks and workshops will also be opened to the wider public, with sessions framed to appeal to people working within the electronic music industry, whether they are DJs, producers, record label owners, promoters or venue operators.<br />
+<br />
+One panel discussion will explore the independent music and club scenes in Manchester and Berlin, while more focused Academy sessions will look at how to run a record label or music venue. Head of Tresor Records Thomas Hoffmann will be involved, as will representatives of local Manchester store Eastern Bloc Records. Tresor residents Kerrie and Mareena will oversee DJ and live performance workshops too.&amp;nbsp;<br />
+<br />
+Apply to take part in the Tresor Academy Manchester sessions here. The deadline for applications closes on 25th January.<br />
+<br />
+Get tickets to the Tresor Academy public sessions in Manchester here.<br />
+<br />
+Tresor Academy has been hosting workshops and mentorship sessions in Berlin for the past several years. In June, the organisation revealed plans to take its &lsquo;how to run a club&rsquo; mentorship programme to a global audience.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://djmag.com//news/listen-silva-bumpa-and-keplers-new-collaborative-single-test-us"
+                    >Listen to Silva Bumpa and Kepler’s new collaborative single, ‘Test Us’</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-21 16:34:00">
+                                2026-12-21 16:34:00                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Christian Eede                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    <h2>It's the latest release on Silva Bumpa’s Sterling label</h2><br><img src="https://djmag.com/sites/default/files/styles/djm_23_430x242/public/2026-12/Silva-Bumpa-Kepler.webp?itok=SGb1GFEW 1x" alt="Listen to Silva Bumpa and Kepler&rsquo;s new collaborative single, &lsquo;Test Us&rsquo;" /><p/><p>Silva Bumpa and Kepler have released a new collaborative single, titled &lsquo;Test Us&rsquo;.<br />
+<br />
+Built around shuffling drums and speed garage basslines, it arrives as the ninth release on Silva Bumpa&#039;s Sterling label. Already a fixture of the two artists&rsquo; DJ sets, it&rsquo;s also been receiving support from the likes of CHRIS STASSY and Enzo Siragusa.&amp;nbsp;<br />
+<br />
+Silva Bumpa and Kepler marked the release of the single over the weekend with a b2b set at Manchester club Soup. Silva Bumpa also headlined a Sterling takeover of The Warehouse Project&rsquo;s Concourse room on Friday (18th December), alongside&amp;nbsp;Reeshy, Renceau and special guest Dr Banana.<br />
+<br />
+Listen to &lsquo;Test Us&rsquo; below.<br />
+<br />
+Silva Bumpa was one of the big winners at DJ Mag&rsquo;s Best of British 2026 awards&amp;nbsp;last week, taking home the honours of Best Producer and Best Track, for &lsquo;On 2nite&rsquo;. Check out the full winners list here.</p>                </div>
+
+                
+                                    <div class="item-categories">
+                        <p>Categories:</p>
+                                                    <li class="category">NEWS</li>
+                                            </div>
                             </section>
         
     </div>
