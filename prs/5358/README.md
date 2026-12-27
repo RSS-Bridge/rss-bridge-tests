@@ -9,6 +9,8 @@
 | AO3 | [3 Work (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AO3_3_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://archiveofourown.org//works/18181853/navigate resulted in 403 Forbidden` |
 | AlbionOnline | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AlbionOnline_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://albiononline.com/en/changelog/1/5 resulted in 403 Forbidden` |
 | AlbionOnline | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AlbionOnline_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://albiononline.com/en/changelog/1/5 resulted in 403 Forbidden` |
+| AllocineFR | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AllocineFR_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
+| AllocineFR | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AllocineFR_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | AppleAppStore | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AppleAppStore_1_current.html) | ✔️ |
 | AppleAppStore | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AppleAppStore_1_pr.html) | ✔️ |
 | AppleMusic | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/AppleMusic_1_current.html) | ✔️ |
@@ -51,8 +53,8 @@
 | CentreFrance | [1 Local news (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CentreFrance_1_pr.html) | ✔️ |
 | Codeberg | [1 Commits (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
 | Codeberg | [1 Commits (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Error`<br>❌ `Message: Call to a member function find() on null` |
-| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_2_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3005 milliseconds with 28081 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3400` |
-| Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_2_pr.html) | ✔️ |
+| Codeberg | [2 Issues (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_2_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3000 milliseconds with 11133 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3392` |
+| Codeberg | [2 Issues (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_2_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/issues/3381` |
 | Codeberg | [3 Issue Comments (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_3_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
 | Codeberg | [3 Issue Comments (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_3_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Attempt to read property "plaintext" on null` |
 | Codeberg | [4 Pull Requests (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_4_current.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/pulls resulted in 404 Not Found` |
@@ -60,23 +62,27 @@
 | Codeberg | [5 Releases (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_5_current.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
 | Codeberg | [5 Releases (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_5_pr.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://codeberg.org/Codeberg/Community/releases resulted in 404 Not Found` |
 | Codeberg | [6 Tags (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_6_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
-| Codeberg | [6 Tags (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_6_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3001 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://codeberg.org/Codeberg/Community/tags` |
+| Codeberg | [6 Tags (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Codeberg_6_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Found zero tags` |
 | Comick | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Comick_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: api.comick.fun` |
 | Comick | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Comick_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: api.comick.fun` |
 | ComicsKingdom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ComicsKingdom_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://wp.comicskingdom.com/wp-json/wp/v2/ck_comic?ck_feature=mutts&per_page=10&date_inclusive=true&order=desc&page=1&_embed=true resulted in 403 Forbidden` |
 | ComicsKingdom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ComicsKingdom_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://wp.comicskingdom.com/wp-json/wp/v2/ck_comic?ck_feature=mutts&per_page=10&date_inclusive=true&order=desc&page=1&_embed=true resulted in 403 Forbidden` |
+| CommonDreams | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CommonDreams_1_current.html) | ❌ `Bridge returned error 301! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.commondreams.org/rss.xml resulted in 301 Moved Permanently` |
+| CommonDreams | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CommonDreams_1_pr.html) | ❌ `Bridge returned error 301! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: http://www.commondreams.org/rss.xml resulted in 301 Moved Permanently` |
 | Craigslist | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Craigslist_1_current.html) | ✔️ |
 | Craigslist | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Craigslist_1_pr.html) | ✔️ |
 | Cubari | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Cubari_1_current.html) | ✔️ |
 | Cubari | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Cubari_1_pr.html) | ✔️ |
-| CubariProxy | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CubariProxy_1_current.html) | ✔️ |
-| CubariProxy | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CubariProxy_1_pr.html) | ✔️ |
+| CubariProxy | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CubariProxy_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: foreach() argument must be of type arrayobject, string given` |
+| CubariProxy | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/CubariProxy_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: foreach() argument must be of type arrayobject, string given` |
 | Dailymotion | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_1_current.html) | ✔️ |
 | Dailymotion | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_1_pr.html) | ✔️ |
 | Dailymotion | [2 By playlist id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_2_current.html) | ✔️ |
 | Dailymotion | [2 By playlist id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_2_pr.html) | ✔️ |
 | Dailymotion | [3 From search results (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_3_current.html) | ✔️ |
 | Dailymotion | [3 From search results (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Dailymotion_3_pr.html) | ✔️ |
+| Danbooru | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Danbooru_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
+| Danbooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Danbooru_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://danbooru.donmai.us/posts?&page=1&tags= resulted in 403 Forbidden` |
 | Derpibooru | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Derpibooru_1_current.html) | ✔️ |
 | Derpibooru | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Derpibooru_1_pr.html) | ✔️ |
 | Desoutter | [1 News & Events (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Desoutter_1_current.html) | ❌ `Bridge returned error 307! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.desouttertools.com/about-desoutter/news-events resulted in 307` |
@@ -189,10 +195,14 @@
 | GooglePlayStore | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/GooglePlayStore_1_pr.html) | ✔️ |
 | HarvardHealthBlog | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/HarvardHealthBlog_1_current.html) | ✔️ |
 | HarvardHealthBlog | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/HarvardHealthBlog_1_pr.html) | ✔️ |
+| Heise | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Heise_1_current.html) | ✔️ |
+| Heise | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Heise_1_pr.html) | ✔️ |
 | HumbleBundle | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/HumbleBundle_1_current.html) | ✔️ |
 | HumbleBundle | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/HumbleBundle_1_pr.html) | ✔️ |
 | IKWYD | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/IKWYD_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://iknowwhatyoudownload.com/en/peer/?ip=8.8.8.8 resulted in 403 Forbidden` |
 | IKWYD | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/IKWYD_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://iknowwhatyoudownload.com/en/peer/?ip=8.8.8.8 resulted in 403 Forbidden` |
+| IPB | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/IPB_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
+| IPB | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/IPB_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://invisioncommunity.com/forums/forum/499-feedback-and-ideas resulted in 403 Forbidden` |
 | Idealo | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Idealo_1_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.idealo.de/preisvergleich/OffersOfProduct/202007367_-s7-pro-ultra-roborock.html resulted in 301 Moved Permanently` |
 | Idealo | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Idealo_1_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.idealo.de/preisvergleich/OffersOfProduct/202007367_-s7-pro-ultra-roborock.html resulted in 301 Moved Permanently` |
 | Imgsed | [1 Username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Imgsed_1_current.html) | ❌ `Bridge returned error 400! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Unable to find user aesoprockwins` |
@@ -207,6 +217,8 @@
 | Instagram | [3 Location (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Instagram_3_pr.html) | ⚠️ `The feed has no items` |
 | InternetArchive | [1 Account (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/InternetArchive_1_current.html) | ⚠️ `The feed has no items` |
 | InternetArchive | [1 Account (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/InternetArchive_1_pr.html) | ⚠️ `The feed has no items` |
+| InvidiousHTML | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/InvidiousHTML_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: iv.domain.tld` |
+| InvidiousHTML | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/InvidiousHTML_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: iv.domain.tld` |
 | Itaku | [1 Image Search (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Itaku_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Uninitialized string offset 0` |
 | Itaku | [1 Image Search (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Itaku_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Uninitialized string offset 0` |
 | Itaku | [2 Post Search (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Itaku_2_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Uninitialized string offset 0` |
@@ -227,8 +239,8 @@
 | MangaDex | [1 Title Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/MangaDex_1_pr.html) | ✔️ |
 | MangaDex | [2 Search Chapters (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/MangaDex_2_current.html) | ✔️ |
 | MangaDex | [2 Search Chapters (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/MangaDex_2_pr.html) | ✔️ |
-| Mastodon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Mastodon_1_current.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1002 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://framapiaf.org/.well-known/webfinger?resource=acct:sebsauvage@framapiaf.org` |
-| Mastodon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Mastodon_1_pr.html) | ✔️ |
+| Mastodon | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Mastodon_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1002 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://framapiaf.org/.well-known/webfinger?resource=acct:sebsauvage@framapiaf.org` |
+| Mastodon | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Mastodon_1_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection timed out after 1002 milliseconds: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://framapiaf.org/.well-known/webfinger?resource=acct:sebsauvage@framapiaf.org` |
 | Minecraft | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Minecraft_1_current.html) | ✔️ |
 | Minecraft | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Minecraft_1_pr.html) | ✔️ |
 | MoinMoin | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/MoinMoin_1_current.html) | ✔️ |
@@ -239,6 +251,10 @@
 | NHKWorldJapanShow | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NHKWorldJapanShow_1_pr.html) | ✔️ |
 | NationalGeographic | [1 By Topic (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NationalGeographic_1_current.html) | ✔️ |
 | NationalGeographic | [1 By Topic (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NationalGeographic_1_pr.html) | ✔️ |
+| NineGag | [1 Popular (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NineGag_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key "vp9Url"` |
+| NineGag | [1 Popular (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NineGag_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key "vp9Url"` |
+| NineGag | [2 Sections (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NineGag_2_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key "nextCursor"` |
+| NineGag | [2 Sections (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NineGag_2_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key "nextCursor"` |
 | NovayaGazetaEurope | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NovayaGazetaEurope_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://novayagazeta.eu/api/v1/get/main resulted in 403 Forbidden` |
 | NovayaGazetaEurope | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/NovayaGazetaEurope_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://novayagazeta.eu/api/v1/get/main resulted in 403 Forbidden` |
 | OpenCVE | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "login"`<br>❌ `Missing example or default value for parameter "password"` |
@@ -281,8 +297,8 @@
 | Rule34paheal | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rule34paheal_1_pr.html) | ✔️ |
 | Rutube | [1 По каналу (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_1_current.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find reduxState` |
 | Rutube | [1 По каналу (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_1_pr.html) | ✔️ |
-| Rutube | [2 По плейлисту (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_2_current.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find reduxState` |
-| Rutube | [2 По плейлисту (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_2_pr.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find reduxState` |
+| Rutube | [2 По плейлисту (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_2_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$getPlaylistVideos(83641)` |
+| Rutube | [2 По плейлисту (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_2_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined property: stdClass::$getPlaylistVideos(83641)` |
 | Rutube | [3 По результатам поиска (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_3_current.html) | ✔️ |
 | Rutube | [3 По результатам поиска (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Rutube_3_pr.html) | ✔️ |
 | Safebooru | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
@@ -293,6 +309,8 @@
 | ScribbleHub | [2 List (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ScribbleHub_2_pr.html) | ❌ `HTTP status 500 Internal Server Error`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.scribblehub.com/series-finder/?sf=1&gi=6&tgi=1088&sort=dateadded resulted in 403 Forbidden` |
 | ScribbleHub | [3 Series (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ScribbleHub_3_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://scribblehub.com/series/965299/a resulted in 403 Forbidden` |
 | ScribbleHub | [3 Series (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ScribbleHub_3_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://scribblehub.com/series/965299/a resulted in 403 Forbidden` |
+| Shadertoy | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Shadertoy_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.shadertoy.com/playlist/week resulted in 403 Forbidden` |
+| Shadertoy | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Shadertoy_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://www.shadertoy.com/playlist/week resulted in 403 Forbidden` |
 | Shanaproject | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Shanaproject_1_current.html) | ❌ `Bridge returned error 301! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.shanaproject.com/seasons resulted in 301 Moved Permanently` |
 | Shanaproject | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Shanaproject_1_pr.html) | ❌ `Bridge returned error 301! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.shanaproject.com/seasons resulted in 301 Moved Permanently` |
 | Shimmie2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Shimmie2_1_current.html) | ✔️ |
@@ -321,6 +339,8 @@
 | SubstackProfile | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/SubstackProfile_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://substack.com/ resulted in 403 Forbidden` |
 | Tapas | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "title"` |
 | Tapas | [1 *untitled* (pr)](about:blank) | ❌ `Missing example or default value for parameter "title"` |
+| Tarnkappe | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Tarnkappe_1_current.html) | ✔️ |
+| Tarnkappe | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Tarnkappe_1_pr.html) | ✔️ |
 | Tbib | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
 | Tbib | [1 *untitled* (pr)](about:blank) | ❌ `Missing example or default value for parameter "api_key"`<br>❌ `Missing example or default value for parameter "user_id"` |
 | Telegram | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Telegram_1_current.html) | ✔️ |
@@ -332,7 +352,7 @@
 | ThePirateBay | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ThePirateBay_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 | ThePirateBay | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ThePirateBay_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: CloudFlareException`<br>❌ `Message: https://apibay.org/q.php?q=simpsons resulted in 403 Forbidden` |
 | Threads | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Threads_1_current.html) | ✔️ |
-| Threads | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Threads_1_pr.html) | ✔️ |
+| Threads | [1 By username (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Threads_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 164290 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.threads.com/@zuck/post/DhD-7YKEjlC` |
 | TikTok | [1 By user (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/TikTok_1_current.html) | ✔️ |
 | TikTok | [1 By user (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/TikTok_1_pr.html) | ✔️ |
 | Trakt | [1 *untitled* (current)](about:blank) | ❌ `Missing example or default value for parameter "username"` |
@@ -359,12 +379,12 @@
 | TwitterV2 | [3 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/TwitterV2_3_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | UberNewsroom | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/UberNewsroom_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: newsroomapi.uber.com` |
 | UberNewsroom | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/UberNewsroom_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not resolve host: newsroomapi.uber.com` |
-| Unogs | [1 Global (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_1_current.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&limit=30 resulted in 500 Internal Server Error` |
-| Unogs | [1 Global (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3003 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&limit=30` |
+| Unogs | [1 Global (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&limit=30` |
+| Unogs | [1 Global (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&limit=30` |
 | Unogs | [2 Country (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_2_current.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30 resulted in 500 Internal Server Error` |
-| Unogs | [2 Country (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_2_pr.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30 resulted in 500 Internal Server Error` |
-| Vixen | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vixen_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key 2` |
-| Vixen | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vixen_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Undefined array key 2` |
+| Unogs | [2 Country (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Unogs_2_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Operation timed out after 3002 milliseconds with 0 bytes received: 28 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://unogs.com/api/search?query=new+last+7+days&countrylist=21&limit=30` |
+| Vixen | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vixen_1_current.html) | ❌ `Bridge returned error 302! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.Blacked.com/videos resulted in 302 Found` |
+| Vixen | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vixen_1_pr.html) | ❌ `Bridge returned error 302! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.Blacked.com/videos resulted in 302 Found` |
 | Vk | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vk_1_current.html) | ⚠️ `The feed has no items` |
 | Vk | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vk_1_pr.html) | ⚠️ `The feed has no items` |
 | Vk2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Vk2_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: access_token` |
@@ -391,9 +411,11 @@
 | Youtube | [3 By custom name (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_3_pr.html) | ✔️ |
 | Youtube | [4 By playlist Id (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_4_current.html) | ✔️ |
 | Youtube | [4 By playlist Id (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_4_pr.html) | ✔️ |
-| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_5_current.html) | ✔️ |
+| Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_5_current.html) | ❌ `Bridge returned error 303! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.youtube.com/watch?v=dw_arYJN0VQ resulted in 303 See Other` |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Youtube_5_pr.html) | ✔️ |
-| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme resulted in 403 Forbidden` |
-| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme resulted in 403 Forbidden` |
+| ZDFMediathek | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ZDFMediathek_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
+| ZDFMediathek | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/ZDFMediathek_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ErrorException`<br>❌ `Message: Trying to access array offset on value of type null` |
+| Zeit | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Zeit_1_current.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen resulted in 403 Forbidden` |
+| Zeit | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5358/Zeit_1_pr.html) | ❌ `Bridge returned error 403! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://www.zeit.de/news/2026-12/27/bluttat-in-florida-drei-kinder-und-eine-frau-erstochen resulted in 403 Forbidden` |
 
-*last change: Sunday 2026-12-27 00:29:42*
+*last change: Sunday 2026-12-27 00:41:25*

@@ -1,30 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><base href="https://rss-bridge.org/bridge01/" target="_blank">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
     <meta name="description" content="RSS-Bridge" />
-    <title>RSS-Bridge</title>
+    <title>@sebsauvage@framapiaf.org</title>
     <link href="static/style.css?2023-03-24" rel="stylesheet">
     <link rel="icon" type="image/png" href="static/favicon.png">
 
-    <script src="static/rss-bridge.js"></script>
+    
+        <link
+            href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
 </head>
 
 <body>
     <div class="container">
-        <header>
-            <a href="./">
-                <img width="400" src="static/logo_600px.png">
-            </a>
-        </header>
 
-                    <div class="alert-error">
-                System environment: dev            </div>
-                    <div class="alert-info">
-                Cache type: array            </div>
-        
-        <div class="error">
+        <h1 class="pagetitle">
+            <a href="https://framapiaf.org/users/sebsauvage" target="_blank">@sebsauvage@framapiaf.org</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-MastodonBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="http://localhost:3000/?action=display&amp;bridge=MastodonBridge&amp;canusername=%40sebsauvage%40framapiaf.org&amp;signaturetype=noquery&amp;format=Html"
+                    >Bridge returned error 0! (20814)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-27 00:43:30">
+                                2026-12-27 00:43:30                            </time>
+                        </p>
+                    
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+<div class="error">
 
             
         
@@ -111,10 +188,10 @@
             #15 actions/DisplayAction.php(55): DisplayAction-&gt;createResponse()        </code>
         <br>
             <code>
-            #16 actions/DisplayAction.php(139): BridgeAbstract-&gt;getFeed()        </code>
+            #16 actions/DisplayAction.php(90): MastodonBridge-&gt;collectData()        </code>
         <br>
             <code>
-            #17 lib/BridgeAbstract.php(62): MastodonBridge-&gt;getURI()        </code>
+            #17 bridges/MastodonBridge.php(76): MastodonBridge-&gt;getURI()        </code>
         <br>
             <code>
             #18 bridges/MastodonBridge.php(259): getContents()        </code>
@@ -147,7 +224,21 @@
     <a href="/">Go back</a>
 </div>
 
-    </div>
-</body>
-</html>
 
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues?q=is%3Aissue+is%3Aopen+%40sebsauvage%40framapiaf.org" title="Opens GitHub to search for similar issues">
+    <button>Find similar bugs</button>
+</a>
+
+<a href="https://github.com/RSS-Bridge/rss-bridge/issues/new?title=%40sebsauvage%40framapiaf.org+failed+with%3A+cURL+error+Connection+timed+out+after+1002+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fframapiaf.org%2F.well-known%2Fwebfinger%3Fresource%3Dacct%3Asebsauvage%40framapiaf.org&body=%60%60%60%0AHttpException%3A+cURL+error+Connection+timed+out+after+1002+milliseconds%3A+28+%28https%3A%2F%2Fcurl.haxx.se%2Flibcurl%2Fc%2Flibcurl-errors.html%29+for+https%3A%2F%2Fframapiaf.org%2F.well-known%2Fwebfinger%3Fresource%3Dacct%3Asebsauvage%40framapiaf.org+in+lib%2Fhttp.php+line+192%0A%0Aindex.php%2872%29%3A+RssBridge-%3Emain%28%29%0Alib%2FRssBridge.php%2836%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+BasicAuthMiddleware-%3E__invoke%28%29%0Amiddlewares%2FBasicAuthMiddleware.php%2813%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+CacheMiddleware-%3E__invoke%28%29%0Amiddlewares%2FCacheMiddleware.php%2844%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+ExceptionMiddleware-%3E__invoke%28%29%0Amiddlewares%2FExceptionMiddleware.php%2815%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+SecurityMiddleware-%3E__invoke%28%29%0Amiddlewares%2FSecurityMiddleware.php%2819%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+MaintenanceMiddleware-%3E__invoke%28%29%0Amiddlewares%2FMaintenanceMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2834%29%3A+TokenAuthenticationMiddleware-%3E__invoke%28%29%0Amiddlewares%2FTokenAuthenticationMiddleware.php%2810%29%3A+RssBridge-%3E%7Bclosure%7D%28%29%0Alib%2FRssBridge.php%2832%29%3A+DisplayAction-%3E__invoke%28%29%0Aactions%2FDisplayAction.php%2855%29%3A+DisplayAction-%3EcreateResponse%28%29%0Aactions%2FDisplayAction.php%2890%29%3A+MastodonBridge-%3EcollectData%28%29%0Abridges%2FMastodonBridge.php%2876%29%3A+MastodonBridge-%3EgetURI%28%29%0Abridges%2FMastodonBridge.php%28259%29%3A+getContents%28%29%0Alib%2Fcontents.php%28135%29%3A+CurlHttpClient-%3Erequest%28%29%0Alib%2Fhttp.php%28192%29%0A%0AQuery+string%3A+action%3Ddisplay%26bridge%3DMastodonBridge%26canusername%3D%2540sebsauvage%2540framapiaf.org%26signaturetype%3Dnoquery%26format%3DHtml%0AVersion%3A+2026-12-19+%28git.master.2942844%29%0AOs%3A+Linux%0APHP+version%3A+8.2.37%0A%60%60%60%0AMaintainer%3A+%40Austin+Huang&labels=Bridge-Broken&assignee=A" title="After clicking this button you can review the issue before submitting it">
+    <button>Create GitHub Issue</button>
+</a>
+
+<p class="maintainer">
+    Austin Huang</p>                </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
