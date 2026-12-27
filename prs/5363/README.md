@@ -21,8 +21,8 @@
 | CssSelector | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/CssSelector_1_pr.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelectorComplex | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/CssSelectorComplex_1_current.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
 | CssSelectorComplex | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/CssSelectorComplex_1_pr.html) | ❌ `Bridge returned error 404! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: https://example.com/blog/ resulted in 404 Not Found` |
-| DauphineLibere | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DauphineLibere_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/faits-divers-justice/2026/12/27/disparu-des-bauges-les-regles-de-securite-sont-les-memes-quelle-que-soit-l-altitude` |
-| DauphineLibere | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DauphineLibere_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/faits-divers-justice/2026/12/27/affaire-jacques-delfosse-ce-dromois-demande-au-pape-de-renoncer-a-nommer-cardinal-l...` |
+| DauphineLibere | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DauphineLibere_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: HttpException`<br>❌ `Message: cURL error Connection closed abruptly: 56 (https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://www.ledauphine.com/faits-divers-justice/2026/12/27/incendie-de-crans-montana-un-an-apres-les-patients-viennent-encore-tous-les-trois-m...` |
+| DauphineLibere | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DauphineLibere_1_pr.html) | ✔️ |
 | DeutscherAeroClub | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DeutscherAeroClub_1_current.html) | ✔️ |
 | DeutscherAeroClub | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/DeutscherAeroClub_1_pr.html) | ✔️ |
 | Dribbble | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Dribbble_1_current.html) | ⚠️ `The feed has no items` |
@@ -107,6 +107,8 @@
 | TwitterV2 | [3 By list ID (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/TwitterV2_3_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: twitterv2apitoken` |
 | UnraidCommunityApplications | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/UnraidCommunityApplications_1_current.html) | ❌ `HTTP status 500 Internal Server Error` |
 | UnraidCommunityApplications | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/UnraidCommunityApplications_1_pr.html) | ❌ `HTTP status 500 Internal Server Error` |
+| Vk | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Vk_1_current.html) | ⚠️ `The feed has no items` |
+| Vk | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Vk_1_pr.html) | ⚠️ `The feed has no items` |
 | Vk2 | [1 *untitled* (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Vk2_1_current.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: access_token` |
 | Vk2 | [1 *untitled* (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Vk2_1_pr.html) | ❌ `Bridge returned error 0! (20814)`<br>❌ `Type: ClientException`<br>❌ `Message: Missing configuration option: access_token` |
 | Youtube | [1 By username (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Youtube_1_current.html) | ✔️ |
@@ -120,4 +122,4 @@
 | Youtube | [5 Search result (current)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Youtube_5_current.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find videoSecondaryInfoRenderer. Error at: PLZDoPriFTIYM` |
 | Youtube | [5 Search result (pr)](https://RSS-Bridge.github.io/rss-bridge-tests/prs/5363/Youtube_5_pr.html) | ❌ `Bridge returned error 500! (20814)`<br>❌ `Type: Exception`<br>❌ `Message: Could not find videoSecondaryInfoRenderer. Error at: PLZDoPriFTIYM` |
 
-*last change: Sunday 2026-12-27 11:24:13*
+*last change: Sunday 2026-12-27 11:25:56*
