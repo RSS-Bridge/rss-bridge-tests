@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://rss-bridge.org/bridge01/" target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/ >
+    <meta name="description" content="RSS-Bridge" />
+    <title>Project discussions: github.com/vercel/next.js</title>
+    <link href="static/style.css?2023-03-24" rel="stylesheet">
+    <link rel="icon" type="image/png" href="static/favicon.png">
+
+    
+        <link
+            href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Atom"
+            title="Atom"
+            rel="alternate"
+            type="application/atom+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Json"
+            title="Json"
+            rel="alternate"
+            type="application/json"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Mrss"
+            title="Mrss"
+            rel="alternate"
+            type="application/rss+xml"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Plaintext"
+            title="Plaintext"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+        <link
+            href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Sfeed"
+            title="Sfeed"
+            rel="alternate"
+            type="text/plain"
+        >
+	
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="pagetitle">
+            <a href="https://github.com/vercel/next.js/discussions" target="_blank">Project discussions: github.com/vercel/next.js</a>
+        </h1>
+
+        <div class="buttons">
+            <a href="./#bridge-GithubDiscussionBridge">
+                <button class="backbutton">← back to rss-bridge</button>
+            </a>
+
+                            <a href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Atom">
+                    <button class="rss-feed">
+                        Atom                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Json">
+                    <button class="rss-feed">
+                        Json                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Mrss">
+                    <button class="rss-feed">
+                        Mrss                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Plaintext">
+                    <button class="rss-feed">
+                        Plaintext                    </button>
+                </a>
+                            <a href="?action=display&amp;bridge=GithubDiscussionBridge&amp;context=Project+Discussions&amp;u=vercel&amp;p=next.js&amp;format=Sfeed">
+                    <button class="rss-feed">
+                        Sfeed                    </button>
+                </a>
+            
+                    </div>
+
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/104000"
+                    >shipcard, checks your link previews before you deploy</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 17:56:54">
+                                2026-12-29 17:56:54                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: otterolie                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">I shared my own app with a friend on WhatsApp and the preview was broken, so I made a tool that checks it before you deploy.</p>
+<p dir="auto">Run it after <code class="notranslate">next build</code>:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx @otterolie/shipcard"><pre class="notranslate">npx @otterolie/shipcard</pre></div>
+<p dir="auto">It reads the prerendered HTML in <code class="notranslate">.next/server/app</code> (or <code class="notranslate">out/</code> if you export), checks the Open Graph and Twitter tags and the real image file, and tells you which source file to fix instead of pointing at the built HTML. For pages that render on request, start the app and give it the address instead:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx @otterolie/shipcard http://localhost:3000"><pre class="notranslate">npx @otterolie/shipcard http://localhost:3000</pre></div>
+<p dir="auto">Free, MIT, no account: <a href="https://github.com/otterolie/shipcard">https://github.com/otterolie/shipcard</a></p>
+<p dir="auto">I'd like to know where it gets Next.js wrong, so if it says something stupid about your site please tell me.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103996"
+                    >Qs</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 13:25:44">
+                                2026-12-29 13:25:44                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: qse502                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">Qs</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103994"
+                    >Vercel AI SDK usage tracking in Next.js with PostgreSQL — one model call across duplicate requests</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 10:35:10">
+                                2026-12-29 10:35:10                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: NexusFox88                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">If you deduplicate token counts only after streaming finishes, your dashboard can show one request while your provider charges for two.</p>
+<p dir="auto">I maintain FlashBoard. My project includes <a href="https://github.com/NexusFox88/nextjs-ai-usage-dashboard#local-inference">this open-source Next.js example</a> to test what happens when two deliveries race, the stream ends without usage, or a user changes workspaces. I used AI assistance for implementation, testing and writing.</p>
+<h3 dir="auto">Reserve before calling the model</h3>
+<p dir="auto">The App Router handler authenticates with Better Auth, checks membership in the selected workspace, then runs this PostgreSQL statement. The primary key is <code class="notranslate">(tenant, request_id)</code>.</p>
+<div class="highlight highlight-source-sql notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="insert into inference_request (tenant, request_id)
+values ($1, $2)
+on conflict do nothing
+returning accepted_at"><pre class="notranslate"><span class="pl-k">insert into</span> inference_request (tenant, request_id)
+<span class="pl-k">values</span> ($<span class="pl-c1">1</span>, $<span class="pl-c1">2</span>)
+<span class="pl-k">on</span> conflict do nothing
+returning accepted_at</pre></div>
+<p dir="auto">A replay with the same UUID gets 409 before inference. The winning handler consumes the Vercel AI SDK stream on the server with SDK retries disabled. It records <code class="notranslate">totalUsage</code> once at finish and checks the session and membership again before returning the answer. The two tables store IDs and usage metadata, without prompts or generated text.</p>
+<p dir="auto">The awkward case is a missing usage chunk. In the test, two simultaneous requests with one new UUID produced a 409 and a 502. The fixture saw one call for that pair. The reservation stays in place, with no usage row. Retrying automatically could cost money, and recording zero would hide the missing measurement. A real deployment needs to reconcile those unmatched IDs with its provider.</p>
+<h3 dir="auto">Reproduce it</h3>
+<p dir="auto">With Node 24 and a disposable local PostgreSQL server, clone the example and set <code class="notranslate">DATABASE_URL</code> to a loopback database whose role can create temporary databases. Then run:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npm ci
+npm run build
+npx playwright install chromium
+node test/inference.mjs"><pre class="notranslate">npm ci
+npm run build
+npx playwright install chromium
+node test/inference.mjs</pre></div>
+<p dir="auto">For a real stream, start Ollama locally with <code class="notranslate">qwen3:4b-instruct</code> installed and run <code class="notranslate">node test/inference.mjs --model</code>. The local inference route is opt-in. My local run returned 14 input and 20 output tokens. Your counts can vary. The browser test compares the database row against the dashboard and CSV, switches to an empty second workspace, then revokes access to the first. Both inference and reporting must return 403 after revocation.</p>
+<p dir="auto"><a href="https://github.com/NexusFox88/nextjs-ai-usage-dashboard/blob/3f5f0ceea1981becadc8459548f18e165f7e1540/app/api/inference/route.ts">Route handler</a> · <a href="https://github.com/NexusFox88/nextjs-ai-usage-dashboard/blob/3f5f0ceea1981becadc8459548f18e165f7e1540/test/inference.mjs">Browser test and stream fixture</a></p>
+<p dir="auto">How do you reconcile a reserved request when a provider doesn't expose a per-request usage lookup?</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103992"
+                    >Add a codemod to migrate the deprecated priority prop to preload in next/image</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 09:53:23">
+                                2026-12-29 09:53:23                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: zhyd1997                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Goals</h3>
+<ol dir="auto">
+<li>Provide an official codemod for migrating the deprecated <code class="notranslate">priority</code> prop to <code class="notranslate">preload</code>.</li>
+<li>Preserve existing behavior and expression semantics during migration.</li>
+<li>Automate common migration patterns while leaving ambiguous cases for manual review.</li>
+</ol>
+<h3 dir="auto">Non-Goals</h3>
+<ul dir="auto">
+<li>Determine the optimal image loading strategy for individual images.</li>
+<li>Replace <code class="notranslate">priority</code> with <code class="notranslate">loading="eager"</code> or <code class="notranslate">fetchPriority="high"</code>.</li>
+<li>Modify <code class="notranslate">next/legacy/image</code>, custom image components, or unrelated APIs.</li>
+<li>Perform cross-file analysis or complex data-flow analysis.</li>
+</ul>
+<h3 dir="auto">Background</h3>
+<p dir="auto">Next.js 16 deprecated the <code class="notranslate">priority</code> prop in favor of <code class="notranslate">preload</code>, as documented in the <a href="https://nextjs.org/docs/app/api-reference/components/image#priority" rel="nofollow">Image component API reference</a>.</p>
+<p dir="auto">Although the migration is relatively straightforward, it can become repetitive in larger codebases, particularly when components are imported under different names or when <code class="notranslate">getImageProps()</code> is used directly.</p>
+<p dir="auto">A project-wide search and replace can also introduce unintended changes, since <code class="notranslate">priority</code> is a common property name across unrelated components and APIs.</p>
+<p dir="auto">An official codemod could automate the common cases while keeping the migration predictable and easy to review.</p>
+<h3 dir="auto">Proposal</h3>
+<p dir="auto">Introduce a new opt-in transform in <code class="notranslate">@next/codemod</code>:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx @next/codemod@latest next-image-priority-to-preload ."><pre class="notranslate">npx @next/codemod@latest next-image-priority-to-preload <span class="pl-c1">.</span></pre></div>
+<h3 dir="auto">Supported transformations</h3>
+<p dir="auto"><strong>JSX boolean attributes</strong></p>
+<div class="highlight highlight-source-diff notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=" import Image from 'next/image'
+
+-&lt;Image src=&quot;/hero.jpg&quot; alt=&quot;Hero&quot; fill priority /&gt;
++&lt;Image src=&quot;/hero.jpg&quot; alt=&quot;Hero&quot; fill preload /&gt;"><pre class="notranslate"> import Image from 'next/image'
+
+<span class="pl-md"><span class="pl-md">-</span>&lt;Image src="/hero.jpg" alt="Hero" fill priority /&gt;</span>
+<span class="pl-mi1"><span class="pl-mi1">+</span>&lt;Image src="/hero.jpg" alt="Hero" fill preload /&gt;</span></pre></div>
+<p dir="auto"><strong>Dynamic expressions and aliased imports</strong></p>
+<div class="highlight highlight-source-diff notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=" import NextImage from 'next/image'
+
+-&lt;NextImage src={src} alt={alt} fill priority={isHero} /&gt;
++&lt;NextImage src={src} alt={alt} fill preload={isHero} /&gt;"><pre class="notranslate"> import NextImage from 'next/image'
+
+<span class="pl-md"><span class="pl-md">-</span>&lt;NextImage src={src} alt={alt} fill priority={isHero} /&gt;</span>
+<span class="pl-mi1"><span class="pl-mi1">+</span>&lt;NextImage src={src} alt={alt} fill preload={isHero} /&gt;</span></pre></div>
+<p dir="auto"><strong>Direct <code class="notranslate">getImageProps()</code> calls</strong></p>
+<div class="highlight highlight-source-diff notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=" import { getImageProps } from 'next/image'
+
+ const { props } = getImageProps({
+   src: '/hero.jpg',
+   alt: 'Hero',
+   width: 1200,
+   height: 800,
+-  priority: true,
++  preload: true,
+ })"><pre class="notranslate"> import { getImageProps } from 'next/image'
+
+ const { props } = getImageProps({
+   src: '/hero.jpg',
+   alt: 'Hero',
+   width: 1200,
+   height: 800,
+<span class="pl-md"><span class="pl-md">-</span>  priority: true,</span>
+<span class="pl-mi1"><span class="pl-mi1">+</span>  preload: true,</span>
+ })</pre></div>
+<p dir="auto"><strong>Object property shorthand</strong></p>
+<div class="highlight highlight-source-diff notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=" const { props } = getImageProps({
+   src,
+   alt,
+   width,
+   height,
+-  priority,
++  preload: priority,
+ })"><pre class="notranslate"> const { props } = getImageProps({
+   src,
+   alt,
+   width,
+   height,
+<span class="pl-md"><span class="pl-md">-</span>  priority,</span>
+<span class="pl-mi1"><span class="pl-mi1">+</span>  preload: priority,</span>
+ })</pre></div>
+<h3 dir="auto">Handling ambiguous cases</h3>
+<p dir="auto">I propose taking a conservative approach and skipping transformations whenever the codemod cannot confidently preserve the original behavior.</p>
+<p dir="auto">For example, the following cases would remain unchanged:</p>
+<div class="highlight highlight-source-tsx notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="// Spread attributes may introduce conflicting properties
+&lt;Image priority {...props} /&gt;
+
+// Both properties are already present
+&lt;Image priority preload={false} /&gt;
+
+// Duplicate attributes
+&lt;Image priority priority={isHero} /&gt;
+
+// Object spreads
+getImageProps({ ...options, priority: true })
+
+// Computed properties
+getImageProps({ [key]: value, priority: true })"><pre class="notranslate"><span class="pl-c">// Spread attributes may introduce conflicting properties</span>
+<span class="pl-c1">&lt;</span><span class="pl-v">Image</span> <span class="pl-c1">priority</span> <span class="pl-kos">{</span>...<span class="pl-s1">props</span><span class="pl-kos">}</span> <span class="pl-kos">/&gt;</span>
+
+<span class="pl-c">// Both properties are already present</span>
+<span class="pl-c1">&lt;</span><span class="pl-v">Image</span> <span class="pl-s1">priority</span> <span class="pl-s1">preload</span><span class="pl-c1">=</span><span class="pl-kos">{</span>false<span class="pl-kos">}</span> <span class="pl-c1">/</span><span class="pl-c1">&gt;</span>
+
+<span class="pl-c">// Duplicate attributes</span>
+<span class="pl-c1">&lt;</span><span class="pl-v">Image</span> <span class="pl-c1">priority</span> <span class="pl-c1">priority</span><span class="pl-c1">=</span><span class="pl-kos">{</span><span class="pl-s1">isHero</span><span class="pl-kos">}</span> <span class="pl-kos">/&gt;</span>
+
+<span class="pl-c">// Object spreads</span>
+<span class="pl-en">getImageProps</span><span class="pl-kos">(</span><span class="pl-kos">{</span> ...<span class="pl-s1">options</span><span class="pl-kos">,</span> <span class="pl-c1">priority</span>: <span class="pl-c1">true</span> <span class="pl-kos">}</span><span class="pl-kos">)</span>
+
+<span class="pl-c">// Computed properties</span>
+<span class="pl-en">getImageProps</span><span class="pl-kos">(</span><span class="pl-kos">{</span> <span class="pl-kos">[</span><span class="pl-s1">key</span><span class="pl-kos">]</span>: <span class="pl-s1">value</span><span class="pl-kos">,</span> <span class="pl-c1">priority</span>: <span class="pl-c1">true</span> <span class="pl-kos">}</span><span class="pl-kos">)</span></pre></div>
+<p dir="auto">Consider the following example:</p>
+<div class="highlight highlight-source-tsx notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="const props = { preload: false }
+
+&lt;Image src={src} alt={alt} fill priority {...props} /&gt;"><pre class="notranslate"><span class="pl-k">const</span> <span class="pl-s1">props</span> <span class="pl-c1">=</span> <span class="pl-kos">{</span> <span class="pl-c1">preload</span>: <span class="pl-c1">false</span> <span class="pl-kos">}</span>
+
+<span class="pl-c1">&lt;</span><span class="pl-smi">Image</span> <span class="pl-s1">src</span><span class="pl-c1">=</span><span class="pl-kos">{</span>src<span class="pl-kos">}</span> <span class="pl-s1">alt</span><span class="pl-c1">=</span><span class="pl-kos">{</span>alt<span class="pl-kos">}</span> <span class="pl-s1">fill</span> <span class="pl-s1">priority</span> <span class="pl-kos">{</span>...<span class="pl-s1">props</span><span class="pl-kos">}</span> <span class="pl-c1">/</span><span class="pl-c1">&gt;</span></pre></div>
+<p dir="auto">A naive rename would produce:</p>
+<div class="highlight highlight-source-tsx notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&lt;Image src={src} alt={alt} fill preload {...props} /&gt;"><pre class="notranslate"><span class="pl-c1">&lt;</span><span class="pl-v">Image</span> <span class="pl-c1">src</span><span class="pl-c1">=</span><span class="pl-kos">{</span><span class="pl-s1">src</span><span class="pl-kos">}</span> <span class="pl-c1">alt</span><span class="pl-c1">=</span><span class="pl-kos">{</span><span class="pl-s1">alt</span><span class="pl-kos">}</span> <span class="pl-c1">fill</span> <span class="pl-c1">preload</span> <span class="pl-kos">{</span>...<span class="pl-s1">props</span><span class="pl-kos">}</span> <span class="pl-kos">/&gt;</span></pre></div>
+<p dir="auto">The spread would override <code class="notranslate">preload</code>, potentially changing the original behavior.</p>
+<p dir="auto">In such cases, leaving the code unchanged would be preferable to introducing a silent behavioral regression.</p>
+<h3 dir="auto">Implementation considerations</h3>
+<p dir="auto">The transform could use the existing <code class="notranslate">jscodeshift</code> infrastructure in <code class="notranslate">@next/codemod</code>.</p>
+<ul dir="auto">
+<li>Resolve bindings originating from <code class="notranslate">next/image</code>, including aliased imports.</li>
+<li>Respect lexical scoping and shadowed identifiers.</li>
+<li>Rename property names in place wherever possible.</li>
+<li>Preserve expressions, comments, and property ordering.</li>
+<li>Avoid removing existing properties or resolving conflicts automatically.</li>
+<li>Ensure idempotency so that running the transform multiple times produces no additional changes.</li>
+</ul>
+<h3 dir="auto">Open questions</h3>
+<ul dir="auto">
+<li>Would the maintainers be interested in adding this transform to <code class="notranslate">@next/codemod</code>?</li>
+<li>Should the initial scope include <code class="notranslate">getImageProps()</code> alongside JSX transformations?</li>
+<li>Should ambiguous cases be skipped silently or reported for manual review?</li>
+<li>Should this transform remain opt-in or eventually be integrated into the upgrade workflow?</li>
+</ul>
+<p dir="auto">I'd be happy to contribute a PR if there's interest in this proposal.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103990"
+                    >A practical SEO checklist for Next.js sites: rendering, metadata, and internal links</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 09:45:52">
+                                2026-12-29 09:45:52                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: searchenginesignals                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h2 dir="auto">Why Next.js SEO needs a deliberate plan</h2>
+<p dir="auto">Next.js gives you excellent building blocks for search visibility: server rendering, static generation, file-based routing, image optimization, and a metadata API. Those tools do not automatically make a site discoverable, though. Search engines still need clear URLs, useful content, crawlable links, accurate metadata, and fast pages. The checklist below is the workflow I recommend for marketing pages, documentation, blogs, and commerce catalogues built with Next.js. It focuses on decisions developers control in code, so SEO becomes part of shipping rather than a repair job after launch. For broader background, <a href="https://searchenginesignals.com/" rel="nofollow">search engine signals</a> explains how technical quality, relevance, and authority work together.</p>
+<h2 dir="auto">Choose rendering page by page</h2>
+<h3 dir="auto">Match the rendering mode to the content</h3>
+<ul dir="auto">
+<li>Use static generation for stable landing pages, guides, and product descriptions that do not depend on the visitor.</li>
+<li>Use server-side rendering when the first response must contain fresh, public content, such as availability or location-specific information.</li>
+<li>Keep truly private or interactive areas behind authentication, and do not rely on them for organic landing pages.</li>
+<li>Use client components for interaction, but render headings, copy, prices, and primary links on the server whenever they matter for discovery.</li>
+</ul>
+<p dir="auto">A useful test is to view the initial HTML and ask whether a crawler can understand the page without waiting for every script. If the main heading and body appear only after several client requests, simplify the data flow or move that content into a server component. Streaming can improve perceived speed, but the most important content should not be hidden behind a long-lived loading state.</p>
+<h3 dir="auto">Keep URLs stable and descriptive</h3>
+<ul dir="auto">
+<li>Prefer readable paths such as <code class="notranslate">/guides/nextjs-metadata</code> over query-heavy or opaque identifiers.</li>
+<li>Decide on trailing-slash, capitalization, and host rules once, then redirect every variant consistently.</li>
+<li>When a slug changes, add a permanent redirect and update internal links instead of relying on the redirect forever.</li>
+<li>Avoid creating indexable pages for every filter combination unless each combination has unique, useful content.</li>
+</ul>
+<h2 dir="auto">Write metadata that matches the page</h2>
+<h3 dir="auto">Use the metadata API consistently</h3>
+<p dir="auto">Next.js metadata should describe the actual page, not repeat a site-wide slogan. Give each indexable route a unique title and description, set a canonical URL, and include Open Graph and Twitter fields for sharing. For dynamic routes, generate metadata from the same data used to render the page so titles cannot drift away from the visible content. If data is missing, return a sensible fallback and a real not-found response rather than an indexable empty shell.</p>
+<ul dir="auto">
+<li>Put the primary topic near the beginning of the title, followed by the brand when space allows.</li>
+<li>Write descriptions as helpful summaries, not keyword lists.</li>
+<li>Use one clear H1, then H2 and H3 headings in a logical order.</li>
+<li>Add descriptive alt text to meaningful images and leave decorative images with empty alt text.</li>
+<li>Use structured data only when it accurately represents visible content, such as articles, products, or breadcrumbs.</li>
+</ul>
+<h3 dir="auto">Control indexing intentionally</h3>
+<p dir="auto">Robots directives are instructions, not security. Use <code class="notranslate">noindex</code> for thin utility pages, internal search results, and duplicate views, while protecting private data with authentication. A robots file should point crawlers to your sitemap and avoid blocking CSS, JavaScript, or images needed to render public pages. Review staging rules before launch: a forgotten site-wide block is still one of the most expensive SEO mistakes a team can ship.</p>
+<h2 dir="auto">Build internal links and a clean sitemap</h2>
+<p dir="auto">Internal links help crawlers discover pages and help readers understand relationships between topics. Link from hub pages to detailed guides, from articles to relevant product or documentation pages, and back again with descriptive anchor text. Avoid generic anchors everywhere; “Next.js metadata checklist” tells both people and crawlers more than “click here.”</p>
+<ul dir="auto">
+<li>Generate the sitemap from the same source of truth as your routes.</li>
+<li>Include only canonical, indexable URLs that return a successful response.</li>
+<li>Update last-modified dates only when content materially changes.</li>
+<li>Check that important pages are reachable within a few clicks from the home page.</li>
+<li>Fix broken internal links in continuous integration or scheduled crawls.</li>
+</ul>
+<p dir="auto">For official guidance on crawling, indexing, structured data, and search appearance, start with <a href="https://developers.google.com/search" rel="nofollow">Google Search Central</a> and test changes against its documentation before adopting third-party advice.</p>
+<h2 dir="auto">Protect performance and layout stability</h2>
+<p dir="auto">Performance supports both rankings and conversion. Next.js image and font tools help, but teams still need budgets. Compress hero media, reserve space for images and embeds, limit third-party scripts, and avoid loading a large client bundle for a mostly static page. Measure real-user Core Web Vitals by route template, because a fast home page can hide slow product, article, or documentation pages.</p>
+<ul dir="auto">
+<li>Set width and height, or an aspect ratio, for media to prevent layout shift.</li>
+<li>Preload only the assets needed for the first meaningful view.</li>
+<li>Defer analytics, chat, and personalization scripts that are not essential.</li>
+<li>Cache static assets aggressively and invalidate them with versioned file names.</li>
+<li>Test on mid-range mobile devices and slower networks, not only on a developer laptop.</li>
+</ul>
+<h2 dir="auto">FAQ</h2>
+<h3 dir="auto">Is server-side rendering always better for SEO?</h3>
+<p dir="auto">No. Static pages are usually fastest and easiest to cache, while server rendering is valuable for fresh public content. The best choice is the simplest mode that delivers complete, accurate HTML quickly.</p>
+<h3 dir="auto">Can client components hurt indexing?</h3>
+<p dir="auto">They can if essential content or links depend on client-side requests that fail, time out, or render late. Keep interactive islands small and render the core message on the server.</p>
+<h3 dir="auto">How many pages should be in a sitemap?</h3>
+<p dir="auto">Include every important canonical page you want indexed, and exclude redirects, duplicates, private routes, and thin filter pages. A smaller, accurate sitemap is better than a complete list of weak URLs.</p>
+<h3 dir="auto">What should I check after deployment?</h3>
+<p dir="auto">Verify status codes, canonicals, robots rules, sitemap URLs, metadata, structured data, internal links, and mobile performance. Then monitor impressions, queries, and indexed pages so you can connect releases with search outcomes.</p>
+<h2 dir="auto">Conclusion</h2>
+<p dir="auto">Good Next.js SEO is mostly disciplined engineering: render meaningful HTML, describe each page accurately, link related content clearly, keep URLs stable, and protect speed. Build those checks into templates and deployment reviews, and every new route starts with a stronger chance of being crawled, understood, and chosen by readers.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103985"
+                    >Docs: list community translations (Arabic version available)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-29 05:10:55">
+                                2026-12-29 05:10:55                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: moamen-ui                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Goals</h3>
+<ol dir="auto">
+<li>Help readers who prefer another language find community translations of the Next.js docs.</li>
+<li>Make it clear that these translations are unofficial and not maintained by Vercel.</li>
+</ol>
+<h3 dir="auto">Non-Goals</h3>
+<ol dir="auto">
+<li>Hosting, reviewing or maintaining translations in this repository.</li>
+<li>An official internationalization of nextjs.org.</li>
+</ol>
+<h3 dir="auto">Background</h3>
+<p dir="auto">I have published an unofficial Arabic version of the docs: <a href="https://moamen-ui.github.io/nextjs-ar/" rel="nofollow">https://moamen-ui.github.io/nextjs-ar/</a> (source: <a href="https://github.com/moamen-ui/nextjs-ar">https://github.com/moamen-ui/nextjs-ar</a>).</p>
+<ul dir="auto">
+<li>It covers all pages of <code class="notranslate">docs/</code> at commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/vercel/next.js/commit/86f777b88d054365ae13fee17b63d419d8f57d8f/hovercard" href="https://github.com/vercel/next.js/commit/86f777b88d054365ae13fee17b63d419d8f57d8f"><tt>86f777b</tt></a>, App Router and Pages Router, laid out right to left, with search.</li>
+<li>The text was translated and checked with AI tools, so it may contain mistakes. They can be reported in its repository.</li>
+<li>Every page says at the top that it is unofficial and links to the original page on nextjs.org. The site has its own design and does not use the Next.js or Vercel logos.</li>
+</ul>
+<p dir="auto">Translations have come up here before: <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="1895480182" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/55350" data-hovercard-type="issue" data-hovercard-url="/vercel/next.js/issues/55350/hovercard" href="https://github.com/vercel/next.js/issues/55350">#55350</a> (Spanish) and <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2158011772" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/62623" data-hovercard-type="issue" data-hovercard-url="/vercel/next.js/issues/62623/hovercard" href="https://github.com/vercel/next.js/issues/62623">#62623</a> (Chinese). As far as I can see, the docs have no place that lists them today.</p>
+<p dir="auto">Prior art: angular.dev has a "Community translations" list in its footer. Our Arabic translation of the Angular docs was added there yesterday (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7338063008" data-permission-text="Title is private" data-url="https://github.com/angular/angular/issues/72750" data-hovercard-type="pull_request" data-hovercard-url="/angular/angular/pull/72750/hovercard" href="https://github.com/angular/angular/pull/72750">angular/angular#72750</a>).</p>
+<h3 dir="auto">Proposal</h3>
+<p dir="auto">Add a short "Community translations" section to the <a href="https://nextjs.org/docs/community" rel="nofollow">Community page</a> (<code class="notranslate">docs/04-community/index.mdx</code>), with a note that the listed sites are unofficial, and one link per language. Arabic could be the first entry, and other communities could add theirs.</p>
+<p dir="auto">If you like the idea, I am happy to open the PR. If you would rather not link to translations, or would like something changed on our site, please tell me.</p>
+<p dir="auto">This translation is part of <a href="https://github.com/moamen-ui/taareeb">Taareeb</a>, a volunteer project that brings Arabic to open source software.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103970"
+                    >I built an interactive US States Map Quiz with Next.js and SVG</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-28 19:40:29">
+                                2026-12-28 19:40:29                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: lomakinigor96-alt                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">I've been building IQ-25, a collection of interactive quizzes and cognitive games, and recently added a US States Map Quiz.</p>
+<p dir="auto">It includes three game modes:</p>
+<ul dir="auto">
+<li>Identify the highlighted state on an interactive map.</li>
+<li>Recognize a state from its outline alone.</li>
+<li>Identify as many states as possible in 60 seconds.<br>
+One interesting technical challenge was keeping the maps lightweight and responsive on mobile devices.</li>
+</ul>
+<p dir="auto">I'm using a single static SVG file with reusable symbols for all 50 states, client-side game logic and seeded challenges so friends can play the same questions.</p>
+<p dir="auto">Built with Next.js, React and deployed on Cloudflare Workers.</p>
+<p dir="auto">You can try it here:</p>
+<p dir="auto"><a href="https://iq-25.com/en/quizzes/flags/us-states?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=us_states_map&amp;utm_content=showcase" rel="nofollow">https://iq-25.com/en/quizzes/flags/us-states?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=us_states_map&amp;utm_content=showcase</a></p>
+<p dir="auto">I'd love some feedback on the mobile experience and map readability, particularly for the smaller northeastern states.<br>
+<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/264185146/762862582-3b80401e-0ca2-47ca-b9d3-6f9e98f3f7aa.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg1OTYzMDIsIm5iZiI6MTc5ODU5NjAwMiwicGF0aCI6Ii8yNjQxODUxNDYvNzYyODYyNTgyLTNiODA0MDFlLTBjYTItNDdjYS1iOWQzLTZmOWU5OGYzZjdhYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjMwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIzMFQwMjAwMDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMDU5YmJjMjdmNTg0NWI0NDYzODlkYjA2OTFkMWZiZDJlYjdmZGU4MjJiMjNmZWJhMmUyZDJiOGUzNmNjYzAxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.bEIC48Pck1p4iV8iRRmFw87ferfie5kd3wUnMxkufoA"><img width="1320" height="1682" alt="IQ-25-US-States-Quiz-X" src="https://private-user-images.githubusercontent.com/264185146/762862582-3b80401e-0ca2-47ca-b9d3-6f9e98f3f7aa.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg1OTYzMDIsIm5iZiI6MTc5ODU5NjAwMiwicGF0aCI6Ii8yNjQxODUxNDYvNzYyODYyNTgyLTNiODA0MDFlLTBjYTItNDdjYS1iOWQzLTZmOWU5OGYzZjdhYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjMwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIzMFQwMjAwMDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMDU5YmJjMjdmNTg0NWI0NDYzODlkYjA2OTFkMWZiZDJlYjdmZGU4MjJiMjNmZWJhMmUyZDJiOGUzNmNjYzAxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.bEIC48Pck1p4iV8iRRmFw87ferfie5kd3wUnMxkufoA" style="max-width: 100%; height: auto; max-height: 1682px;; aspect-ratio: 1320 / 1682; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a></p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103966"
+                    >NuktaQR: open-source dynamic QR codes and hosted pages built on Next.js 15 and React 19</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-28 14:07:22">
+                                2026-12-28 14:07:22                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: princenzmw                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">I built NuktaQR, an AGPL-3.0 platform for dynamic QR codes, with Next.js 15 and React 19 in <code class="notranslate">apps/web</code>. The first release is v0.1.0.</p>
+<p dir="auto">The Next.js app serves four kinds of pages:</p>
+<ul dir="auto">
+<li>The studio, where you create static or dynamic codes and export PNG, SVG, EPS and PDF.</li>
+<li>The dashboard, for managing codes and scan analytics.</li>
+<li>Public hosted pages at <code class="notranslate">/p/[slug]</code>, which sit behind dynamic codes. They cover 32 solution types, such as digital business cards, menus, forms and event tickets.</li>
+<li>API routes, including <code class="notranslate">POST /api/v1/wallet</code>, which signs a Google Wallet save link as an RS256 JWT with Node's crypto module.</li>
+</ul>
+<p dir="auto">Short links are handled outside Next.js, by a Cloudflare Worker in <code class="notranslate">apps/edge-redirect</code>. Data lives in PostgreSQL through Drizzle. The repo is a pnpm/Turborepo monorepo, and CI runs the node:test suite on every push and PR.</p>
+<p dir="auto">Some issues are open for new contributors. <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="182657525" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/5" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/5/hovercard" href="https://github.com/vercel/next.js/pull/5">#5</a> asks for a light or dark theme setting for hosted pages. <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="181572877" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/4" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/4/hovercard" href="https://github.com/vercel/next.js/pull/4">#4</a> asks for a clear error on /register when the database is unreachable. <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="183220617" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/8" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/8/hovercard" href="https://github.com/vercel/next.js/pull/8">#8</a> asks for HTTP smoke tests for /, /p/demo and /api/v1/wallet.</p>
+<p dir="auto">Live site: <a href="https://qr.nzamuwe.com" rel="nofollow">https://qr.nzamuwe.com</a><br>
+Repo: <a href="https://github.com/princenzmw/nuktaqr">https://github.com/princenzmw/nuktaqr</a></p>
+<p dir="auto">If you've handled dark mode on public pages that owners can theme, how did you keep the owner's colors readable in both modes?</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103964"
+                    >Five coding agents fixed a page in my Next.js app that was 49 px too wide on a phone</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-28 11:40:54">
+                                2026-12-28 11:40:54                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: mustafaautomation                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">A page in my Next.js app was 439 px wide on a 390 px phone. My old Playwright test was green, because it compared two widths that it read from the page, and both were 439.</p>
+<p dir="auto">I gave the ticket to five Claude Code agents, one after the other, each in its own box:</p>
+<ol dir="auto">
+<li>The PM wrote a ticket with checks that can really be tested.</li>
+<li>The architect read the real code before anything was built.</li>
+<li>The UX agent checked the screen.</li>
+<li>The developer wrote the failing test first, then the fix.</li>
+<li>QA ran the new tests on the old code, and then on the new code.</li>
+</ol>
+<p dir="auto">The width check now compares the page with a number I chose:</p>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="await page.setViewportSize({ width: 390, height: 844 });
+const width = await page.evaluate(
+  () =&gt; document.documentElement.scrollWidth
+);
+expect(width).toBe(390);"><pre class="notranslate"><span class="pl-k">await</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-en">setViewportSize</span><span class="pl-kos">(</span><span class="pl-kos">{</span> <span class="pl-c1">width</span>: <span class="pl-c1">390</span><span class="pl-kos">,</span> <span class="pl-c1">height</span>: <span class="pl-c1">844</span> <span class="pl-kos">}</span><span class="pl-kos">)</span><span class="pl-kos">;</span>
+<span class="pl-k">const</span> <span class="pl-s1">width</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-en">evaluate</span><span class="pl-kos">(</span>
+  <span class="pl-kos">(</span><span class="pl-kos">)</span> <span class="pl-c1">=&gt;</span> <span class="pl-smi">document</span><span class="pl-kos">.</span><span class="pl-c1">documentElement</span><span class="pl-kos">.</span><span class="pl-c1">scrollWidth</span>
+<span class="pl-kos">)</span><span class="pl-kos">;</span>
+<span class="pl-en">expect</span><span class="pl-kos">(</span><span class="pl-s1">width</span><span class="pl-kos">)</span><span class="pl-kos">.</span><span class="pl-en">toBe</span><span class="pl-kos">(</span><span class="pl-c1">390</span><span class="pl-kos">)</span><span class="pl-kos">;</span></pre></div>
+<p dir="auto">The new tests failed 4 out of 4 on the old code, in English and in Urdu, and passed 4 out of 4 on the new code.</p>
+<p dir="auto">The cause was a screen-reader-only label with <code class="notranslate">position: absolute</code>, inside an <code class="notranslate">overflow-x: auto</code> table box that had no position set. <code class="notranslate">position: relative</code> on that box fixed it. Two other pages had the same problem.</p>
+<p dir="auto">It wasn't smooth the whole way. The developer's box got stuck while starting and had to be repaired before any work began.</p>
+<p dir="auto">The boxes come from Discobox, the open-source tool I work on. It runs on Apple Silicon Macs: <a href="https://github.com/discobox-ai/discobox">https://github.com/discobox-ai/discobox</a></p>
+<p dir="auto">What was the last layout bug that your tests missed in a Next.js app, and how did you find it?</p>
+<p dir="auto">I had AI help to write this post.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103957"
+                    >Running 0-Import Formal Wasm64 Compliance & PDF/UA-1 Verifiers Under Strict Next.js CSP (Zero Server Round-Trips)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-28 09:32:15">
+                                2026-12-28 09:32:15                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: neuramance                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">One common friction point when adding compliance or document verification to a Next.js App Router site is privacy + CSP: users often don't want to upload sensitive PDFs or healthcare/vendor rosters to a backend, and many Wasm toolchains pull in WASI glue or <code class="notranslate">eval</code>-heavy JS wrappers that break strict CSP headers.</p>
+<p dir="auto">We recently compiled 7 <code class="notranslate">%default total</code> Idris 2 verification kernels via LLVM 24 into <strong>freestanding <code class="notranslate">0</code>-import Wasm64 binaries</strong> (literally <code class="notranslate">WebAssembly.instantiate(bytes, {})</code> — zero host imports, zero network calls, zero <code class="notranslate">unsafe-inline</code>):</p>
+<ul dir="auto">
+<li><strong>Strict CSP compatible:</strong> Works cleanly under <code class="notranslate">default-src 'self'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'</code>.</li>
+<li><strong>Zero-egress client-side checks:</strong>
+<ul dir="auto">
+<li><strong>DOJ ADA Title II / ISO 14289-1 (PDF/UA-1) checker</strong> (drag-and-drop PDF inspection in the browser): <a href="https://accesstag.neuramance.com/" rel="nofollow">https://accesstag.neuramance.com/</a></li>
+<li><strong>OFAC/OIG compliance &amp; billing-entitlement proof kernels</strong>: <a href="https://verify.neuramance.com/" rel="nofollow">https://verify.neuramance.com/</a></li>
+<li><strong>Open-source MIT CLI &amp; 7-kernel browser playground</strong> (<code class="notranslate">npx @neuramance/formal-compliance-cli</code>): <a href="https://neuramancehq.github.io/formal-compliance-cli/" rel="nofollow">https://neuramancehq.github.io/formal-compliance-cli/</a></li>
+</ul>
+</li>
+</ul>
+<h3 dir="auto">Minimal Client-Side Instantiation Pattern</h3>
+<div class="highlight highlight-source-ts notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="const bytes = await fetch('/.well-known/risk-gate-kernel.wasm').then((r) =&gt; r.arrayBuffer());
+const { instance } = await WebAssembly.instantiate(bytes, {});
+// All exported verification functions are pure integer/status-code transitions with 0 imports."><pre class="notranslate"><span class="pl-k">const</span> <span class="pl-s1">bytes</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">fetch</span><span class="pl-kos">(</span><span class="pl-s">'/.well-known/risk-gate-kernel.wasm'</span><span class="pl-kos">)</span><span class="pl-kos">.</span><span class="pl-en">then</span><span class="pl-kos">(</span><span class="pl-kos">(</span><span class="pl-s1">r</span><span class="pl-kos">)</span> <span class="pl-c1">=&gt;</span> <span class="pl-s1">r</span><span class="pl-kos">.</span><span class="pl-en">arrayBuffer</span><span class="pl-kos">(</span><span class="pl-kos">)</span><span class="pl-kos">)</span><span class="pl-kos">;</span>
+<span class="pl-k">const</span> <span class="pl-kos">{</span> instance <span class="pl-kos">}</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-v">WebAssembly</span><span class="pl-kos">.</span><span class="pl-en">instantiate</span><span class="pl-kos">(</span><span class="pl-s1">bytes</span><span class="pl-kos">,</span> <span class="pl-kos">{</span><span class="pl-kos">}</span><span class="pl-kos">)</span><span class="pl-kos">;</span>
+<span class="pl-c">// All exported verification functions are pure integer/status-code transitions with 0 imports.</span></pre></div>
+<p dir="auto">Because each <code class="notranslate">.wasm</code> module has zero imports, it runs identically in Next.js client components, Edge Runtime, Cloudflare Workers, and Node 24+ CI scripts. For teams that also want hosted registry lookups (OFAC SDN, HHS OIG LEIE, SEC EDGAR) or full PDF remediation packs, the hosted endpoints offer a free keyless tier plus an optional $19 one-time pass.</p>
+<p dir="auto">Curious if anyone else here is shipping pure <code class="notranslate">0</code>-import Wasm modules in Next.js under strict CSP — happy to share the LLVM 24 / CSP setup details!</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103948"
+                    >Existing licence/notice record for SWC GNU 15.5.31</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-27 22:19:20">
+                                2026-12-27 22:19:20                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: SamuelGodfrey1993                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Summary</h3>
+<p dir="auto">Hello,</p>
+<p dir="auto">I am documenting the source and licence provenance of a local, unmodified diagnostic dependency. Could you point me to the existing public, immutable licence/third-party notice or software bill of materials (SBOM) that applies specifically to this published SWC binary?</p>
+<p dir="auto">• npm: @next/swc-linux-x64-gnu@15.5.31 — <a href="https://registry.npmjs.org/@next%2fswc-linux-x64-gnu/15.5.31" rel="nofollow">https://registry.npmjs.org/@next%2fswc-linux-x64-gnu/15.5.31</a><br>
+• Package SHA-256: fdb02573819f1eb17ac519a73674f832c387a098dc00bea02f29ab03edd67e87<br>
+• GNU/Linux x64 file: next-swc.linux-x64-gnu.node<br>
+• File SHA-256: a5f0251e8c7fecc54aee6a8e7396fb26c5e891603326fc6ad1751d5a08f2ba6c</p>
+<p dir="auto">The source release tag v15.5.31 in vercel/next.js shows short commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/vercel/next.js/commit/66b4124d0494a48ad07d950cc0f53ede9ae72231/hovercard" href="https://github.com/vercel/next.js/commit/66b4124d0494a48ad07d950cc0f53ede9ae72231"><tt>66b4124</tt></a>. Please confirm the full source commit and the build/release provenance linking it to this exact package/binary, plus the applicable notice coverage for compiled third-party components. The package declares MIT; I am looking for existing artifact-specific documentation, not a legal opinion or a bespoke report. A link or brief confirmation would be very helpful.</p>
+<p dir="auto">Thank you.</p>
+<h3 dir="auto">Additional information</h3>
+<p dir="auto"><em>No response</em></p>
+<h3 dir="auto">Example</h3>
+<p dir="auto"><em>No response</em></p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103940"
+                    >Catch SEO regressions in Next.js before deploying</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-27 14:21:57">
+                                2026-12-27 14:21:57                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: 25mohit                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">SEONova Guard is a free, MIT-licensed CLI that compares a known-good baseline with a preview deployment, detecting changes in canonicals, noindex directives, HTTP responses and other SEO signals. It requires no API key. The repo includes a runnable local CI demo with both passing and failing scenarios.</p>
+<p dir="auto"><a href="https://github.com/25mohit/seo-guard">https://github.com/25mohit/seo-guard</a></p>
+<p dir="auto">I’d appreciate feedback from developers who maintain Next.js sites, especially around metadata and regression checks.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103906"
+                    >How Should We Design Caching Strategies for Production-Scale Next.js Applications?</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-26 02:33:12">
+                                2026-12-26 02:33:12                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: tapsina                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Summary</h3>
+<p dir="auto">I'm interested in understanding how experienced engineers approach caching architecture in production-grade Next.js applications, particularly when performance, data freshness, and correctness all matter.</p>
+<p dir="auto">Consider an application with several types of workloads:</p>
+<ul dir="auto">
+<li>Public pages with relatively static content.</li>
+<li>Authenticated dashboards with user-specific data.</li>
+<li>Frequently updated records and real-time information.</li>
+<li>Data fetched from databases and external APIs.</li>
+</ul>
+<p dir="auto">Caching can improve response times and reduce backend load, but poorly designed caching strategies can introduce stale data, difficult invalidation workflows, and unintended data-isolation issues.</p>
+<p dir="auto">I'd like to understand the engineering trade-offs behind these decisions:</p>
+<ol dir="auto">
+<li><strong>Caching boundaries:</strong> How do you decide what belongs in Next.js caching, database-level caching, Redis, or a CDN?</li>
+<li><strong>Data freshness:</strong> How do you handle frequently changing data without sacrificing performance?</li>
+<li><strong>Cache invalidation:</strong> What approach works best when updates affect multiple routes, components, or users?</li>
+<li><strong>User-specific data:</strong> How do you prevent cache leakage between authenticated users?</li>
+<li><strong>Production complexity:</strong> At what point does adding more caching layers create more problems than performance benefits?</li>
+</ol>
+<p dir="auto">One architectural question is particularly interesting to me:</p>
+<p dir="auto"><strong>Is it better to start with minimal caching and introduce optimization based on measured bottlenecks, or establish a caching strategy early as part of the application architecture?</strong></p>
+<p dir="auto">I'd appreciate practical insights from developers maintaining production Next.js applications, especially lessons from approaches that failed, unexpected edge cases, and decisions they would make differently today.</p>
+<p dir="auto">I'm more interested in the reasoning behind these decisions than a list of API examples.</p>
+<h3 dir="auto">Additional information</h3>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="This is an architecture and implementation question, not a bug report.
+
+I'm particularly interested in the Next.js App Router and its caching model, including how it fits into a broader backend architecture.
+
+No specific error or minimal reproduction is involved."><pre class="notranslate"><span class="pl-v">This</span> <span class="pl-s1">is</span> <span class="pl-s1">an</span> <span class="pl-s1">architecture</span> <span class="pl-s1">and</span> <span class="pl-s1">implementation</span> <span class="pl-s1">question</span><span class="pl-kos">,</span> <span class="pl-s1">not</span> <span class="pl-s1">a</span> <span class="pl-s1">bug</span> <span class="pl-s1">report</span><span class="pl-kos">.</span>
+
+<span class="pl-c1">I</span>'m particularly interested in the Next.js App Router and its caching model, including how it fits into a broader backend architecture.
+
+<span class="pl-v">No</span> <span class="pl-s1">specific</span> <span class="pl-s1">error</span> <span class="pl-s1">or</span> <span class="pl-s1">minimal</span> <span class="pl-s1">reproduction</span> <span class="pl-s1">is</span> <span class="pl-s1">involved</span><span class="pl-kos">.</span></pre></div>
+<h3 dir="auto">Example</h3>
+<p dir="auto"><em>No response</em></p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103896"
+                    >buymeatokens: open-source support pages for maintainers' AI tool bills</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-25 12:24:12">
+                                2026-12-25 12:24:12                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Renanuya                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">I built this with Next.js 16 and Postgres. A maintainer signs in with GitHub, connects their own PayPal or Stripe account, sets a goal and adds a live SVG badge to the README. Supporters' money goes straight to the maintainer, and the project takes 0% (provider fees still apply).</p>
+<p dir="auto">The part I found most interesting to build was the badge: SVG images can't load web fonts, so the route handler draws the text as glyph outlines instead.</p>
+<ul dir="auto">
+<li>Code (AGPL-3.0): <a href="https://github.com/Renanuya/buymeatokens-oss">https://github.com/Renanuya/buymeatokens-oss</a></li>
+<li>Site: <a href="https://buymeatokens.com" rel="nofollow">https://buymeatokens.com</a></li>
+</ul>
+<p dir="auto">It launched a month ago, so it's early. If you maintain something: would you put a badge like this in your README, and if not, why?</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103796"
+                    >Public type for the generated App Router route templates</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 16:32:15">
+                                2026-12-23 16:32:15                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: alipajand                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Goals</h3>
+<ol dir="auto">
+<li>Provide a stable, documented type with the route templates of an app, e.g. <code class="notranslate">/[locale]/users/[userId]</code></li>
+<li>Expose the union that Next.js already generates, instead of generating something new</li>
+<li>Make it independent of generated file paths and <code class="notranslate">typedRoutes</code>, so that libraries can use it</li>
+</ol>
+<h3 dir="auto">Non-Goals</h3>
+<ol dir="auto">
+<li>Changes to <code class="notranslate">Route&lt;T&gt;</code> or the types of <code class="notranslate">next/link</code> and <code class="notranslate">next/navigation</code></li>
+<li>i18n support in Next.js. Removing a locale segment or ignoring a catch-all page is up to the library or the app</li>
+<li>A list of routes at runtime</li>
+</ol>
+<h3 dir="auto">Background</h3>
+<p dir="auto"><code class="notranslate">Route&lt;T&gt;</code> answers "is this href valid?". Libraries that wrap navigation also need to know "which routes does this app have?", and there's no public type for that.</p>
+<p dir="auto"><strong>Use cases</strong></p>
+<ul dir="auto">
+<li><strong>Navigation libraries:</strong> With <a href="https://github.com/amannn/next-intl/issues/396" data-hovercard-type="issue" data-hovercard-url="/amannn/next-intl/issues/396/hovercard"><code class="notranslate">next-intl</code></a>, pages are typically in <code class="notranslate">app/[locale]</code>, but links don't include the locale: <code class="notranslate">&lt;Link href="/about"&gt;</code>. To type <code class="notranslate">href</code>, <code class="notranslate">/[locale]/users/[userId]</code> has to be turned into <code class="notranslate">/users/[userId]</code>. The maintainer thinks that <a href="https://github.com/amannn/next-intl/issues/396#issuecomment-7999348780" data-hovercard-type="issue" data-hovercard-url="/amannn/next-intl/issues/396/hovercard">some kind of public API in Next.js is needed</a> for this. The specific API below hasn't been discussed there.</li>
+<li><strong>URL builders:</strong> <code class="notranslate">build('/users/[userId]', {userId: '5'})</code> needs the names of the params.</li>
+<li><strong>Breadcrumbs, titles, permissions:</strong> Any registry that's keyed by route and should stay in sync with the app, e.g. <code class="notranslate">Partial&lt;Record&lt;AppRoute, string&gt;&gt;</code>.</li>
+</ul>
+<p dir="auto"><strong>What's possible today</strong></p>
+<ul dir="auto">
+<li><strong><code class="notranslate">Route&lt;T&gt;</code></strong> works well for validating hrefs, even with a prefix like <code class="notranslate">Route&lt;`/en${T}`&gt;</code>. However, the routes can't be read from it: without an argument, it only lists routes without params, so nothing below <code class="notranslate">[locale]</code>. It also requires <code class="notranslate">typedRoutes</code>.</li>
+<li><strong><code class="notranslate">AppRoutes</code> in <code class="notranslate">.next/types/routes.d.ts</code></strong> is exactly the union that's needed, and is generated regardless of <code class="notranslate">typedRoutes</code>. But a library can't import it, as the path depends on the app.</li>
+<li><strong><code class="notranslate">PageProps</code></strong> uses <code class="notranslate">AppRoutes</code> as a constraint, so the union can be inferred from it. That's an implementation detail though, and could change at any time.</li>
+</ul>
+<p dir="auto"><strong>Related</strong></p>
+<ul dir="auto">
+<li><a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3347225774" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/82955" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/82955/hovercard" href="https://github.com/vercel/next.js/pull/82955">#82955</a> exports <code class="notranslate">StaticRoutes</code> and <code class="notranslate">DynamicRoutes</code> for the same use case. The review raised that these terms can be misunderstood, since a route without params can still be rendered dynamically. A single union wouldn't need this distinction. It would also keep the params: in <code class="notranslate">DynamicRoutes</code>, both <code class="notranslate">[id]</code> and <code class="notranslate">[...slug]</code> are <code class="notranslate">${string}</code>.</li>
+<li><a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5640096" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/discussions/55499" data-hovercard-type="discussion" data-hovercard-url="/vercel/next.js/discussions/55499/hovercard" href="https://github.com/vercel/next.js/discussions/55499">#55499</a> is an RFC from 2023 that suggested exporting <code class="notranslate">AppRoutes</code>, among other things. The union has been added since then (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3211056521" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/81396" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/81396/hovercard" href="https://github.com/vercel/next.js/pull/81396">#81396</a>), so what's left is a public way to access it.</li>
+<li><a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5990893384" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/100624" data-hovercard-type="pull_request" data-hovercard-url="/vercel/next.js/pull/100624/hovercard" href="https://github.com/vercel/next.js/pull/100624">#100624</a> would write the types of <code class="notranslate">next dev</code> and <code class="notranslate">next build</code> to the same directory. This helps apps that import the file, but the path would still depend on <code class="notranslate">distDir</code>.</li>
+</ul>
+<h3 dir="auto">Proposal</h3>
+<p dir="auto">Export the union from <code class="notranslate">next</code>:</p>
+<div class="highlight highlight-source-ts notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import type {AppRoute} from 'next';
+//           ^? '/[locale]' | '/[locale]/about' | '/[locale]/users/[userId]' | '/[locale]/docs/[...slug]'"><pre class="notranslate"><span class="pl-k">import</span> <span class="pl-k">type</span> <span class="pl-kos">{</span><span class="pl-v">AppRoute</span><span class="pl-kos">}</span> <span class="pl-k">from</span> <span class="pl-s">'next'</span><span class="pl-kos">;</span>
+<span class="pl-c">//           ^? '/[locale]' | '/[locale]/about' | '/[locale]/users/[userId]' | '/[locale]/docs/[...slug]'</span></pre></div>
+<p dir="auto">Libraries can take it from there:</p>
+<div class="highlight highlight-source-ts notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="type WithoutLocale&lt;Route&gt; = Route extends '/[locale]'
+  ? '/'
+  : Route extends `/[locale]${infer Rest}`
+    ? Rest
+    : never;
+
+type Pathname = WithoutLocale&lt;AppRoute&gt;;
+//   ^? '/' | '/about' | '/users/[userId]' | '/docs/[...slug]'"><pre class="notranslate"><span class="pl-k">type</span> <span class="pl-smi">WithoutLocale</span><span class="pl-c1">&lt;</span><span class="pl-smi">Route</span><span class="pl-c1">&gt;</span> <span class="pl-c1">=</span> <span class="pl-smi">Route</span> <span class="pl-k">extends</span> <span class="pl-s">'/[locale]'</span>
+  ? <span class="pl-s">'/'</span>
+  : <span class="pl-smi">Route</span> <span class="pl-k">extends</span> `/[locale]${infer <span class="pl-smi">Rest</span><span class="pl-kos">}</span>`
+    ? <span class="pl-smi">Rest</span>
+    : <span class="pl-smi">never</span><span class="pl-kos">;</span>
+
+<span class="pl-k">type</span> <span class="pl-smi">Pathname</span> <span class="pl-c1">=</span> <span class="pl-smi">WithoutLocale</span><span class="pl-c1">&lt;</span><span class="pl-smi">AppRoute</span><span class="pl-c1">&gt;</span><span class="pl-kos">;</span>
+<span class="pl-c">//   ^? '/' | '/about' | '/users/[userId]' | '/docs/[...slug]'</span></pre></div>
+<p dir="auto">The contract could be small:</p>
+<ul dir="auto">
+<li>It has the same members as <code class="notranslate">AppRoutes</code> in <code class="notranslate">routes.d.ts</code>, including the names of params. Apps already use these strings with <code class="notranslate">PageProps&lt;'/blog/[slug]'&gt;</code>.</li>
+<li>It's available with and without <code class="notranslate">typedRoutes</code>.</li>
+<li>It's <code class="notranslate">string</code> until types are generated, similar to <code class="notranslate">Route</code>.</li>
+</ul>
+<p dir="auto"><strong>Compatibility</strong></p>
+<p dir="auto">To see if this is feasible, I've patched 16.5.3 locally: a type in <code class="notranslate">next</code> that's filled by the generated <code class="notranslate">routes.d.ts</code>. <code class="notranslate">link.d.ts</code> is identical with and without the patch, so <code class="notranslate">Route&lt;T&gt;</code> isn't affected. It works for <code class="notranslate">next dev</code>, <code class="notranslate">next build</code> and <code class="notranslate">next typegen</code>, with a custom <code class="notranslate">distDir</code>, and in the declaration file of a library (TypeScript 5.1, 5.9 and 7.1).</p>
+<p dir="auto">This is only an experiment, there might be a better way to implement it.</p>
+<p dir="auto"><strong>Reproduction</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/alipajand/nextjs-app-route-types/tree/b9b8ae658e8751d97deaba44c2f77fab5f92ee6e/repro"><code class="notranslate">repro</code></a>: Shows the current behavior with an unmodified version of Next.js</li>
+<li><a href="https://github.com/alipajand/nextjs-app-route-types/tree/b9b8ae658e8751d97deaba44c2f77fab5f92ee6e/proposal"><code class="notranslate">proposal</code></a>: The patch, its tests and <a href="https://github.com/alipajand/nextjs-app-route-types/blob/b9b8ae658e8751d97deaba44c2f77fab5f92ee6e/proposal/results.txt">results</a>, incl. a comparison with other ways to expose the type</li>
+</ul>
+<p dir="auto"><strong>Open questions</strong></p>
+<ol dir="auto">
+<li>Is this something you'd be willing to support as a public API?</li>
+<li>What should it be called? <code class="notranslate">AppRoute</code> is only a placeholder.</li>
+<li>Are pages of the App Router enough? Route handlers, Pages Router, redirects and rewrites are separate unions in <code class="notranslate">routes.d.ts</code>, and could be added later if there's a need.</li>
+<li>Is <code class="notranslate">string</code> the right fallback before types are generated, and <code class="notranslate">never</code> for an app without pages in the App Router?</li>
+</ol>
+<p dir="auto">If there's interest, I'd be happy to help with a PR once the API is clear.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103776"
+                    >Release build records for Next.js 16.3.8 musl SWC binaries</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 07:53:21">
+                                2026-12-23 07:53:21                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: paul-leo                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <h3 dir="auto">Summary</h3>
+<p dir="auto">Could you point us to the release build record for the public <code class="notranslate">@next/swc-linux-arm64-musl@16.3.8</code> and <code class="notranslate">@next/swc-linux-x64-musl@16.3.8</code> binaries? We’re looking for the matching Rust toolchain, target and feature settings, and any release-specific dependency notices. A link to an existing build receipt or documented reproduction procedure is enough.</p>
+<p dir="auto">We’ve also seen <a href="https://github.com/vercel/next.js/discussions/99484" data-hovercard-type="discussion" data-hovercard-url="/vercel/next.js/discussions/99484/hovercard">the existing client-only discussion</a>. If Next.js has an attribution record for the copy vendored in 16.3.8, a link to that record would help.</p>
+<h3 dir="auto">Additional information</h3>
+<p dir="auto"><a href="https://github.com/vercel/next.js/tree/b0fad0d45eb4c4430fda5eeeb442e8a5af08a5f6">Next.js source revision</a></p>
+<ul dir="auto">
+<li>ARM64 musl binary SHA-256 <code class="notranslate">ebdb6fc7fcd40b963ec76078ede1dc50a6f7ebcfbacacd4f72d881cc1ffff286</code></li>
+<li>x64 musl binary SHA-256 <code class="notranslate">22beebfe134790ba8c854c1079c57f5d6d6aafc3098bf03e9bc46c4f21bae159</code></li>
+</ul>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103775"
+                    >OpenWaka: An open source team agent you can use to bootstrap your agent building!</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 07:41:03">
+                                2026-12-23 07:41:03                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: lhymmEU                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">We've open-sourced OpenWaka, a team agent built with Next.js and eve. You can deploy it to your own Vercel account with just one click! <a href="https://go.openwaka.com/try-it" rel="nofollow">Try OpenWaka</a></p>
+<p dir="auto">If you are also interested in enterprise agents, we hope this repo helps you start that journey more easily.<br>
+Feel free to drop any comments on improvements we can make, or any questions you want to discuss!</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103771"
+                    >DevHub: describe a web app, preview the AI-written code, publish — built on Next.js</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-23 04:38:12">
+                                2026-12-23 04:38:12                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: Dossymbek281078                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">DevHub is a Next.js (App Router) app: you describe a web app, an AI writes the code, you preview it and publish it to a live address. The first project needs no sign-up, and the page shows the price first.</p>
+<p dir="auto">I would like feedback from people who build with Next.js: what kind of page would you test first, and what does generated code usually get wrong for you?</p>
+<p dir="auto"><a href="https://aevion.app/en/devhub?c=nextjs-2412" rel="nofollow">https://aevion.app/en/devhub?c=nextjs-2412</a></p>
+<p dir="auto">Drafted with AI.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103730"
+                    >Turbopack Error: Failed to write app endpoint /page</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 14:12:21">
+                                2026-12-22 14:12:21                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: akrs-code                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">Turbopack version: <code class="notranslate">23c46498</code><br>
+Next.js version: <code class="notranslate">0.0.0</code></p>
+<p dir="auto">Error message:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="Failed to write app endpoint /page
+
+Caused by:
+- Next.js package not found
+
+Debug info:
+- Execution of Project::hmr_version_state failed
+- Execution of Project::hmr_version failed
+- Execution of VersionedContentMap::get failed
+- Execution of VersionedContentMap::get_asset failed
+- Execution of VersionedContentMap::compute_entry failed
+- Execution of *emit_assets failed
+- Execution of all_assets_from_entries_operation failed
+- Execution of *all_assets_from_entries failed
+- Execution of endpoint_output_assets_operation failed
+- Execution of &lt;AppEndpoint as Endpoint&gt;::output failed
+- Failed to write app endpoint /page
+- Execution of AppEndpoint::output failed
+- Execution of AppEndpoint::app_page_entry failed
+- Execution of *get_app_page_entry failed
+- Execution of AppProject::rsc_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of *AppProject::get_rsc_transitions failed
+- Execution of AppProject::ecmascript_client_reference_transition failed
+- Execution of *NextEcmascriptClientReferenceTransition::new failed
+- Execution of AppProject::ssr_transition failed
+- Execution of *FullContextTransition::new failed
+- Execution of AppProject::ssr_module_context failed
+- Execution of AppProject::shared_transition failed
+- Execution of *FullContextTransition::new failed
+- Execution of AppProject::shared_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of get_server_resolve_options_context failed
+- Execution of get_next_server_import_map failed
+- Next.js package not found"><pre class="notranslate"><code class="notranslate">Failed to write app endpoint /page
+
+Caused by:
+- Next.js package not found
+
+Debug info:
+- Execution of Project::hmr_version_state failed
+- Execution of Project::hmr_version failed
+- Execution of VersionedContentMap::get failed
+- Execution of VersionedContentMap::get_asset failed
+- Execution of VersionedContentMap::compute_entry failed
+- Execution of *emit_assets failed
+- Execution of all_assets_from_entries_operation failed
+- Execution of *all_assets_from_entries failed
+- Execution of endpoint_output_assets_operation failed
+- Execution of &lt;AppEndpoint as Endpoint&gt;::output failed
+- Failed to write app endpoint /page
+- Execution of AppEndpoint::output failed
+- Execution of AppEndpoint::app_page_entry failed
+- Execution of *get_app_page_entry failed
+- Execution of AppProject::rsc_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of *AppProject::get_rsc_transitions failed
+- Execution of AppProject::ecmascript_client_reference_transition failed
+- Execution of *NextEcmascriptClientReferenceTransition::new failed
+- Execution of AppProject::ssr_transition failed
+- Execution of *FullContextTransition::new failed
+- Execution of AppProject::ssr_module_context failed
+- Execution of AppProject::shared_transition failed
+- Execution of *FullContextTransition::new failed
+- Execution of AppProject::shared_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of get_server_resolve_options_context failed
+- Execution of get_next_server_import_map failed
+- Next.js package not found
+</code></pre></div>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103718"
+                    >nextjs-crypto-dashboard: Next.js 15 App Router dashboard and SSE market data API across Hyperliquid and 10 crypto exchanges</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 10:33:10">
+                                2026-12-22 10:33:10                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: harbourlark                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">Built an open-source Next.js 15 App Router reference project for streaming live Hyperliquid perpetual prices over Server-Sent Events (SSE) and serving normalised order books and cross-exchange price spreads across 10 crypto exchanges from Node.js Route Handlers.</p>
+<p dir="auto">Repository: <a href="https://github.com/harbourlark/nextjs-crypto-dashboard">https://github.com/harbourlark/nextjs-crypto-dashboard</a></p>
+<h3 dir="auto">How it uses Next.js 15 App Router</h3>
+<ul dir="auto">
+<li><strong>Server-only SDK boundary</strong>: Every exchange client runs inside Node.js Route Handlers (<code class="notranslate">runtime = 'nodejs'</code>, <code class="notranslate">force-dynamic</code>) with <code class="notranslate">serverExternalPackages</code> configured in <code class="notranslate">next.config.ts</code>, keeping exchange SDKs and any future API credentials off the client bundle.</li>
+<li><strong>Live SSE streaming from WebSockets</strong>: <code class="notranslate">GET /api/hyperliquid/stream</code> bridges a server-side Hyperliquid <code class="notranslate">allMids</code> WebSocket subscription into an <code class="notranslate">EventSource</code> stream with clean abort handling when clients disconnect.</li>
+<li><strong>Validated REST endpoints</strong>: <code class="notranslate">GET /api/prices</code>, <code class="notranslate">GET /api/orderbook</code>, and <code class="notranslate">GET /api/hyperliquid/*</code> validate query parameters with strict HTTP 400 responses and share lazy-cached per-exchange REST clients.</li>
+<li><strong>React 19 client UI</strong>: <code class="notranslate">MarketDashboard</code> consumes only the app's own <code class="notranslate">/api</code> routes, with zero API keys required for public market data. (If you extend the Route Handlers with authenticated trading endpoints, restrict exchange API keys to strict IP whitelists and the minimum permissions needed.)</li>
+</ul>
+<h3 dir="auto">Exchange SDK coverage (all 10 active Siebly TypeScript SDKs)</h3>
+<p dir="auto">All exchange calls use the typed <a href="https://siebly.io" rel="nofollow">Siebly</a> TypeScript SDKs (<a href="https://siebly.com" rel="nofollow">siebly.com</a>, <a href="https://docs.siebly.com/" rel="nofollow">docs.siebly.com</a>) rather than hand-rolled REST wrappers:</p>
+<ul dir="auto">
+<li>Hyperliquid: <a href="https://github.com/sieblyio/hyperliquid-api"><code class="notranslate">@siebly/hyperliquid-api</code></a> (<a href="https://docs.siebly.com/hyperliquid/" rel="nofollow">Hyperliquid docs</a>)</li>
+<li>Binance: <a href="https://github.com/sieblyio/binance"><code class="notranslate">binance</code></a></li>
+<li>Bybit: <a href="https://github.com/sieblyio/bybit-api"><code class="notranslate">bybit-api</code></a></li>
+<li>OKX: <a href="https://github.com/sieblyio/okx-api"><code class="notranslate">okx-api</code></a></li>
+<li>Bitget: <a href="https://github.com/sieblyio/bitget-api"><code class="notranslate">bitget-api</code></a></li>
+<li>KuCoin: <a href="https://github.com/sieblyio/kucoin-api"><code class="notranslate">kucoin-api</code></a></li>
+<li>Gate.io: <a href="https://github.com/sieblyio/gateio-api"><code class="notranslate">gateio-api</code></a></li>
+<li>Coinbase: <a href="https://github.com/sieblyio/coinbase-api"><code class="notranslate">coinbase-api</code></a></li>
+<li>Kraken: <a href="https://github.com/sieblyio/kraken-api"><code class="notranslate">@siebly/kraken-api</code></a></li>
+<li>HTX: <a href="https://github.com/sieblyio/htx-api"><code class="notranslate">@siebly/htx-api</code></a></li>
+</ul>
+<p dir="auto">Feedback on the App Router SSE pattern or Route Handler structure is welcome.</p>
+<p dir="auto">I help maintain the Siebly TypeScript SDKs (Siebly). So if you have any questions/issues/feedback, feel free to tag.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103702"
+                    >next-auto-sitemap: sitemap.xml and robots.txt from your Next.js 15/16 build output</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 02:48:32">
+                                2026-12-22 02:48:32                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: mawaisismail                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">I built a small CLI that writes your sitemap after <code class="notranslate">next build</code> by reading the build manifests, so it finds every page without you listing them: App Router and Pages Router, route groups, <code class="notranslate">generateStaticParams</code> / <code class="notranslate">getStaticPaths</code> output, i18n locales and <code class="notranslate">basePath</code>.</p>
+<p dir="auto">A few things it does differently from <code class="notranslate">next-sitemap</code> (last release Sep 2023):</p>
+<ul dir="auto">
+<li>leaves out route handlers and metadata routes like <code class="notranslate">/icon</code> and <code class="notranslate">opengraph-image</code></li>
+<li>skips <code class="notranslate">robots.txt</code> if your app already has <code class="notranslate">app/robots.ts</code></li>
+<li>warns about dynamic routes it can't expand, so you can add them with <code class="notranslate">additionalPaths</code></li>
+<li>reads an existing <code class="notranslate">next-sitemap.config.js</code> as it is</li>
+</ul>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npm i -D next-auto-sitemap
+npx next-auto-sitemap init --site-url https://your-domain.com"><pre class="notranslate">npm i -D next-auto-sitemap
+npx next-auto-sitemap init --site-url https://your-domain.com</pre></div>
+<p dir="auto">It's tested against real Next.js 15.5 and 16.5 builds in CI. Feedback and issues are welcome: <a href="https://github.com/mawaisismail/next-auto-sitemap">https://github.com/mawaisismail/next-auto-sitemap</a></p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103701"
+                    >NooLinming</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-22 02:39:23">
+                                2026-12-22 02:39:23                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: fagickal                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">GREO2?? <a href=""></a></p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103684"
+                    >Could Next.js diagnose a script that loads without registering its expected client chunk?</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-21 19:36:20">
+                                2026-12-21 19:36:20                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: saikrishna1355                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">In a Next.js 16 deployment, the app worked when accessed directly. Behind a reverse proxy, the server-rendered page appeared and static asset requests seemed to return HTTP 200, but buttons didn't respond and <code class="notranslate">useEffect</code> didn't run. Setting an absolute URL for <code class="notranslate">assetPrefix</code> restored interactivity. The underlying cause in that deployment remains unconfirmed.</p>
+<h2 dir="auto">What I verified locally</h2>
+<p dir="auto">I reproduced the same symptoms by serving valid but unrelated JavaScript at the URL of a required client chunk. The browser executed the response successfully, but the code never registered the expected chunk. I tested a production App Router fixture with Next.js 16.6.0-canary.28 on Windows with Node 22.14.0, Chrome 159.0.8154.112, Webpack and Turbopack.</p>
+<h2 dir="auto">Reproduction</h2>
+<ol dir="auto">
+<li>Render a client counter that sets document.documentElement.dataset.hydrated in useEffect and increments on click. Build and serve with next build --turbopack and next start. Repeat with --webpack.</li>
+<li>Put a loopback reverse proxy in front. Forward all responses unchanged except the JavaScript containing the counter marker. Replace its body with window.unrelatedBundle=true and preserve status 200 and application/javascript. Recalculate content length and omit stale encoding headers.</li>
+<li>Open a fresh browser context. Confirm window.unrelatedBundle and window.next.appDir are both true. After page load, wait three seconds for the effect, click, and check the count.</li>
+</ol>
+<p dir="auto">Both runtimes showed <code class="notranslate">Count: 0</code> after the click, no effect marker, no page error and an empty console in that observation window. Direct access and a correctly routed proxy both reached <code class="notranslate">Count: 1</code>. HTML and incorrect MIME responses with <code class="notranslate">nosniff</code> already produced useful browser errors.</p>
+<p dir="auto">An absolute <a href="https://nextjs.org/docs/app/api-reference/config/next-config-js/assetPrefix" rel="nofollow"><code class="notranslate">assetPrefix</code></a> worked in the fixture because it sent script requests directly to the origin, bypassing the faulty route. A path-based <code class="notranslate">assetPrefix</code> of <code class="notranslate">/cdn</code> and a <a href="https://nextjs.org/docs/app/api-reference/config/next-config-js/basePath" rel="nofollow"><code class="notranslate">basePath</code></a> of <code class="notranslate">/shop</code> also worked in separate tests with correct routing.</p>
+<h2 dir="auto">Proposed console diagnostic</h2>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="[Next.js] A required JavaScript chunk loaded but did not register.
+Compare the response body with the chunk from the current build.
+Check proxy or CDN routing, including assetPrefix and basePath if configured."><pre lang="text" class="notranslate"><code class="notranslate">[Next.js] A required JavaScript chunk loaded but did not register.
+Compare the response body with the chunk from the current build.
+Check proxy or CDN routing, including assetPrefix and basePath if configured.
+</code></pre></div>
+<p dir="auto">This would give developers a specific response to inspect even when the Network panel shows HTTP 200 and the expected JavaScript MIME type.</p>
+<h2 dir="auto">Turbopack prototype</h2>
+<p dir="auto">The <a href="https://github.com/saikrishna1355/next.js/tree/fix/client-bootstrap-asset-diagnostics">implementation branch</a> includes the <a href="https://github.com/saikrishna1355/next.js/commit/66de3100d2719101901c78cff26ee092c33cb4fb">runtime change, regression test and troubleshooting guidance</a>.</p>
+<p dir="auto">In isolated Chrome tests, the prototype reported missing registration when it observed the script's load event. It missed scripts that finished loading before the listener was attached. The new regression test reproduced the missing diagnostic on the original runtime. I haven't run it against a rebuilt native Turbopack binary yet. The prototype doesn't change Webpack.</p>
+<h2 dir="auto">Question for maintainers</h2>
+<p dir="auto">Would you consider a diagnostic where a loader observes a completed script load and can prove the required synchronous chunk registration did not occur? A proxy rewrite is one possible cause. An incorrect cached bundle could produce the same symptom.</p>
+<p dir="auto">In Turbopack the DOM backend resolves JS on registration and handles script errors separately. Valid unrelated JS can satisfy neither path. Is there an invariant that permits a check for an already observed script without misidentifying deferred registration, retries or early script execution? Webpack needs separate analysis.</p>
+<p dir="auto">A diagnostic could name the chunk pathname without query or fragment and suggest comparing the served script with the current build. It should preserve existing errors, avoid duplicate reports and require no extra requests, timeout, or inline script. Added runtime bytes and listener overhead need review. If the runtime itself never executes, a troubleshooting note may be the only reliable option.</p>
+<p dir="auto">Related reports include <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5202173153" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/97605" data-hovercard-type="issue" data-hovercard-url="/vercel/next.js/issues/97605/hovercard" href="https://github.com/vercel/next.js/issues/97605">#97605</a> (missing injection), <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6396593327" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/issues/101812" data-hovercard-type="issue" data-hovercard-url="/vercel/next.js/issues/101812/hovercard" href="https://github.com/vercel/next.js/issues/101812">#101812</a> (HTML fallback) and discussion <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="9984052" data-permission-text="Title is private" data-url="https://github.com/vercel/next.js/discussions/93391" data-hovercard-type="discussion" data-hovercard-url="/vercel/next.js/discussions/93391/hovercard" href="https://github.com/vercel/next.js/discussions/93391">#93391</a> (rewrites). This reproduction delivers executable JavaScript at the requested URL.</p>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103663"
+                    >Turbopack Error: the chunking context (unknown) does not support external modules (request: node:net)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-21 05:49:20">
+                                2026-12-21 05:49:20                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: curiosbasant                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">Turbopack version: <code class="notranslate">54b876b6</code><br>
+Next.js version: <code class="notranslate">16.4.6</code></p>
+<p dir="auto">Error message:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="the chunking context (unknown) does not support external modules (request: node:net)
+
+Debug info:
+- Execution of &lt;AppEndpoint as Endpoint&gt;::client_changed failed
+- Execution of *Project::client_changed failed
+- Execution of *AppEndpointOutput::client_assets failed
+- Execution of AppEndpoint::output failed
+- Execution of OutputAssetsWithReferenced::all_assets failed
+- Execution of chunk_group_assets failed
+- Execution of *ChunkGroupResult::output_assets_with_referenced failed
+- Execution of &lt;BrowserChunkingContext as ChunkingContext&gt;::chunk_group failed
+- Execution of make_chunks failed
+- Execution of batch_chunk_items_with_info_with_type failed
+- Execution of chunk_items_with_info_with_type failed
+- Execution of batch_size failed
+- Execution of &lt;EcmascriptChunkType as ChunkType&gt;::chunk_item_size failed
+- Execution of &lt;EcmascriptModuleAsset as EcmascriptChunkPlaceable&gt;::chunk_item_content failed
+- Execution of *EcmascriptChunkItemContent::new failed
+- Execution of EcmascriptModuleContent::new failed
+- the chunking context (unknown) does not support external modules (request: node:net)"><pre class="notranslate"><code class="notranslate">the chunking context (unknown) does not support external modules (request: node:net)
+
+Debug info:
+- Execution of &lt;AppEndpoint as Endpoint&gt;::client_changed failed
+- Execution of *Project::client_changed failed
+- Execution of *AppEndpointOutput::client_assets failed
+- Execution of AppEndpoint::output failed
+- Execution of OutputAssetsWithReferenced::all_assets failed
+- Execution of chunk_group_assets failed
+- Execution of *ChunkGroupResult::output_assets_with_referenced failed
+- Execution of &lt;BrowserChunkingContext as ChunkingContext&gt;::chunk_group failed
+- Execution of make_chunks failed
+- Execution of batch_chunk_items_with_info_with_type failed
+- Execution of chunk_items_with_info_with_type failed
+- Execution of batch_size failed
+- Execution of &lt;EcmascriptChunkType as ChunkType&gt;::chunk_item_size failed
+- Execution of &lt;EcmascriptModuleAsset as EcmascriptChunkPlaceable&gt;::chunk_item_content failed
+- Execution of *EcmascriptChunkItemContent::new failed
+- Execution of EcmascriptModuleContent::new failed
+- the chunking context (unknown) does not support external modules (request: node:net)
+</code></pre></div>
+                    </div>
+
+                
+                            </section>
+                    <section class="feeditem">
+                <h2>
+                    <a
+                        class="itemtitle"
+                        href="https://github.com/vercel/next.js/discussions/103661"
+                    >Turbopack Error: Access is denied. (os error 5)</a>
+                </h2>
+
+                <div class="item-meta">
+                                            <p>
+                            <time datetime="2026-12-20 23:13:55">
+                                2026-12-20 23:13:55                            </time>
+                        </p>
+                    
+                                            <p class="author">
+                            by: gauravsharma8155                        </p>
+                                    </div>
+
+                <div class="item-content">
+                    <!-- Intentionally not escaping for html context -->
+                    
+      <p dir="auto">Turbopack version: <code class="notranslate">d1bd5b58</code><br>
+Next.js version: <code class="notranslate">0.0.0</code></p>
+<p dir="auto">Error message:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="Access is denied. (os error 5)"><pre class="notranslate"><code class="notranslate">Access is denied. (os error 5)
+</code></pre></div>
+                    </div>
+
+                
+                            </section>
+        
+    </div>
+ </body>
+</html>
